@@ -1,0 +1,32 @@
+# MMS Gameplay
+
+Survival and progression changes for MMSLive on Minecraft 26.3 (Fabric, Java
+25). Install it on the server and every client. When MMS Tweaks is also
+installed it must be 0.2.6 or newer, because older versions carry the same
+features.
+
+## Features
+
+- Anvils: no "Too Expensive" limit, and a rename on its own costs one level.
+  Anvils and enchanting tables take the same amount of experience no matter how
+  many levels the player has saved above the requirement.
+- Water: swimming is 15% faster. Currents speed up players and boats that move
+  with them, and carry the ones that stay still.
+- Happy ghasts: faster when ridden, and faster again while the rider sprints.
+- Copper golems: sort bundles and shulker boxes by their contents, keep taking
+  the item they last carried, and work faster.
+- Stonecutters: standing on one hurts, except for villagers. Many more blocks
+  can be cut.
+- Recipes: craftable chainmail armor, iron chains from nuggets, and a few
+  workbench recipes that accept any crafting table.
+
+`/mmswater` is a client command that shows the current acting on the player.
+
+## Build
+
+```bash
+./gradlew build
+```
+
+Licenses of the mods these features are based on are in
+`src/main/resources/licenses/`.

@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "package": "info.mudbourn.mmsgameplay.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "anvil.AnvilMenuMixin",
+    "anvil.EnchantmentMenuMixin",
+    "anvil.PlayerEnchantMixin",
+    "anvil.ServerPlayerAccessor",
+    "ghast.HappyGhastMixin",
+    "golem.CopperGolemMixin",
+    "golem.TransportItemsBetweenContainersMixin",
+    "stonecutter.StonecutterDamageMixin",
+    "water.EntityCurrentMixin",
+    "water.SwimSpeedMixin"
+  ],
+  "client": [
+    "anvil.AnvilScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

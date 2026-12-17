@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "mms_gameplay",
+  "version": "${version}",
+  "name": "MMS Gameplay",
+  "description": "Survival and progression changes for MMSLive: anvils, water currents, happy ghasts, copper golems, stonecutters and recipes.",
+  "authors": [
+    "mudbourn"
+  ],
+  "license": "GPL-3.0-only",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "info.mudbourn.mmsgameplay.MmsGameplay"
+    ],
+    "client": [
+      "info.mudbourn.mmsgameplay.client.MmsGameplayClient"
+    ]
+  },
+  "mixins": [
+    "mms_gameplay.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "breaks": {
+    "mms_tweaks": "<0.2.6"
+  }
+}
