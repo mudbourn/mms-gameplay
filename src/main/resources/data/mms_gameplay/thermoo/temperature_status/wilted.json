@@ -1,0 +1,22 @@
+{
+  "effects": [
+    {
+      "type": "thermoo:attribute_modifier",
+      "attribute_type": "minecraft:movement_speed",
+      "id": "mms_gameplay:temperature_effect.wilted_speed",
+      "operation": "add_multiplied_base",
+      "value": -0.2
+    },
+    {
+      "type": "thermoo:attribute_modifier",
+      "attribute_type": "minecraft:attack_damage",
+      "id": "mms_gameplay:temperature_effect.wilted_damage",
+      "operation": "add_multiplied_base",
+      "value": -0.2
+    }
+  ],
+  "entity_type": "#mms_gameplay:thermal/wilts",
+  "temperature_scale_range": {
+    "min": 0.4
+  }
+}

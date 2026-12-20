@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:ice_spikes",
+    "minecraft:snowy_beach",
+    "minecraft:snowy_plains",
+    "minecraft:snowy_taiga",
+    {
+      "id": "biomeswevegone:eroded_borealis",
+      "required": false
+    },
+    {
+      "id": "still_life:arctic_beach",
+      "required": false
+    },
+    {
+      "id": "still_life:arctic_desert",
+      "required": false
+    },
+    {
+      "id": "still_life:arctic_desert_basin",
+      "required": false
+    },
+    {
+      "id": "still_life:barren_arctic_desert",
+      "required": false
+    },
+    {
+      "id": "still_life:cold_tundra_beach",
+      "required": false
+    },
+    {
+      "id": "still_life:snowy_tundra",
+      "required": false
+    }
+  ]
+}

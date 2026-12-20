@@ -1,0 +1,132 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "aerialhell:forest_caterpillar",
+      "required": false
+    },
+    {
+      "id": "aerialhell:venomous_snake",
+      "required": false
+    },
+    {
+      "id": "nekomasfixed:wildfire",
+      "required": false
+    },
+    {
+      "id": "knightquest:lizzy",
+      "required": false
+    },
+    {
+      "id": "knightquest:momma_lizzy",
+      "required": false
+    },
+    {
+      "id": "netherdescent:pendorite_blaze",
+      "required": false
+    },
+    {
+      "id": "netherdescent:soul_blaze",
+      "required": false
+    },
+    {
+      "id": "undergroundworlds:jungle_bee",
+      "required": false
+    },
+    {
+      "id": "mms_origins:floran_henchman",
+      "required": false
+    },
+    "minecraft:parrot",
+    "minecraft:ocelot",
+    "minecraft:armadillo",
+    {
+      "id": "naturalist:lion",
+      "required": false
+    },
+    {
+      "id": "naturalist:tiger",
+      "required": false
+    },
+    {
+      "id": "naturalist:zebra",
+      "required": false
+    },
+    {
+      "id": "naturalist:giraffe",
+      "required": false
+    },
+    {
+      "id": "naturalist:elephant",
+      "required": false
+    },
+    {
+      "id": "naturalist:rhino",
+      "required": false
+    },
+    {
+      "id": "naturalist:hippo",
+      "required": false
+    },
+    {
+      "id": "naturalist:vulture",
+      "required": false
+    },
+    {
+      "id": "naturalist:ostrich",
+      "required": false
+    },
+    {
+      "id": "naturalist:alligator",
+      "required": false
+    },
+    {
+      "id": "naturalist:komodo_dragon",
+      "required": false
+    },
+    {
+      "id": "naturalist:lizard",
+      "required": false
+    },
+    {
+      "id": "naturalist:snake",
+      "required": false
+    },
+    {
+      "id": "naturalist:tortoise",
+      "required": false
+    },
+    {
+      "id": "naturalist:desert_scorpion",
+      "required": false
+    },
+    {
+      "id": "naturalist:jungle_scorpion",
+      "required": false
+    },
+    {
+      "id": "naturalist:capybara",
+      "required": false
+    },
+    {
+      "id": "naturalist:butterfly",
+      "required": false
+    },
+    {
+      "id": "naturalist:caterpillar",
+      "required": false
+    },
+    {
+      "id": "naturalist:firefly",
+      "required": false
+    },
+    {
+      "id": "naturalist:dragonfly",
+      "required": false
+    },
+    {
+      "id": "naturalist:ant",
+      "required": false
+    }
+  ]
+}

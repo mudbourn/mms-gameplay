@@ -1,0 +1,167 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alexscaves:boundroid",
+      "required": false
+    },
+    {
+      "id": "alexscaves:ferrouslime",
+      "required": false
+    },
+    {
+      "id": "alexscaves:magnetron",
+      "required": false
+    },
+    {
+      "id": "alexscaves:mine_guardian",
+      "required": false
+    },
+    {
+      "id": "alexscaves:notor",
+      "required": false
+    },
+    {
+      "id": "alexscaves:nucleeper",
+      "required": false
+    },
+    {
+      "id": "alexscaves:tremorzilla",
+      "required": false
+    },
+    {
+      "id": "alexscaves:watcher",
+      "required": false
+    },
+    {
+      "id": "aerialhell:chained_god",
+      "required": false
+    },
+    {
+      "id": "aerialhell:aerial_tree_mimic",
+      "required": false
+    },
+    {
+      "id": "aerialhell:copper_pine_mimic",
+      "required": false
+    },
+    {
+      "id": "aerialhell:golden_beech_mimic",
+      "required": false
+    },
+    {
+      "id": "aerialhell:shadow_pine_mimic",
+      "required": false
+    },
+    {
+      "id": "aerialhell:crystal_golem",
+      "required": false
+    },
+    {
+      "id": "aerialhell:electro_spirit",
+      "required": false
+    },
+    {
+      "id": "aerialhell:ghost_slime_pirate",
+      "required": false
+    },
+    {
+      "id": "aerialhell:ghost_slime_ninja_pirate",
+      "required": false
+    },
+    {
+      "id": "aerialhell:kodama",
+      "required": false
+    },
+    {
+      "id": "aerialhell:lilith",
+      "required": false
+    },
+    {
+      "id": "aerialhell:lunatic_priest",
+      "required": false
+    },
+    {
+      "id": "aerialhell:mud_cycle_mage",
+      "required": false
+    },
+    {
+      "id": "aerialhell:mud_golem",
+      "required": false
+    },
+    {
+      "id": "aerialhell:shadow_automaton",
+      "required": false
+    },
+    {
+      "id": "aerialhell:shadow_flying_skull",
+      "required": false
+    },
+    {
+      "id": "aerialhell:stellar_ent",
+      "required": false
+    },
+    {
+      "id": "aerialhell:stellar_stone_automaton",
+      "required": false
+    },
+    {
+      "id": "aerialhell:torn_spirit",
+      "required": false
+    },
+    {
+      "id": "friendsandfoes:copper_golem",
+      "required": false
+    },
+    {
+      "id": "friendsandfoes:tuff_golem",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:ghost",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:golem",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:mimic",
+      "required": false
+    },
+    {
+      "id": "knightquest:ghosty",
+      "required": false
+    },
+    {
+      "id": "knightquest:samhain",
+      "required": false
+    },
+    {
+      "id": "orpiment:wisp",
+      "required": false
+    },
+    {
+      "id": "orpiment:wraith",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:endersoul_clone",
+      "required": false
+    },
+    {
+      "id": "takesapillage:clay_golem",
+      "required": false
+    },
+    {
+      "id": "enderscape:rubblemite",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:pumpkin_warden",
+      "required": false
+    },
+    "minecraft:iron_golem",
+    "minecraft:shulker"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "effects": [
+    {
+      "type": "thermoo:mob_effect",
+      "effects": [
+        {
+          "effect": "minecraft:resistance"
+        },
+        {
+          "effect": "minecraft:strength"
+        }
+      ]
+    }
+  ],
+  "entity_type": "#mms_gameplay:thermal/frost_native",
+  "interval": 40,
+  "temperature_scale_range": {
+    "max": -0.5
+  }
+}

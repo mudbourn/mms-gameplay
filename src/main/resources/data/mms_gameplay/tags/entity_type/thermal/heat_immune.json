@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "aerialhell:mummy",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:nightmare_horse",
+      "required": false
+    },
+    {
+      "id": "kobolds:witherbold",
+      "required": false
+    },
+    {
+      "id": "luminous_monsters:crimson_walker",
+      "required": false
+    },
+    {
+      "id": "nova_structures:sealing_ghast",
+      "required": false
+    },
+    {
+      "id": "nova_structures:sealing_ghast_boss",
+      "required": false
+    },
+    {
+      "id": "netherdescent:soul_ghast",
+      "required": false
+    },
+    {
+      "id": "undergroundworlds:wrapped",
+      "required": false
+    }
+  ]
+}

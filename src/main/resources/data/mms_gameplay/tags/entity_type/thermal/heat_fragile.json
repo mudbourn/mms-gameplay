@@ -1,0 +1,81 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alexscaves:caramel_cube",
+      "required": false
+    },
+    {
+      "id": "alexscaves:sweetish_fish",
+      "required": false
+    },
+    {
+      "id": "alexscaves:gingerbread_man",
+      "required": false
+    },
+    {
+      "id": "alexscaves:gummy_bear",
+      "required": false
+    },
+    {
+      "id": "friendsandfoes:penguin",
+      "required": false
+    },
+    {
+      "id": "nekomasfixed:drenched",
+      "required": false
+    },
+    {
+      "id": "nekomasfixed:rime",
+      "required": false
+    },
+    {
+      "id": "frostiful:chillager",
+      "required": false
+    },
+    {
+      "id": "frostiful:biter",
+      "required": false
+    },
+    {
+      "id": "frostiful:frostologer",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:frost_scorpion",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:ice_golem",
+      "required": false
+    },
+    {
+      "id": "luminous_monsters:icy_skeleton",
+      "required": false
+    },
+    {
+      "id": "luminous_monsters:icy_zombie",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:mutant_snow_golem",
+      "required": false
+    },
+    {
+      "id": "undergroundworlds:frozen_zombie",
+      "required": false
+    },
+    {
+      "id": "undergroundworlds:icy_creeper",
+      "required": false
+    },
+    {
+      "id": "variantsandventures:gelid",
+      "required": false
+    },
+    {
+      "id": "naturalist:mammoth",
+      "required": false
+    }
+  ]
+}

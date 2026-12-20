@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "#mms_gameplay:thermal/cold_fragile",
+    "#mms_gameplay:thermal/warm_hardy",
+    "#mms_gameplay:thermal/heat_native",
+    {
+      "id": "#thermoo:benefits_from_heat",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alexscaves:deep_one",
+      "required": false
+    },
+    {
+      "id": "alexscaves:deep_one_knight",
+      "required": false
+    },
+    {
+      "id": "alexscaves:deep_one_mage",
+      "required": false
+    },
+    {
+      "id": "alexscaves:sea_pig",
+      "required": false
+    },
+    {
+      "id": "alexscaves:trilocaris",
+      "required": false
+    },
+    {
+      "id": "alexscaves:tripodfish",
+      "required": false
+    },
+    {
+      "id": "alexscaves:hullbreaker",
+      "required": false
+    },
+    {
+      "id": "alexscaves:lanternfish",
+      "required": false
+    },
+    {
+      "id": "alexscaves:gossamer_worm",
+      "required": false
+    },
+    {
+      "id": "aerialhell:crystal_caterpillar",
+      "required": false
+    },
+    {
+      "id": "aerialhell:crystal_slime",
+      "required": false
+    },
+    {
+      "id": "aerialhell:crystal_spider",
+      "required": false
+    },
+    {
+      "id": "aerialhell:stellar_boar",
+      "required": false
+    },
+    {
+      "id": "aerialhell:stellar_chicken",
+      "required": false
+    },
+    {
+      "id": "friendsandfoes:barnacle",
+      "required": false
+    },
+    {
+      "id": "friendsandfoes:penguin",
+      "required": false
+    },
+    {
+      "id": "nekomasfixed:drenched",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:owlbear",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:baby_owlbear",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:werewolf",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:wild_wolf",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:baby_wild_wolf",
+      "required": false
+    },
+    {
+      "id": "undergroundworlds:abyssal_guardian",
+      "required": false
+    },
+    {
+      "id": "enderscape:drifter",
+      "required": false
+    },
+    {
+      "id": "enderscape:rustle",
+      "required": false
+    },
+    "minecraft:polar_bear",
+    "minecraft:stray",
+    "minecraft:goat",
+    "minecraft:llama",
+    "minecraft:trader_llama",
+    {
+      "id": "naturalist:bear",
+      "required": false
+    },
+    {
+      "id": "naturalist:black_bear",
+      "required": false
+    },
+    {
+      "id": "naturalist:mammoth",
+      "required": false
+    },
+    {
+      "id": "naturalist:deer",
+      "required": false
+    },
+    {
+      "id": "naturalist:boar",
+      "required": false
+    },
+    {
+      "id": "naturalist:turkey",
+      "required": false
+    }
+  ]
+}

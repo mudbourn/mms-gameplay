@@ -1,0 +1,169 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alexscaves:atlatitan",
+      "required": false
+    },
+    {
+      "id": "alexscaves:grottoceratops",
+      "required": false
+    },
+    {
+      "id": "alexscaves:relicheirus",
+      "required": false
+    },
+    {
+      "id": "alexscaves:subterranodon",
+      "required": false
+    },
+    {
+      "id": "alexscaves:tremorsaurus",
+      "required": false
+    },
+    {
+      "id": "alexscaves:vallumraptor",
+      "required": false
+    },
+    {
+      "id": "aerialhell:hell_spider",
+      "required": false
+    },
+    {
+      "id": "aerialhell:sandy_sheep",
+      "required": false
+    },
+    {
+      "id": "aerialhell:venomous_snake",
+      "required": false
+    },
+    {
+      "id": "friendsandfoes:crab",
+      "required": false
+    },
+    {
+      "id": "friendsandfoes:mauler",
+      "required": false
+    },
+    {
+      "id": "nekomasfixed:termite",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:desert_scorpion",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:hyena",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:baby_hyena",
+      "required": false
+    },
+    {
+      "id": "knightquest:lizzy",
+      "required": false
+    },
+    {
+      "id": "knightquest:momma_lizzy",
+      "required": false
+    },
+    {
+      "id": "luminous_monsters:savanna_skeleton",
+      "required": false
+    },
+    {
+      "id": "luminous_monsters:savanna_zombie",
+      "required": false
+    },
+    {
+      "id": "orpiment:tar_cube",
+      "required": false
+    },
+    {
+      "id": "netherdescent:hornet",
+      "required": false
+    },
+    {
+      "id": "undergroundworlds:jungle_zombie",
+      "required": false
+    },
+    {
+      "id": "uselessreptile:wyvern",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:devilfish",
+      "required": false
+    },
+    {
+      "id": "naturalist:lion",
+      "required": false
+    },
+    {
+      "id": "naturalist:tiger",
+      "required": false
+    },
+    {
+      "id": "naturalist:zebra",
+      "required": false
+    },
+    {
+      "id": "naturalist:giraffe",
+      "required": false
+    },
+    {
+      "id": "naturalist:elephant",
+      "required": false
+    },
+    {
+      "id": "naturalist:rhino",
+      "required": false
+    },
+    {
+      "id": "naturalist:hippo",
+      "required": false
+    },
+    {
+      "id": "naturalist:vulture",
+      "required": false
+    },
+    {
+      "id": "naturalist:ostrich",
+      "required": false
+    },
+    {
+      "id": "naturalist:alligator",
+      "required": false
+    },
+    {
+      "id": "naturalist:komodo_dragon",
+      "required": false
+    },
+    {
+      "id": "naturalist:lizard",
+      "required": false
+    },
+    {
+      "id": "naturalist:snake",
+      "required": false
+    },
+    {
+      "id": "naturalist:tortoise",
+      "required": false
+    },
+    {
+      "id": "naturalist:desert_scorpion",
+      "required": false
+    },
+    {
+      "id": "naturalist:jungle_scorpion",
+      "required": false
+    },
+    {
+      "id": "naturalist:capybara",
+      "required": false
+    }
+  ]
+}

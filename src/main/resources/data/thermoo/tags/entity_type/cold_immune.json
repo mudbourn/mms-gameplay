@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "#mms_gameplay:thermal/frost_native",
+    "#mms_gameplay:thermal/inert"
+  ]
+}

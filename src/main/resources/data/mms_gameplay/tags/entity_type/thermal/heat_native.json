@@ -1,0 +1,49 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alexscaves:luxtructosaurus",
+      "required": false
+    },
+    {
+      "id": "aerialhell:fire_spirit",
+      "required": false
+    },
+    {
+      "id": "nekomasfixed:wildfire",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:fire_ghost",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:hell_ogre",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:imp",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:nether_scorpion",
+      "required": false
+    },
+    {
+      "id": "knightquest:netherman",
+      "required": false
+    },
+    {
+      "id": "netherdescent:pendorite_blaze",
+      "required": false
+    },
+    {
+      "id": "netherdescent:soul_blaze",
+      "required": false
+    },
+    {
+      "id": "uselessreptile:magmamuncher",
+      "required": false
+    }
+  ]
+}

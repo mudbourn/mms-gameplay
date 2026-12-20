@@ -1,0 +1,22 @@
+{
+  "effects": [
+    {
+      "type": "thermoo:attribute_modifier",
+      "attribute_type": "minecraft:movement_speed",
+      "id": "mms_gameplay:temperature_effect.chilled_speed",
+      "operation": "add_multiplied_base",
+      "value": -0.25
+    },
+    {
+      "type": "thermoo:attribute_modifier",
+      "attribute_type": "minecraft:attack_damage",
+      "id": "mms_gameplay:temperature_effect.chilled_damage",
+      "operation": "add_multiplied_base",
+      "value": -0.2
+    }
+  ],
+  "entity_type": "#mms_gameplay:thermal/chills",
+  "temperature_scale_range": {
+    "max": -0.4
+  }
+}

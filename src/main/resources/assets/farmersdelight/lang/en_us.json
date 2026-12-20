@@ -1,0 +1,23 @@
+{
+  "item.farmersdelight.cod_slice": "Raw White Fish Slice",
+  "item.farmersdelight.cooked_cod_slice": "Cooked White Fish Slice",
+  "item.farmersdelight.salmon_slice": "Raw River Fish Slice",
+  "item.farmersdelight.cooked_salmon_slice": "Cooked River Fish Slice",
+  "item.farmersdelight.chicken_cuts": "Raw Poultry Cuts",
+  "item.farmersdelight.cooked_chicken_cuts": "Cooked Poultry Cuts",
+  "item.farmersdelight.mutton_chops": "Raw Chops",
+  "item.farmersdelight.cooked_mutton_chops": "Cooked Chops",
+  "item.farmersdelight.roasted_mutton_chops": "Roasted Chops",
+  "item.farmersdelight.minced_beef": "Minced Red Meat",
+  "item.farmersdelight.beef_patty": "Meat Patty",
+  "tag.item.c.foods.raw_beef": "Raw Red Meat",
+  "tag.item.c.foods.cooked_beef": "Cooked Red Meat",
+  "tag.item.c.foods.raw_mutton": "Raw Lean Meat",
+  "tag.item.c.foods.cooked_mutton": "Cooked Lean Meat",
+  "tag.item.c.foods.raw_chicken": "Raw White Meat",
+  "tag.item.c.foods.cooked_chicken": "Cooked White Meat",
+  "tag.item.c.foods.raw_cod": "Raw White Fish",
+  "tag.item.c.foods.cooked_cod": "Cooked White Fish",
+  "tag.item.c.foods.raw_salmon": "Raw River Fish",
+  "tag.item.c.foods.cooked_salmon": "Cooked River Fish"
+}
