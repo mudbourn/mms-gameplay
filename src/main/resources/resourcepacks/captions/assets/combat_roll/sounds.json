@@ -1,0 +1,9 @@
+{
+  "roll": {
+    "sounds": [
+      "combat_roll:roll"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.combat_roll.roll"
+  }
+}

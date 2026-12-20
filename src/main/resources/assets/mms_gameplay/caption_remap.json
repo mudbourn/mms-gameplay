@@ -1,0 +1,193 @@
+{
+  "rows": [
+    {
+      "entity": "aerialhell:volucite_golem",
+      "sounds": {
+        "minecraft:entity.iron_golem.attack": "subtitles.mms_gameplay.volucite_golem.attack",
+        "minecraft:entity.iron_golem.death": "subtitles.mms_gameplay.volucite_golem.death",
+        "minecraft:entity.iron_golem.hurt": "subtitles.mms_gameplay.volucite_golem.hurt"
+      }
+    },
+    {
+      "entity": "aerialhell:mud_golem",
+      "sounds": {
+        "minecraft:entity.iron_golem.attack": "subtitles.mms_gameplay.mud_golem.attack",
+        "minecraft:entity.iron_golem.death": "subtitles.mms_gameplay.mud_golem.death",
+        "minecraft:entity.iron_golem.hurt": "subtitles.mms_gameplay.mud_golem.hurt"
+      }
+    },
+    {
+      "entity": "aerialhell:mud_spectral_golem",
+      "sounds": {
+        "minecraft:entity.iron_golem.attack": "subtitles.mms_gameplay.mud_spectral_golem.attack",
+        "minecraft:entity.iron_golem.death": "subtitles.mms_gameplay.mud_spectral_golem.death",
+        "minecraft:entity.iron_golem.hurt": "subtitles.mms_gameplay.mud_spectral_golem.hurt"
+      }
+    },
+    {
+      "entity": "aerialhell:crystal_golem",
+      "sounds": {
+        "minecraft:entity.iron_golem.attack": "subtitles.mms_gameplay.crystal_golem.attack",
+        "minecraft:entity.iron_golem.death": "subtitles.mms_gameplay.crystal_golem.death",
+        "minecraft:entity.iron_golem.hurt": "subtitles.mms_gameplay.crystal_golem.hurt"
+      }
+    },
+    {
+      "entity": "aerialhell:chained_god",
+      "sounds": {
+        "minecraft:entity.iron_golem.attack": "subtitles.mms_gameplay.chained_god.attack"
+      }
+    },
+    {
+      "entity": "aerialhell:lunatic_priest",
+      "sounds": {
+        "minecraft:entity.iron_golem.attack": "subtitles.mms_gameplay.lunatic_priest.attack"
+      }
+    },
+    {
+      "entity": "aerialhell:lilith",
+      "sounds": {
+        "minecraft:entity.ravager.hurt": "subtitles.mms_gameplay.lilith.hurt"
+      }
+    },
+    {
+      "entity": "aerialhell:mud_soldier",
+      "sounds": {
+        "minecraft:entity.wither_skeleton.ambient": "subtitles.mms_gameplay.mud_soldier.ambient",
+        "minecraft:entity.wither_skeleton.death": "subtitles.mms_gameplay.mud_soldier.death",
+        "minecraft:entity.wither_skeleton.hurt": "subtitles.mms_gameplay.mud_soldier.hurt"
+      }
+    },
+    {
+      "entity": "aerialhell:mud_spectral_soldier",
+      "sounds": {
+        "minecraft:entity.wither_skeleton.ambient": "subtitles.mms_gameplay.mud_spectral_soldier.ambient",
+        "minecraft:entity.wither_skeleton.death": "subtitles.mms_gameplay.mud_spectral_soldier.death",
+        "minecraft:entity.wither_skeleton.hurt": "subtitles.mms_gameplay.mud_spectral_soldier.hurt"
+      }
+    },
+    {
+      "entity": "aerialhell:mud_cycle_mage",
+      "sounds": {
+        "minecraft:entity.wither_skeleton.ambient": "subtitles.mms_gameplay.mud_cycle_mage.ambient",
+        "minecraft:entity.wither_skeleton.death": "subtitles.mms_gameplay.mud_cycle_mage.death",
+        "minecraft:entity.wither_skeleton.hurt": "subtitles.mms_gameplay.mud_cycle_mage.hurt",
+        "minecraft:entity.wither.death": "subtitles.mms_gameplay.mud_cycle_mage.death"
+      }
+    },
+    {
+      "entity": "aerialhell:mud_spectral_cycle_mage",
+      "sounds": {
+        "minecraft:entity.wither_skeleton.ambient": "subtitles.mms_gameplay.mud_spectral_cycle_mage.ambient",
+        "minecraft:entity.wither_skeleton.death": "subtitles.mms_gameplay.mud_spectral_cycle_mage.death",
+        "minecraft:entity.wither_skeleton.hurt": "subtitles.mms_gameplay.mud_spectral_cycle_mage.hurt"
+      }
+    },
+    {
+      "entity": "aerialhell:shadow_flying_skull",
+      "sounds": {
+        "minecraft:entity.wither_skeleton.ambient": "subtitles.mms_gameplay.shadow_flying_skull.ambient",
+        "minecraft:entity.wither_skeleton.death": "subtitles.mms_gameplay.shadow_flying_skull.death",
+        "minecraft:entity.wither_skeleton.hurt": "subtitles.mms_gameplay.shadow_flying_skull.hurt",
+        "minecraft:entity.evoker_fangs.attack": "subtitles.mms_gameplay.shadow_flying_skull.attack"
+      }
+    },
+    {
+      "entity": "aerialhell:mummy",
+      "sounds": {
+        "minecraft:entity.husk.ambient": "subtitles.mms_gameplay.mummy.ambient",
+        "minecraft:entity.husk.death": "subtitles.mms_gameplay.mummy.death",
+        "minecraft:entity.husk.hurt": "subtitles.mms_gameplay.mummy.hurt"
+      }
+    },
+    {
+      "entity": "aerialhell:verdigris_zombie",
+      "sounds": {
+        "minecraft:entity.zombie.ambient": "subtitles.mms_gameplay.verdigris_zombie.ambient",
+        "minecraft:entity.zombie.death": "subtitles.mms_gameplay.verdigris_zombie.death",
+        "minecraft:entity.zombie.hurt": "subtitles.mms_gameplay.verdigris_zombie.hurt"
+      }
+    },
+    {
+      "entity": "aerialhell:crystal_slime",
+      "sounds": {
+        "minecraft:entity.slime.attack": "subtitles.mms_gameplay.crystal_slime.attack",
+        "minecraft:entity.slime.death_small": "subtitles.mms_gameplay.crystal_slime.death",
+        "minecraft:entity.slime.hurt_small": "subtitles.mms_gameplay.crystal_slime.hurt"
+      }
+    },
+    {
+      "entity": "alexscaves:deep_one",
+      "sounds": {
+        "minecraft:entity.hostile.hurt": "subtitles.mms_gameplay.deep_one.hurt",
+        "minecraft:entity.hostile.death": "subtitles.mms_gameplay.deep_one.death"
+      }
+    },
+    {
+      "entity": "alexscaves:deep_one_knight",
+      "sounds": {
+        "minecraft:entity.hostile.hurt": "subtitles.mms_gameplay.deep_one_knight.hurt",
+        "minecraft:entity.hostile.death": "subtitles.mms_gameplay.deep_one_knight.death"
+      }
+    },
+    {
+      "entity": "alexscaves:deep_one_mage",
+      "sounds": {
+        "minecraft:entity.hostile.hurt": "subtitles.mms_gameplay.deep_one_mage.hurt",
+        "minecraft:entity.hostile.death": "subtitles.mms_gameplay.deep_one_mage.death"
+      }
+    },
+    {
+      "entity": "takesapillage:archer",
+      "sounds": {
+        "minecraft:entity.pillager.ambient": "subtitles.mms_gameplay.archer.ambient",
+        "minecraft:entity.pillager.death": "subtitles.mms_gameplay.archer.death",
+        "minecraft:entity.pillager.hurt": "subtitles.mms_gameplay.archer.hurt",
+        "minecraft:entity.skeleton.shoot": "subtitles.mms_gameplay.archer.shoot"
+      }
+    },
+    {
+      "entity": "takesapillage:skirmisher",
+      "sounds": {
+        "minecraft:entity.vindicator.ambient": "subtitles.mms_gameplay.skirmisher.ambient",
+        "minecraft:entity.vindicator.death": "subtitles.mms_gameplay.skirmisher.death",
+        "minecraft:entity.vindicator.hurt": "subtitles.mms_gameplay.skirmisher.hurt"
+      }
+    },
+    {
+      "entity": "takesapillage:clay_golem",
+      "sounds": {
+        "minecraft:entity.iron_golem.attack": "subtitles.mms_gameplay.clay_golem.attack",
+        "minecraft:entity.iron_golem.death": "subtitles.mms_gameplay.clay_golem.death",
+        "minecraft:entity.iron_golem.hurt": "subtitles.mms_gameplay.clay_golem.hurt"
+      }
+    },
+    {
+      "entity": "undergroundworlds:wrapped",
+      "sounds": {
+        "minecraft:entity.husk.ambient": "subtitles.mms_gameplay.wrapped.ambient",
+        "minecraft:entity.husk.death": "subtitles.mms_gameplay.wrapped.death",
+        "minecraft:entity.husk.hurt": "subtitles.mms_gameplay.wrapped.hurt"
+      }
+    },
+    {
+      "entity": "undergroundworlds:jungle_bee",
+      "sounds": {
+        "minecraft:entity.bee.death": "subtitles.mms_gameplay.jungle_bee.death",
+        "minecraft:entity.bee.hurt": "subtitles.mms_gameplay.jungle_bee.hurt"
+      }
+    },
+    {
+      "entity": "friendsandfoes:illusioner",
+      "sounds": {
+        "minecraft:entity.skeleton.shoot": "subtitles.mms_gameplay.illusioner.shoot"
+      }
+    },
+    {
+      "entity": "guardvillagers:guard",
+      "sounds": {
+        "minecraft:entity.skeleton.shoot": "subtitles.mms_gameplay.guard.shoot"
+      }
+    }
+  ]
+}

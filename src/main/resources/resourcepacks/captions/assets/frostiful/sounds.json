@@ -1,0 +1,19 @@
+{
+  "entity.frostiful.wind.generic.woosh": {
+    "sounds": [
+      "frostiful:entity/wind/woosh"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.frostiful.entity.frostiful.wind.generic.woosh"
+  },
+  "block.frostiful.packed_snow.fall": {
+    "sounds": [
+      "frostiful:block/packed_snow/step1",
+      "frostiful:block/packed_snow/step2",
+      "frostiful:block/packed_snow/step3",
+      "frostiful:block/packed_snow/step4"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.block.generic.fall"
+  }
+}

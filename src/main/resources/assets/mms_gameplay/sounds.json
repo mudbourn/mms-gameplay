@@ -1,0 +1,17 @@
+{
+  "item.hang_glider.opens": {
+    "sounds": [
+      "mms_gameplay:hang_glider/open_1",
+      "mms_gameplay:hang_glider/open_2",
+      "mms_gameplay:hang_glider/open_3"
+    ],
+    "subtitle": "subtitle.mms_gameplay.hang_glider_opens"
+  },
+  "generic.wind": {
+    "sounds": [
+      "mms_gameplay:wind/1",
+      "mms_gameplay:wind/2",
+      "mms_gameplay:wind/3"
+    ]
+  }
+}

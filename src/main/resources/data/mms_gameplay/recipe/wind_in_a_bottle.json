@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "minecraft:wind_charge"
+  ],
+  "result": {
+    "id": "mms_gameplay:wind_in_a_bottle"
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "anchor_slam": {
+    "sounds": [
+      "bettercombat:anchor_slam-01"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.bettercombat.anchor_slam"
+  },
+  "axe_slash": {
+    "sounds": [
+      "bettercombat:axe_slash-01"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.bettercombat.axe_slash"
+  },
+  "claymore_swing": {
+    "sounds": [
+      "bettercombat:claymore_swing-01"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.bettercombat.claymore_swing"
+  },
+  "claymore_stab": {
+    "sounds": [
+      "bettercombat:claymore_stab-01"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.bettercombat.claymore_stab"
+  },
+  "claymore_slam": {
+    "sounds": [
+      {
+        "name": "bettercombat:claymore_slam-01",
+        "pitch": 0.87
+      }
+    ],
+    "replace": true,
+    "subtitle": "subtitles.bettercombat.claymore_slam"
+  },
+  "dagger_slash": {
+    "sounds": [
+      "bettercombat:dagger_slash-01"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.bettercombat.dagger_slash"
+  },
+  "double_axe_swing": {
+    "sounds": [
+      "bettercombat:double_axe_swing-01"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.bettercombat.double_axe_swing"
+  },
+  "fist_punch": {
+    "sounds": [
+      "bettercombat:fist_punch-01"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.bettercombat.fist_punch"
+  },
+  "glaive_slash_quick": {
+    "sounds": [
+      "bettercombat:glaive_slash-01"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.bettercombat.glaive_slash_quick"
+  },
+  "glaive_slash_slow": {
+    "sounds": [
+      "bettercombat:glaive_slash-02"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.bettercombat.glaive_slash_slow"
+  },
+  "hammer_slam": {
+    "sounds": [
+      "bettercombat:hammer_slam-01"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.bettercombat.hammer_slam"
+  },
+  "katana_slash": {
+    "sounds": [
+      "bettercombat:katana_slash-01"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.bettercombat.katana_slash"
+  },
+  "mace_slam": {
+    "sounds": [
+      "bettercombat:mace_slam-01"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.bettercombat.mace_slam"
+  },
+  "mace_slash": {
+    "sounds": [
+      "bettercombat:mace_slash-01"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.bettercombat.mace_slash"
+  },
+  "pickaxe_swing": {
+    "sounds": [
+      "bettercombat:pickaxe_swing-01"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.bettercombat.pickaxe_swing"
+  },
+  "rapier_slash": {
+    "sounds": [
+      "bettercombat:rapier_slash-01"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.bettercombat.rapier_slash"
+  },
+  "rapier_stab": {
+    "sounds": [
+      "bettercombat:rapier_stab-01"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.bettercombat.rapier_stab"
+  },
+  "scythe_slash": {
+    "sounds": [
+      "bettercombat:scythe_slash-01"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.bettercombat.scythe_slash"
+  },
+  "spear_stab": {
+    "sounds": [
+      "bettercombat:spear_stab-01"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.bettercombat.spear_stab"
+  },
+  "staff_slam": {
+    "sounds": [
+      "bettercombat:staff_slam-01"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.bettercombat.staff_slam"
+  },
+  "staff_slash": {
+    "sounds": [
+      "bettercombat:staff_slash-01"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.bettercombat.staff_slash"
+  },
+  "staff_spin": {
+    "sounds": [
+      "bettercombat:staff_spin-01"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.bettercombat.staff_spin"
+  },
+  "staff_stab": {
+    "sounds": [
+      "bettercombat:staff_stab-01"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.bettercombat.staff_stab"
+  },
+  "sickle_slash": {
+    "sounds": [
+      "bettercombat:sickle_slash-01"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.bettercombat.sickle_slash"
+  },
+  "sword_slash": {
+    "sounds": [
+      "bettercombat:sword_slash-01"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.bettercombat.sword_slash"
+  },
+  "wand_swing": {
+    "sounds": [
+      "bettercombat:wand_swing-01"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.bettercombat.wand_swing"
+  }
+}

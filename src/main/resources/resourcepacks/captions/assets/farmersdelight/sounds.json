@@ -1,0 +1,16 @@
+{
+  "item.skillet.attack.strong": {
+    "sounds": [
+      "farmersdelight:block/skillet/attack_strong"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.farmersdelight.item.skillet.attack.strong"
+  },
+  "item.skillet.attack.weak": {
+    "sounds": [
+      "farmersdelight:block/skillet/attack_weak"
+    ],
+    "replace": true,
+    "subtitle": "subtitles.farmersdelight.item.skillet.attack.weak"
+  }
+}

@@ -15,6 +15,8 @@ features.
 - Happy ghasts: faster when ridden, and faster again while the rider sprints.
 - Copper golems: sort bundles and shulker boxes by their contents, keep taking
   the item they last carried, and work faster.
+- Hang gliders: dyeable and special gliders that ride the air, with fire and
+  lava updrafts, plus Wind in a Bottle for a burst of speed.
 - Stonecutters: standing on one hurts, except for villagers. Many more blocks
   can be cut.
 - Recipes: craftable chainmail armor, iron chains from nuggets, and a few

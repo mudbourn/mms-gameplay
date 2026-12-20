@@ -1,6 +1,8 @@
 package info.mudbourn.mmsgameplay;
 
+import info.mudbourn.mmsgameplay.bundle.BundleOpening;
 import info.mudbourn.mmsgameplay.ghast.GhastBoost;
+import info.mudbourn.mmsgameplay.glider.Gliders;
 import info.mudbourn.mmsgameplay.thermal.ThermalProfiles;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.loader.api.FabricLoader;
@@ -20,6 +22,8 @@ public class MmsGameplay implements ModInitializer {
     @Override
     public void onInitialize() {
         GhastBoost.register();
+        Gliders.register();
+        BundleOpening.register();
         if (FabricLoader.getInstance().isModLoaded("thermoo")) {
             ThermalProfiles.register();
         }

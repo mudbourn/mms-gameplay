@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:adventure/root",
+  "criteria": {
+    "any_item": {
+      "conditions": {
+        "distance": {
+          "absolute": {
+            "min": 5.0
+          }
+        }
+      },
+      "trigger": "mms_gameplay:fly_with_glider"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.into_the_skies.description"
+    },
+    "icon": {
+      "id": "mms_gameplay:hang_glider"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.into_the_skies.title"
+    }
+  },
+  "requirements": [
+    [
+      "any_item"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

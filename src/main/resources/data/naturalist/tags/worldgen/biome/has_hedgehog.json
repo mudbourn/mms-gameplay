@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#biomeswevegone:forest",
+      "required": false
+    },
+    {
+      "id": "#biomeswevegone:plains",
+      "required": false
+    }
+  ]
+}

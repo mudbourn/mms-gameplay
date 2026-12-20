@@ -1,3 +1,16 @@
 {
-  "death.attack.stonecutter": "%1$s cut itself to death with a Stonecutter"
+  "death.attack.stonecutter": "%1$s cut itself to death with a Stonecutter",
+  "item.mms_gameplay.wind_in_a_bottle": "Wind in a Bottle",
+  "item.mms_gameplay.infinite_wind_in_a_bottle": "Infinite Wind in a Bottle",
+  "item.mms_gameplay.hang_glider": "Hang Glider",
+  "item.mms_gameplay.cherry_hang_glider": "Cherry Hang Glider",
+  "item.mms_gameplay.sculk_hang_glider": "Sculk Hang Glider",
+  "item.mms_gameplay.azalea_hang_glider": "Azalea Hang Glider",
+  "item.mms_gameplay.tater_hang_glider": "Tater Hang Glider",
+  "item.mms_gameplay.phantom_hang_glider": "Phantom Hang Glider",
+  "itemgroup.mms_gameplay.hang_gliders": "Hang Gliders",
+  "subtitle.mms_gameplay.hang_glider_opens": "Hang Glider opens",
+  "advancements.mms_gameplay.into_the_skies.title": "Into The Skies!",
+  "advancements.mms_gameplay.into_the_skies.description": "Use the Hang Glider for the first time!",
+  "stat.mms_gameplay.glide_one_cm": "Distance by Glider"
 }

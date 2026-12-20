@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "mms_gameplay:glider",
+  "key": {
+    "i": "minecraft:stick",
+    "p": "minecraft:phantom_membrane",
+    "w": "minecraft:white_wool"
+  },
+  "pattern": [
+    "pww",
+    "ipw",
+    " ip"
+  ],
+  "result": {
+    "id": "mms_gameplay:hang_glider"
+  }
+}

@@ -7,6 +7,7 @@ import com.github.thedeathlycow.thermoo.api.core.v2.event.EnvironmentTickContext
 import com.github.thedeathlycow.thermoo.api.core.v2.event.LivingEntityTemperatureTickEvents;
 import com.github.thedeathlycow.thermoo.api.core.v2.source.TemperatureSources;
 import com.github.thedeathlycow.thermoo.api.entity.v1.ThermooAttributes;
+import com.github.thedeathlycow.thermoo.api.environment.v2.EnvironmentLookup;
 import com.github.thedeathlycow.thermoo.api.environment.v2.component.EnvironmentComponentTypes;
 import info.mudbourn.mmsgameplay.MmsGameplay;
 import net.minecraft.core.Holder;
@@ -38,6 +39,8 @@ public final class ThermalProfiles {
 
     private static final float AREA_CAP = 0.75F;
 
+    private static final int AREA_INTERVAL = 20;
+
     private static final double PLAYER_RANGE = 64.0D;
 
     private ThermalProfiles() {}
@@ -52,21 +55,25 @@ public final class ThermalProfiles {
         resistance(ThermooAttributes.HEAT_RESISTANCE, WARM_HARDY, 0.25D, HEAT_FRAGILE, -0.5D);
         // END attribute bases
 
-        LivingEntityTemperatureTickEvents.getTemperatureChange(TemperatureSources.ENVIRONMENT)
+        // OPEN Thermoo refuses mods on the environment source and gives mobs no area lookup, so the passive tick does it
+        LivingEntityTemperatureTickEvents.getTemperatureChange(TemperatureSources.PASSIVE)
             .register(ThermalProfiles::areaChange);
+        // END
     }
 
     // OPEN area tick
     private static int areaChange(EnvironmentTickContext<? extends LivingEntity> context) {
         LivingEntity entity = context.affected();
-        if (entity instanceof Player) {
+        if (entity instanceof Player || (entity.tickCount + entity.getId()) % AREA_INTERVAL != 0) {
             return 0;
         }
         if (context.level().getNearestPlayer(entity, PLAYER_RANGE) == null) {
             return 0;
         }
 
-        TemperatureRecord record = context.components().get(EnvironmentComponentTypes.TEMPERATURE);
+        TemperatureRecord record = EnvironmentLookup.getInstance()
+            .findEnvironmentComponents(context.level(), context.pos())
+            .get(EnvironmentComponentTypes.TEMPERATURE);
         if (record == null) {
             return 0;
         }

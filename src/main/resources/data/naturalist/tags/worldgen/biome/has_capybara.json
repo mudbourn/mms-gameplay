@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#biomeswevegone:jungle",
+      "required": false
+    },
+    {
+      "id": "#biomeswevegone:swamp",
+      "required": false
+    }
+  ]
+}

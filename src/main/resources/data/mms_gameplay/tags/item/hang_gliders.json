@@ -1,0 +1,9 @@
+{
+  "values": [
+    "mms_gameplay:hang_glider",
+    {
+      "id": "#mms_gameplay:special_hang_gliders",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "mms_gameplay:item/hang_glider",
+  "textures": {
+    "material": "mms_gameplay:item/hang_glider_sculk"
+  }
+}

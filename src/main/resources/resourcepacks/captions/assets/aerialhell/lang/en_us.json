@@ -1,0 +1,17 @@
+{
+  "subtitles.aerialhell.advancement.classic": "Advancement made",
+  "subtitles.aerialhell.advancement.lunatic": "Advancement made",
+  "subtitles.aerialhell.advancement.secret": "Advancement made",
+  "subtitles.aerialhell.advancement.story": "Advancement made",
+  "subtitles.aerialhell.block.aerial_hell_portal.ambient": "Portal whooshes",
+  "subtitles.aerialhell.entity.stellar_stone_automaton.activation": "Stellar Stone Automaton activates",
+  "subtitles.aerialhell.entity.stellar_stone_automaton.death": "Stellar Stone Automaton dies",
+  "subtitles.aerialhell.entity.stellar_stone_automaton.hurt": "Stellar Stone Automaton hurts",
+  "subtitles.aerialhell.entity.volucite_golem.beam": "Volucite Golem fires beam",
+  "subtitles.aerialhell.entity.warden_volucite_golem.activation": "Warden Volucite Golem activates",
+  "subtitles.aerialhell.entity.warden_volucite_golem.ambient": "Warden Volucite Golem rumbles",
+  "subtitles.aerialhell.entity.warden_volucite_golem.death": "Warden Volucite Golem dies",
+  "subtitles.aerialhell.entity.warden_volucite_golem.hurt": "Warden Volucite Golem hurts",
+  "subtitles.aerialhell.item.forgotten_battle_trident.use": "Forgotten Battle Trident activates",
+  "subtitles.aerialhell.item.shears.shear": "Shears snip"
+}
