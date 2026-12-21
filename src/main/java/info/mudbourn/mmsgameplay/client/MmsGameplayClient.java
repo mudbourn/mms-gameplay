@@ -1,5 +1,6 @@
 package info.mudbourn.mmsgameplay.client;
 
+import info.mudbourn.mmsgameplay.client.bestiary.BestiaryDock;
 import info.mudbourn.mmsgameplay.client.bestiary.ClientBestiary;
 import info.mudbourn.mmsgameplay.client.caption.CaptionPack;
 import info.mudbourn.mmsgameplay.client.caption.CaptionRemap;
@@ -18,5 +19,7 @@ public class MmsGameplayClient implements ClientModInitializer {
         CaptionRemap.register();
 
         ClientBestiary.register();
+
+        BestiaryDock.register();
     }
 }

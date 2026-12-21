@@ -29,7 +29,6 @@
   "client": [
     "advancement.ClientAdvancementsMixin",
     "bestiary.AbstractRecipeBookScreenMixin",
-    "bestiary.CreativeModeInventoryScreenMixin",
     "bestiary.PictureInPictureRendererMixin",
     "bestiary.RecipeBookComponentMixin",
     "anvil.AnvilScreenMixin",

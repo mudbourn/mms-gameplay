@@ -17,7 +17,7 @@ features.
   the item they last carried, and work faster.
 - Hang gliders: dyeable and special gliders that ride the air, with fire and
   lava updrafts, plus Wind in a Bottle for a burst of speed.
-- Bestiary: a button in the inventory, in place of the recipe book, opens a list
+- Bestiary: a tab on the edge of the survival and creative inventories opens a list
   of every mob with a 3D model. Looking at a mob or dying to it adds its name,
   and killing one fills in its stats, habitats and drops. Passive mobs are filled
   in on sight. Creative mode shows every entry in full, with its mob id.
