@@ -1,0 +1,15 @@
+{
+  "display": {
+    "icon": {"id": "alexscaves:cave_book"},
+    "title": {"translate": "advancements.mms_gameplay.rewrite.alexscaves.alexscaves.cave_book.title"},
+    "description": {"translate": "advancements.mms_gameplay.rewrite.alexscaves.alexscaves.cave_book.description"}
+  },
+  "parent": "alexscaves:alexscaves/cave_tablet",
+  "criteria": {
+    "cave_book": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {"items": [{"items": ["alexscaves:cave_book"]}]}
+    }
+  },
+  "requirements": [["cave_book"]]
+}

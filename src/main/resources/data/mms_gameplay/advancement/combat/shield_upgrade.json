@@ -1,0 +1,59 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "expanded_weaponry",
+        "mms_weapons",
+        "paladins"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:combat/kite_block",
+  "criteria": {
+    "item": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mms_weapons:phoenix_kite_shield",
+              "paladins:iron_kite_shield",
+              "paladins:netherite_kite_shield",
+              "expanded_weaponry:diamond_shield",
+              "expanded_weaponry:golden_shield",
+              "expanded_weaponry:iron_shield",
+              "expanded_weaponry:netherite_shield",
+              "mms_weapons:azurite_shield",
+              "mms_weapons:lunatic_shield",
+              "mms_weapons:magmatic_gel_shield",
+              "mms_weapons:obsidian_shield",
+              "mms_weapons:phoenix_shield",
+              "mms_weapons:ruby_shield",
+              "mms_weapons:shadoline_shield",
+              "mms_weapons:shadow_shield",
+              "mms_weapons:stellar_stone_shield",
+              "mms_weapons:volucite_shield"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.combat.shield_upgrade.description"
+    },
+    "icon": {
+      "id": "mms_weapons:phoenix_kite_shield"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.combat.shield_upgrade.title"
+    }
+  },
+  "requirements": [
+    [
+      "item"
+    ]
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "parent": "minecraft:bountiful-fishroot2",
+  "criteria": {
+    "get_blue_lobster": {
+      "conditions": {"items": [{"items": "bountiful-fish:blue_lobster"}]},
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {"translate": "advancements.mms_gameplay.rewrite.minecraft.bountiful-fishget_blue_lobster.description"},
+    "frame": "goal",
+    "hidden": true,
+    "icon": {
+      "count": 1,
+      "id": "bountiful-fish:blue_lobster"
+    },
+    "title": {"translate": "advancements.mms_gameplay.rewrite.minecraft.bountiful-fishget_blue_lobster.title"}
+  },
+  "requirements": [["get_blue_lobster"]],
+  "sends_telemetry_event": true
+}

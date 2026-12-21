@@ -1,0 +1,22 @@
+{
+  "parent": "minecraft:bountiful-fishroot2",
+  "criteria": {
+    "get_amefish": {
+      "conditions": {"items": [{"items": "bountiful-fish:amethyst_fish"}]},
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {"translate": "advancements.mms_gameplay.rewrite.minecraft.bountiful-fishget_amefish.description"},
+    "frame": "goal",
+    "hidden": true,
+    "icon": {
+      "count": 1,
+      "id": "bountiful-fish:amethyst_fish"
+    },
+    "title": {"translate": "advancements.mms_gameplay.rewrite.minecraft.bountiful-fishget_amefish.title"}
+  },
+  "requirements": [["get_amefish"]],
+  "sends_telemetry_event": true
+}

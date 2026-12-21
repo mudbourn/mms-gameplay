@@ -1,0 +1,32 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_origins"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:origin/root",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.origin.fairy.root.description"
+    },
+    "icon": {
+      "id": "minecraft:pink_petals"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.origin.fairy.root.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

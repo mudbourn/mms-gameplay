@@ -1,0 +1,32 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_origins"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:origin/root",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.origin.floran.root.description"
+    },
+    "icon": {
+      "id": "minecraft:oak_sapling"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.origin.floran.root.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

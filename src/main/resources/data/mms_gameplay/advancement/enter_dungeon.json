@@ -1,0 +1,43 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_dungeons"
+      ]
+    }
+  ],
+  "parent": "minecraft:adventure/root",
+  "criteria": {
+    "enter_dungeon": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "dimension": "mms_dungeons:dungeon"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.enter_dungeon.description"
+    },
+    "icon": {
+      "id": "mms_dungeons:recovery_cross"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.enter_dungeon.title"
+    }
+  },
+  "requirements": [
+    [
+      "enter_dungeon"
+    ]
+  ]
+}

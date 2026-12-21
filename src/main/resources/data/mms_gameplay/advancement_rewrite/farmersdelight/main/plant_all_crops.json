@@ -1,0 +1,85 @@
+{
+  "parent": "farmersdelight:main/plant_rice",
+  "criteria": {
+    "wheat": {
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "minecraft:wheat"
+        }
+      },
+      "trigger": "minecraft:placed_block"
+    },
+    "carrot": {
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "minecraft:carrots"
+        }
+      },
+      "trigger": "minecraft:placed_block"
+    },
+    "potato": {
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "minecraft:potatoes"
+        }
+      },
+      "trigger": "minecraft:placed_block"
+    },
+    "cabbage": {
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "farmersdelight:cabbages"
+        }
+      },
+      "trigger": "minecraft:placed_block"
+    },
+    "tomato": {
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "farmersdelight:budding_tomatoes"
+        }
+      },
+      "trigger": "minecraft:placed_block"
+    },
+    "onion": {
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "farmersdelight:onions"
+        }
+      },
+      "trigger": "minecraft:placed_block"
+    },
+    "rice": {
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "farmersdelight:rice"
+        }
+      },
+      "trigger": "minecraft:placed_block"
+    }
+  },
+  "display": {
+    "description": {"translate": "advancements.mms_gameplay.rewrite.farmersdelight.main.plant_all_crops.description"},
+    "frame": "challenge",
+    "icon": {"id": "farmersdelight:cabbage"},
+    "title": {"translate": "advancements.mms_gameplay.rewrite.farmersdelight.main.plant_all_crops.title"}
+  },
+  "requirements": [
+    ["wheat"],
+    ["carrot"],
+    ["potato"],
+    ["cabbage"],
+    ["tomato"],
+    ["onion"],
+    ["rice"]
+  ],
+  "rewards": {"experience": 100},
+  "sends_telemetry_event": true
+}

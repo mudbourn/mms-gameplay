@@ -1,0 +1,33 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_tweaks"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:combat/death_10",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.combat.death_50.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "minecraft:wither_skeleton_skull"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.combat.death_50.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

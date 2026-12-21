@@ -1,0 +1,26 @@
+{
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "minecraft:gui/advancements/backgrounds/husbandry",
+    "description": {
+      "translate": "advancements.mms_gameplay.cooking.root.description"
+    },
+    "icon": {
+      "id": "minecraft:campfire"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancements.mms_gameplay.cooking.root.title"
+    }
+  },
+  "requirements": [
+    [
+      "tick"
+    ]
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {"id": "alexscaves:magic_conch"},
+    "title": {"translate": "advancements.mms_gameplay.rewrite.alexscaves.alexscaves.deep_one_items.title"},
+    "description": {"translate": "advancements.mms_gameplay.rewrite.alexscaves.alexscaves.deep_one_items.description"}
+  },
+  "parent": "alexscaves:alexscaves/deep_ones_become_helpful",
+  "criteria": {
+    "magic_conch": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {"items": [{"items": ["alexscaves:magic_conch"]}]}
+    },
+    "gazing_pearl": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {"items": [{"items": ["alexscaves:gazing_pearl"]}]}
+    },
+    "sea_staff": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {"items": [{"items": ["alexscaves:sea_staff"]}]}
+    },
+    "ortholance": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {"items": [{"items": ["alexscaves:ortholance"]}]}
+    }
+  },
+  "requirements": [
+    [
+      "magic_conch",
+      "gazing_pearl",
+      "sea_staff",
+      "ortholance"
+    ]
+  ]
+}

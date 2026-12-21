@@ -1,0 +1,22 @@
+{
+  "parent": "minecraft:bountiful-fishroot2",
+  "criteria": {
+    "get_rifteye": {
+      "conditions": {"items": [{"items": "bountiful-fish:rifteye"}]},
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {"translate": "advancements.mms_gameplay.rewrite.minecraft.bountiful-fishget_rifteye.description"},
+    "frame": "goal",
+    "hidden": true,
+    "icon": {
+      "count": 1,
+      "id": "bountiful-fish:rifteye"
+    },
+    "title": {"translate": "advancements.mms_gameplay.rewrite.minecraft.bountiful-fishget_rifteye.title"}
+  },
+  "requirements": [["get_rifteye"]],
+  "sends_telemetry_event": true
+}

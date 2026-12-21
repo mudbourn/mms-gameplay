@@ -1,5 +1,7 @@
 package info.mudbourn.mmsgameplay;
 
+import info.mudbourn.mmsgameplay.advancement.DishBook;
+import info.mudbourn.mmsgameplay.bestiary.Bestiary;
 import info.mudbourn.mmsgameplay.bundle.BundleOpening;
 import info.mudbourn.mmsgameplay.ghast.GhastBoost;
 import info.mudbourn.mmsgameplay.glider.Gliders;
@@ -24,6 +26,8 @@ public class MmsGameplay implements ModInitializer {
         GhastBoost.register();
         Gliders.register();
         BundleOpening.register();
+        DishBook.register();
+        Bestiary.register();
         if (FabricLoader.getInstance().isModLoaded("thermoo")) {
             ThermalProfiles.register();
         }

@@ -1,5 +1,7 @@
 package info.mudbourn.mmsgameplay.bundle;
 
+import info.mudbourn.mmsgameplay.advancement.ToolAdvancements;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.player.Player;
@@ -65,6 +67,10 @@ public final class BundleMenu extends DispenserMenu {
     public void removed(Player player) {
         super.removed(player);
         container.save();
+
+        if (player instanceof ServerPlayer packer && container.getItems().stream().noneMatch(ItemStack::isEmpty)) {
+            ToolAdvancements.FULL_BUNDLE.grant(packer);
+        }
     }
 
     private boolean holdsBundle(Player player, int button) {

@@ -1,0 +1,32 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_weapons"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:combat/root",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.combat.throw_sickle.description"
+    },
+    "icon": {
+      "id": "mms_weapons:obsidian_sickle"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.combat.throw_sickle.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_combat"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:combat/streak_3",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.combat.streak_5.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "minecraft:diamond_sword"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.combat.streak_5.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

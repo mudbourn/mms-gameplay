@@ -1,0 +1,33 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_weapons"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:combat/headshot",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.combat.crawl_shot.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "id": "minecraft:bow"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.combat.crawl_shot.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

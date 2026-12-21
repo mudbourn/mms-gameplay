@@ -1,0 +1,17 @@
+{
+  "parent": "netherdescent:embur_bog/obtain_soul_blaze_rod",
+  "criteria": {
+    "obtain_soul_fire_rod": {
+      "conditions": {"items": [{"items": "netherdescent:soul_fire_rod"}]},
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {"translate": "advancements.mms_gameplay.rewrite.netherdescent.embur_bog.obtain_soul_fire_rod.description"},
+    "icon": {"id": "netherdescent:soul_fire_rod"},
+    "show_toast": false,
+    "title": {"translate": "advancements.mms_gameplay.rewrite.netherdescent.embur_bog.obtain_soul_fire_rod.title"}
+  },
+  "requirements": [["obtain_soul_fire_rod"]],
+  "sends_telemetry_event": true
+}

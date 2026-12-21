@@ -1,0 +1,14 @@
+{
+  "display": {
+    "title": {"translate": "advancements.mms_gameplay.rewrite.mms_origins.avian.player_mount.title"},
+    "description": {"translate": "advancements.mms_gameplay.rewrite.mms_origins.avian.player_mount.description"},
+    "icon": {"id": "minecraft:firework_rocket"},
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {"mount_flight": {"trigger": "minecraft:impossible"}},
+  "parent": "mms_origins:avian/root",
+  "requirements": [["mount_flight"]]
+}

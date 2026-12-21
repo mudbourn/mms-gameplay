@@ -1,0 +1,23 @@
+{
+  "parent": "mutantmonsters:root",
+  "criteria": {
+    "killed_mutant_skeleton": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"minecraft:entity_type": "mutantmonsters:mutant_skeleton"}
+        }
+      }
+    }
+  },
+  "display": {
+    "description": {"translate": "advancements.mms_gameplay.rewrite.mutantmonsters.no_bones_about_it.description"},
+    "frame": "goal",
+    "icon": {"id": "mutantmonsters:mutant_skeleton_skull"},
+    "title": {"translate": "advancements.mms_gameplay.rewrite.mutantmonsters.no_bones_about_it.title"}
+  },
+  "requirements": [["killed_mutant_skeleton"]],
+  "sends_telemetry_event": true
+}

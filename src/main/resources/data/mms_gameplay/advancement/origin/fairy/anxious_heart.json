@@ -1,0 +1,32 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_origins"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:origin/fairy/root",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.origin.fairy.anxious_heart.description"
+    },
+    "icon": {
+      "id": "minecraft:sculk_sensor"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.origin.fairy.anxious_heart.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

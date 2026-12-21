@@ -1,0 +1,32 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_tweaks"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:combat/survive_downed",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.combat.bled_out.description"
+    },
+    "icon": {
+      "id": "minecraft:redstone"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.combat.bled_out.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

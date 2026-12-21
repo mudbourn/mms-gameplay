@@ -1,0 +1,43 @@
+{
+  "parent": "mms_gameplay:combat/headshot",
+  "criteria": {
+    "kill": {
+      "conditions": {
+        "fired_from_weapon": {
+          "items": "minecraft:crossbow"
+        },
+        "victims": [
+          {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:distance": {
+                "horizontal": {
+                  "min": 50.0
+                }
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:killed_by_arrow"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.combat.crossbow_50.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "minecraft:crossbow"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.combat.crossbow_50.title"
+    }
+  },
+  "requirements": [
+    [
+      "kill"
+    ]
+  ]
+}

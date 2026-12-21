@@ -1,0 +1,32 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_weapons"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:combat/throw_sickle",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.combat.throw_spear.description"
+    },
+    "icon": {
+      "id": "minecraft:iron_spear"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.combat.throw_spear.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

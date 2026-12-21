@@ -1,0 +1,22 @@
+{
+  "parent": "minecraft:bountiful-fishroot2",
+  "criteria": {
+    "get_star_fish": {
+      "conditions": {"items": [{"items": "bountiful-fish:star_fish"}]},
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {"translate": "advancements.mms_gameplay.rewrite.minecraft.bountiful-fishget_star_fish.description"},
+    "frame": "goal",
+    "hidden": true,
+    "icon": {
+      "count": 1,
+      "id": "bountiful-fish:star_fish"
+    },
+    "title": {"translate": "advancements.mms_gameplay.rewrite.minecraft.bountiful-fishget_star_fish.title"}
+  },
+  "requirements": [["get_star_fish"]],
+  "sends_telemetry_event": true
+}

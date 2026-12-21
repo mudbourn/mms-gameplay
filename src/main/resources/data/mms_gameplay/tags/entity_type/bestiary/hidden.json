@@ -1,0 +1,42 @@
+{
+  "values": [
+    "minecraft:giant",
+    "minecraft:illusioner",
+    {
+      "id": "alexscaves:boundroid_winch",
+      "required": false
+    },
+    {
+      "id": "aerialhell:volucite_golem_head",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:endersoul_clone",
+      "required": false
+    },
+    {
+      "id": "knightquest:netherman_clone",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:purple_worm_arm",
+      "required": false
+    },
+    {
+      "id": "wizards:frost_elemental",
+      "required": false
+    },
+    {
+      "id": "wizards:arcane_emitter",
+      "required": false
+    },
+    {
+      "id": "wizards:fire_hydra",
+      "required": false
+    },
+    {
+      "id": "paladins:lightwell",
+      "required": false
+    }
+  ]
+}

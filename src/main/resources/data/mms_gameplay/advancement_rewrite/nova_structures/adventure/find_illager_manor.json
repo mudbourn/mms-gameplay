@@ -1,0 +1,29 @@
+{
+  "parent": "nova_structures:adventure/find_illager_mansion",
+  "criteria": {
+    "manor": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"minecraft:location": {"structures": "nova_structures:illager_manor"}}
+        }
+      }
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {"translate": "advancements.mms_gameplay.rewrite.nova_structures.adventure.find_illager_manor.description"},
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "count": 1,
+      "id": "minecraft:iron_axe"
+    },
+    "show_toast": true,
+    "title": {"translate": "advancements.mms_gameplay.rewrite.nova_structures.adventure.find_illager_manor.title"}
+  },
+  "requirements": [["manor"]],
+  "sends_telemetry_event": false
+}

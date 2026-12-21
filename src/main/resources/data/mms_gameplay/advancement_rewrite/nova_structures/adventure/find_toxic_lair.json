@@ -1,0 +1,29 @@
+{
+  "parent": "nova_structures:adventure/find_all_illager_structures",
+  "criteria": {
+    "lair": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"minecraft:location": {"structures": "nova_structures:toxic_lair"}}
+        }
+      }
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {"translate": "advancements.mms_gameplay.rewrite.nova_structures.adventure.find_toxic_lair.description"},
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "count": 1,
+      "id": "minecraft:slime_block"
+    },
+    "show_toast": true,
+    "title": {"translate": "advancements.mms_gameplay.rewrite.nova_structures.adventure.find_toxic_lair.title"}
+  },
+  "requirements": [["lair"]],
+  "sends_telemetry_event": false
+}

@@ -1,0 +1,24 @@
+{
+  "parent": "mms_gameplay:into_the_skies",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.tools.glider_boost.description"
+    },
+    "icon": {
+      "id": "minecraft:firework_rocket"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.tools.glider_boost.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

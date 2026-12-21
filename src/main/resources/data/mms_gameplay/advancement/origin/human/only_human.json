@@ -1,0 +1,33 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_origins"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:origin/human/root",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.origin.human.only_human.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "id": "minecraft:dragon_head"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.origin.human.only_human.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

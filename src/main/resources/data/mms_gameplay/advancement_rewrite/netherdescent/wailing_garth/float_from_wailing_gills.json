@@ -1,0 +1,17 @@
+{
+  "parent": "netherdescent:wailing_garth/root",
+  "criteria": {
+    "wailing_gills": {
+      "conditions": {"location": {"block": {"blocks": "netherdescent:wailing_gills"}}},
+      "trigger": "netherdescent:wailing_interaction"
+    }
+  },
+  "display": {
+    "description": {"translate": "advancements.mms_gameplay.rewrite.netherdescent.wailing_garth.float_from_wailing_gills.description"},
+    "frame": "challenge",
+    "icon": {"id": "netherdescent:wailing_gills"},
+    "title": {"translate": "advancements.mms_gameplay.rewrite.netherdescent.wailing_garth.float_from_wailing_gills.title"}
+  },
+  "requirements": [["wailing_gills"]],
+  "sends_telemetry_event": true
+}

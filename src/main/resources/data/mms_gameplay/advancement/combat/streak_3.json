@@ -1,0 +1,32 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_combat"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:combat/root",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.combat.streak_3.description"
+    },
+    "icon": {
+      "id": "minecraft:iron_sword"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.combat.streak_3.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_weapons"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:combat/focus_1",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.combat.last_stand.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "id": "minecraft:totem_of_undying"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.combat.last_stand.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

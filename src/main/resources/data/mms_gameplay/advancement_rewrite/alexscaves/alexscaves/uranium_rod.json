@@ -1,0 +1,15 @@
+{
+  "display": {
+    "icon": {"id": "alexscaves:uranium_rod"},
+    "title": {"translate": "advancements.mms_gameplay.rewrite.alexscaves.alexscaves.uranium_rod.title"},
+    "description": {"translate": "advancements.mms_gameplay.rewrite.alexscaves.alexscaves.uranium_rod.description"}
+  },
+  "parent": "alexscaves:alexscaves/defeat_nucleeper",
+  "criteria": {
+    "limestone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {"items": [{"items": ["alexscaves:uranium_rod"]}]}
+    }
+  },
+  "requirements": [["limestone"]]
+}

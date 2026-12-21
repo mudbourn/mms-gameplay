@@ -1,0 +1,15 @@
+{
+  "display": {
+    "icon": {"id": "alexscaves:frostmint_spear"},
+    "title": {"translate": "advancements.mms_gameplay.rewrite.alexscaves.alexscaves.frostmint_spear.title"},
+    "description": {"translate": "advancements.mms_gameplay.rewrite.alexscaves.alexscaves.frostmint_spear.description"}
+  },
+  "parent": "alexscaves:alexscaves/frostmint_explosion",
+  "criteria": {
+    "frostmint_spear": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {"items": [{"items": "alexscaves:frostmint_spear"}]}
+    }
+  },
+  "requirements": [["frostmint_spear"]]
+}

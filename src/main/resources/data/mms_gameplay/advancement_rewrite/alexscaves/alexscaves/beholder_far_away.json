@@ -1,0 +1,11 @@
+{
+  "display": {
+    "icon": {"id": "alexscaves:beholder"},
+    "title": {"translate": "advancements.mms_gameplay.rewrite.alexscaves.alexscaves.beholder_far_away.title"},
+    "description": {"translate": "advancements.mms_gameplay.rewrite.alexscaves.alexscaves.beholder_far_away.description"},
+    "frame": "challenge"
+  },
+  "parent": "alexscaves:alexscaves/defeat_watcher",
+  "criteria": {"beholder_far_away": {"trigger": "alexscaves:beholder_far_away"}},
+  "requirements": [["beholder_far_away"]]
+}

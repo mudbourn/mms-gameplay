@@ -1,0 +1,29 @@
+{
+  "parent": "nova_structures:adventure/conquer_miner_outpost",
+  "criteria": {
+    "hideout": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"minecraft:location": {"structures": "nova_structures:illager_hideout"}}
+        }
+      }
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {"translate": "advancements.mms_gameplay.rewrite.nova_structures.adventure.loot_illager_hideout.description"},
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "count": 1,
+      "id": "minecraft:deepslate_emerald_ore"
+    },
+    "show_toast": true,
+    "title": {"translate": "advancements.mms_gameplay.rewrite.nova_structures.adventure.loot_illager_hideout.title"}
+  },
+  "requirements": [["hideout"]],
+  "sends_telemetry_event": false
+}

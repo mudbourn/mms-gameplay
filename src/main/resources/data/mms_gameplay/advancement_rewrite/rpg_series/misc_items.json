@@ -1,0 +1,53 @@
+{
+  "parent": "rpg_series:root",
+  "criteria": {
+    "damage": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#rpg_series:archetype/magic_damage_weapon"
+          }
+        ]
+      }
+    },
+    "healing": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#rpg_series:archetype/healing_weapon"
+          }
+        ]
+      }
+    },
+    "tome": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#mms_weapons:tome_casters"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.rewrite.rpg_series.misc_items.description"
+    },
+    "icon": {
+      "id": "minecraft:blaze_rod"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.rewrite.rpg_series.misc_items.title"
+    }
+  },
+  "requirements": [
+    [
+      "damage",
+      "healing",
+      "tome"
+    ]
+  ]
+}

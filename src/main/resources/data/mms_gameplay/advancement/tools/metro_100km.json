@@ -1,0 +1,33 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_metro"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:tools/metro_10km",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.tools.metro_100km.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "id": "minecraft:activator_rail"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.tools.metro_100km.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

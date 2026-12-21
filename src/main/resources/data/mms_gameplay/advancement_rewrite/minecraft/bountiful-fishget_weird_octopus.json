@@ -1,0 +1,22 @@
+{
+  "parent": "minecraft:bountiful-fishroot2",
+  "criteria": {
+    "get_weird_octopus": {
+      "conditions": {"items": [{"items": "bountiful-fish:weird_octopus"}]},
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {"translate": "advancements.mms_gameplay.rewrite.minecraft.bountiful-fishget_weird_octopus.description"},
+    "frame": "goal",
+    "hidden": true,
+    "icon": {
+      "count": 1,
+      "id": "bountiful-fish:weird_octopus"
+    },
+    "title": {"translate": "advancements.mms_gameplay.rewrite.minecraft.bountiful-fishget_weird_octopus.title"}
+  },
+  "requirements": [["get_weird_octopus"]],
+  "sends_telemetry_event": true
+}

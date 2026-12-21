@@ -1,0 +1,39 @@
+{
+  "parent": "rpg_series:spell_novice_arcane",
+  "criteria": {
+    "arcane": {
+      "trigger": "spell_engine:spell_binding",
+      "conditions": {
+        "complete": true,
+        "spell_pool": "wizards:spell_book/arcane"
+      }
+    },
+    "fire": {
+      "trigger": "spell_engine:spell_binding",
+      "conditions": {
+        "complete": true,
+        "spell_pool": "wizards:spell_book/fire"
+      }
+    },
+    "frost": {
+      "trigger": "spell_engine:spell_binding",
+      "conditions": {
+        "complete": true,
+        "spell_pool": "wizards:spell_book/frost"
+      }
+    }
+  },
+  "display": {
+    "description": {"translate": "advancements.mms_gameplay.rewrite.rpg_series.spell_master_arcane.description"},
+    "frame": "challenge",
+    "icon": {"id": "wizards:staff_netherite_arcane"},
+    "title": {"translate": "advancements.mms_gameplay.rewrite.rpg_series.spell_master_arcane.title"}
+  },
+  "requirements": [
+    [
+      "arcane",
+      "fire",
+      "frost"
+    ]
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "parent": "minecraft:story/mine_diamond",
+  "criteria": {
+    "has_diamond_weapon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "weaponsexpanded:diamond_rapier",
+              "weaponsexpanded:diamond_sickle",
+              "weaponsexpanded:diamond_longsword",
+              "weaponsexpanded:diamond_katana",
+              "weaponsexpanded:diamond_warhammer",
+              "weaponsexpanded:diamond_battleaxe",
+              "weaponsexpanded:diamond_halberd",
+              "weaponsexpanded:diamond_broadsword",
+              "weaponsexpanded:diamond_scythe",
+              "minecraft:diamond_sword",
+              "minecraft:diamond_axe"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.rewrite.weaponsexpanded.diamond_weapon.description"
+    },
+    "icon": {
+      "id": "minecraft:diamond_sword"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.rewrite.weaponsexpanded.diamond_weapon.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_diamond_weapon"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

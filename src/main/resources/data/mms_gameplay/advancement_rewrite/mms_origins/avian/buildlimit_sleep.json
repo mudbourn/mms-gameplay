@@ -1,0 +1,15 @@
+{
+  "display": {
+    "title": {"translate": "advancements.mms_gameplay.rewrite.mms_origins.avian.buildlimit_sleep.title"},
+    "description": {"translate": "advancements.mms_gameplay.rewrite.mms_origins.avian.buildlimit_sleep.description"},
+    "icon": {"id": "minecraft:red_bed"},
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {"sleep_y_300": {"trigger": "minecraft:impossible"}},
+  "rewards": {"experience": 100},
+  "parent": "mms_origins:avian/root",
+  "requirements": [["sleep_y_300"]]
+}

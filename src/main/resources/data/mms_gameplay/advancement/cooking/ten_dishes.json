@@ -1,0 +1,33 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "farmersdelight"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:cooking/root",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.cooking.ten_dishes.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "farmersdelight:cooking_pot"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.cooking.ten_dishes.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

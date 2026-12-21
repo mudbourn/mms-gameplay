@@ -1,0 +1,18 @@
+{
+  "display": {
+    "icon": {
+      "id": "alexscaves:effect_item",
+      "components": {"minecraft:custom_data": {"DisplayEffect": "alexscaves:deepsight"}}
+    },
+    "title": {"translate": "advancements.mms_gameplay.rewrite.alexscaves.alexscaves.deepsight.title"},
+    "description": {"translate": "advancements.mms_gameplay.rewrite.alexscaves.alexscaves.deepsight.description"}
+  },
+  "parent": "alexscaves:alexscaves/abyssal_bucket",
+  "criteria": {
+    "all_effects": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {"effects": {"alexscaves:deepsight": {}}}
+    }
+  },
+  "requirements": [["all_effects"]]
+}

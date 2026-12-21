@@ -1,0 +1,32 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_weapons"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:combat/kite_block",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.combat.shield_ram.description"
+    },
+    "icon": {
+      "id": "mms_weapons:obsidian_shield"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.combat.shield_ram.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

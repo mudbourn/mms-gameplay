@@ -1,0 +1,26 @@
+{
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "minecraft:gui/advancements/backgrounds/stone",
+    "description": {
+      "translate": "advancements.mms_gameplay.jobs.root.description"
+    },
+    "icon": {
+      "id": "minecraft:iron_pickaxe"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancements.mms_gameplay.jobs.root.title"
+    }
+  },
+  "requirements": [
+    [
+      "tick"
+    ]
+  ]
+}

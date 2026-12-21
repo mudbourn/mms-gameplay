@@ -1,0 +1,668 @@
+id	title	verdict	tab	note
+brewinandchewin:main/brew_drink	Acquired Taste	keep	cooking	
+brewinandchewin:main/chef_of_the_ages	Chef Of The Ages	keep	cooking	
+brewinandchewin:main/cook_fiery_fondue	Fire Breather	keep	cooking	
+brewinandchewin:main/crafting_problem	Crafting Problem	rewrite	cooking	grind of every keg drink; shrink to a handful or add a safe-drinking hint
+brewinandchewin:main/ferment_cheese	Taste Of Time	keep	cooking	
+brewinandchewin:main/place_keg	Here Starts the Process	cut	cooking	root/basic place
+brewinandchewin:main/place_temperature_block_near_keg	Song Of Cask And Crate	keep	cooking	
+brewinandchewin:main/root	Brewin' and Chewin'	cut	cooking	root/basic place
+farmersdelight:main/craft_knife	Hunt and Gather	keep	cooking	
+farmersdelight:main/eat_nourishing_food	Nourishing!	keep	cooking	
+farmersdelight:main/get_fd_seed	Crops of the Wild	rewrite	cooking	vague; name the actual crop/compost mechanic and tie to cooking loop
+farmersdelight:main/get_ham	Wild Butcher	keep	cooking	
+farmersdelight:main/get_mushroom_colony	Fungus Among Us	keep	cooking	
+farmersdelight:main/get_rich_soil	Plant Food	keep	cooking	
+farmersdelight:main/harvest_ropelogged_tomato	Tall-mato	keep	cooking	
+farmersdelight:main/harvest_straw	Grasping at Straws	keep	cooking	
+farmersdelight:main/hit_raider_with_rotten_tomato	Boo! Hiss!	cut	cooking	root/trivial/joke
+farmersdelight:main/master_chef	Master Chef	keep	cooking	
+farmersdelight:main/obtain_netherite_knife	If You Can't Take the Heat...	keep	cooking	
+farmersdelight:main/place_campfire	Bonfire Lit	cut	cooking	root/trivial/joke
+farmersdelight:main/place_cooking_pot	Dinner's Served!	keep	cooking	
+farmersdelight:main/place_feast	A Glorious Feast	keep	cooking	
+farmersdelight:main/place_organic_compost	Advanced Composting	rewrite	cooking	vague; name the actual crop/compost mechanic and tie to cooking loop
+farmersdelight:main/place_skillet	Sizzling Hot!	cut	cooking	root/trivial/joke
+farmersdelight:main/plant_all_crops	Crop Rotation	rewrite	cooking	vague; name the actual crop/compost mechanic and tie to cooking loop
+farmersdelight:main/plant_rice	Dipping Your Roots	keep	cooking	
+farmersdelight:main/root	Farmer's Delight	cut	cooking	root/trivial/joke
+farmersdelight:main/use_cutting_board	Watch Your Fingers	keep	cooking	
+farmersdelight:main/use_skillet	Portable Cooking	keep	cooking	
+netherdescent:arisian_undergrowth/root	Arisian Undergrowth	keep	progression	
+netherdescent:arisian_undergrowth/step_on_arisian_leaves_blossom	So it Glows	cut	progression	trivial/joke/biome filler
+netherdescent:arisian_undergrowth/step_on_thorn_sprout	Bridge to Somewhere?	cut	progression	trivial/joke/biome filler
+netherdescent:crimson_gardens/fungal_bulbs	Explosive Fun	cut	progression	trivial/joke/biome filler
+netherdescent:crimson_gardens/pendorite_fire_rod	The Light is Coming..	rewrite	progression	tie to a real use of the item/mechanic; criteria thin
+netherdescent:crimson_gardens/pendorite_horse_armor	Stylish Steed	cut	progression	trivial/joke/biome filler
+netherdescent:crimson_gardens/pendorite_wolf_armor	Flashy Protection	cut	progression	trivial/joke/biome filler
+netherdescent:crimson_gardens/raw_pendorite	Project Pendorite	keep	progression	
+netherdescent:crimson_gardens/root	Crimson Gardens	keep	progression	
+netherdescent:crimson_gardens/summon_pendorite_blaze	Extra Protection	rewrite	progression	tie to a real use of the item/mechanic; criteria thin
+netherdescent:embur_bog/boat_ride_on_embur_gel	Grand Theft Auto	cut	progression	trivial/joke/biome filler
+netherdescent:embur_bog/find_blue_fortress	A jolly Blue Fortress	keep	progression	
+netherdescent:embur_bog/kill_hornet	The Sting that Keeps on Stinging	cut	progression	trivial/joke/biome filler
+netherdescent:embur_bog/obtain_soul_blaze_rod	I'm Blue Da-Ba-Bee	keep	progression	
+netherdescent:embur_bog/obtain_soul_fire_rod	Rocking the Rods	rewrite	progression	tie to a real use of the item/mechanic; criteria thin
+netherdescent:embur_bog/place_flower_near_hornet	That's the Stuff..	cut	progression	trivial/joke/biome filler
+netherdescent:embur_bog/root	Embur Bog	keep	progression	
+netherdescent:embur_bog/sprint_on_embur_gel	Zooooooom	cut	progression	trivial/joke/biome filler
+netherdescent:final_descent	Final Descent	keep	progression	
+netherdescent:root	Nether Descent	cut	progression	mod-name root
+netherdescent:sythian_torrids/obtain_sythian_scaffolding	Modern Construction	cut	progression	trivial/joke/biome filler
+netherdescent:sythian_torrids/place_stalk_on_farmland	Money Moves	cut	progression	trivial/joke/biome filler
+netherdescent:sythian_torrids/root	Sythian Torrids	keep	progression	
+netherdescent:sythian_torrids/smelted_sythian_stalk	Renewable Business	cut	progression	trivial/joke/biome filler
+netherdescent:wailing_garth/float_cow_from_wailing_gills	UF-WOAH	cut	progression	trivial/joke/biome filler
+netherdescent:wailing_garth/float_from_wailing_gills	Natural Elevators	rewrite	progression	tie to a real use of the item/mechanic; criteria thin
+netherdescent:wailing_garth/kill_soul_ghast	Double-Whammy	keep	progression	
+netherdescent:wailing_garth/root	Wailing Garth	keep	progression	
+netherdescent:wailing_garth/step_on_wailing_bulb_blossom	Space Walking	cut	progression	trivial/joke/biome filler
+biomeswevegone:biomeswevegone/adventure/forgotten_fae	Forgotten Fae	cut	progression	trivial food/joke filler
+biomeswevegone:biomeswevegone/adventure/inside_quicksand	I'm Sinking?	cut	progression	trivial food/joke filler
+biomeswevegone:biomeswevegone/adventure/little_house_on_the_prairie	Little House on the Prairie	rewrite	progression	"unclear ""all houses"" criteria; make it one structure find"
+biomeswevegone:biomeswevegone/adventure/oh_the_biomes_weve_gone	Oh The Biomes We've Gone	keep	progression	
+biomeswevegone:biomeswevegone/adventure/pale_in_comparison	Pale in Comparison	keep	progression	
+biomeswevegone:biomeswevegone/adventure/root	Adventure	cut	progression	mod-name root
+biomeswevegone:biomeswevegone/adventure/true_traveler	True Traveler	keep	progression	
+biomeswevegone:biomeswevegone/adventure/witches_road	Down The Witches Road	keep	progression	
+biomeswevegone:biomeswevegone/husbandry/berrily_alive	Berrily Alive	cut	progression	trivial food/joke filler
+biomeswevegone:biomeswevegone/husbandry/forager	Forager	cut	progression	trivial food/joke filler
+biomeswevegone:biomeswevegone/husbandry/forgotten_nostalgia	Forgotten Nostalgia	cut	progression	trivial food/joke filler
+biomeswevegone:biomeswevegone/husbandry/granny_smith	Granny Smith?	cut	progression	trivial food/joke filler
+biomeswevegone:biomeswevegone/husbandry/hot_diggity_not_dog	Hot Diggity Not Dog	cut	progression	trivial food/joke filler
+biomeswevegone:biomeswevegone/husbandry/johnny_appleseed	Johnny Appleseed	cut	progression	trivial food/joke filler
+biomeswevegone:biomeswevegone/husbandry/just_like_grandmas	Just Like Grandma's	cut	progression	trivial food/joke filler
+biomeswevegone:biomeswevegone/husbandry/root	Husbandry	cut	progression	mod-name root
+biomeswevegone:biomeswevegone/root	Oh The Biomes We've Gone	cut	progression	mod-name root
+skniro_furniture:animal_painting	Animal Painting	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:bed	Bed	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:bedroom_setup	Bedroom Setup	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:bedside_cabinet	Bedside Cabinet	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:book_desk	Book Desk	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:carpentry_basics	Carpentry Basics	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:ceiling_lamp	Ceiling Lamp	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:chair	Chair	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:coffee_chair	Coffee Chair	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:coffee_table	Coffee Table	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:curtain	Curtain	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:cushion	Cushion	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:decorative_art	Decorative Art	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:desk_cabinet	Desk Cabinet	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:end_table	End Table	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:four_grid_cabinet	Four Grid Cabinet	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:fridge	Fridge	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:furnishing	Furnishing Time	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:furniture_collector	Furniture Collector	rewrite	discovery	single furniture-teaching goal; reduce to few categories
+skniro_furniture:furniture_intro	Furniture Basics	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:furniture_tycoon	Furniture Tycoon	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:glass_door_four_grid_cabinet	Glass Door Four Grid Cabinet	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:glass_door_triple_cabinet	Glass Door Triple Cabinet	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:glass_sliding_door	Glass Sliding Door	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:glass_table	Glass Table	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:grid_glass_sliding_door	Grid Glass Sliding Door	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:interior_design_master	Interior Design Master	keep	discovery	
+skniro_furniture:kitchen_beginner	Kitchen Beginner	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:kitchen_cabinet	Kitchen Cabinet	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:kitchen_counter	Kitchen Counter	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:kitchen_counter_drawer	Kitchen Counter Drawer	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:living_room_setup	Living Room Setup	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:oven	Oven	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:paper_sliding_door	Paper Sliding Door	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:plank_table	Plank Table	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:plate	Plate	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:sink	Kitchen Sink	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:sofa	Sofa	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:storage_master	Storage Master	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:triple_cabinet	Triple Cabinet	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:tv	TV	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:tv_stand	TV Stand	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:wall_cabinet	Wall Cabinet	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:window	Window	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:window_style2	Wood Window (Style 2)	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+skniro_furniture:windows_and_doors	Windows and Doors	cut	discovery	"single-item ""obtain furniture""; fires on day one"
+aerialhell:classic/collect_magmatic_gel	Forgot my gloves !	cut	discovery	basic obtain/early filler/joke
+aerialhell:classic/collect_ruby	Red isn't so bad	cut	discovery	basic obtain/early filler/joke
+aerialhell:classic/collect_shadow_shard	Shadow Shard	cut	discovery	basic obtain/early filler/joke
+aerialhell:classic/cursed_tools	Cursed Weapon	keep	discovery	
+aerialhell:classic/gods_bucket	Godly Bucket	cut	discovery	basic obtain/early filler/joke
+aerialhell:classic/harder_stone	Harder Stone	cut	discovery	basic obtain/early filler/joke
+aerialhell:classic/obtain_arsonist_stuff	Fiery !	rewrite	discovery	rename Arsonist to Phoenix; teach phoenix tier
+aerialhell:classic/obtain_lunatic_stuff	Crystalized material !	keep	discovery	
+aerialhell:classic/obtain_magmatic_gel_armor	Cold Stuff !	keep	discovery	
+aerialhell:classic/obtain_ninja_sword	Ninjaaaaaa	keep	discovery	
+aerialhell:classic/obtain_obsidian_stuff	Almost Unbreakable !	keep	discovery	
+aerialhell:classic/obtain_ruby_armor	Rubified like never before	keep	discovery	
+aerialhell:classic/obtain_shadow_stuff	I am Shadow	keep	discovery	
+aerialhell:classic/obtain_volucite_armor	Cover Me With Vibrant Volucite	keep	discovery	
+aerialhell:classic/ruby_tools	Always stronger !	cut	discovery	basic obtain/early filler/joke
+aerialhell:classic/shadow_hunter	Shadow Hunter	cut	discovery	basic obtain/early filler/joke
+aerialhell:classic/shoot_ruby_shard	Shard Symphony !	rewrite	discovery	teach the Ruby Resonator weapon
+aerialhell:classic/shoot_volucite_shard	It floats !	cut	discovery	basic obtain/early filler/joke
+aerialhell:classic/throw_shuriken	Cut through the air !	cut	discovery	basic obtain/early filler/joke
+aerialhell:secret/gel_entity	Cold Touch !	cut	discovery	basic obtain/early filler/joke
+aerialhell:secret/glass_cannon	Glass Cannon	cut	discovery	basic obtain/early filler/joke
+aerialhell:secret/kill_fat_phantom	Fatphobic	cut	discovery	basic obtain/early filler/joke
+aerialhell:secret/light_tools	Weapon of Light	keep	discovery	
+aerialhell:secret/stellar_portal_frame_ore	What is that ?	keep	progression	
+aerialhell:secret/torn_soul	Your Soul is mine	cut	discovery	basic obtain/early filler/joke
+aerialhell:story/enter_aerial_hell	Aerial Hell	keep	progression	
+aerialhell:story/enter_golden_nether_dungeon	Should I Leave ?	keep	progression	
+aerialhell:story/enter_lunatic_dungeon	A Giant Temple	keep	progression	
+aerialhell:story/enter_mud_dungeon	An infested Dungeon	keep	progression	
+aerialhell:story/enter_shadow_catacombs_dungeon	At the heart of Shadow	keep	progression	
+aerialhell:story/kill_golden_nether_boss	Freed and Buried	keep	progression	
+aerialhell:story/kill_lilith_boss	Light in Shadow	keep	progression	
+aerialhell:story/kill_lunatic_boss	Anti-Lunar Crusade	keep	progression	
+aerialhell:story/kill_mud_boss	The End of the Muddy Mage	keep	progression	
+aerialhell:story/vibrate_volucite	A Magic stone	keep	progression	
+alexscaves:alexscaves/abyssal_bucket	Buckets of Joy	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/acid_create_rust	Rust-eze!	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/atlatitan_stomp	Whole Lot of Shaking Going On	keep	discovery	
+alexscaves:alexscaves/beholder_far_away	Eye Spy	rewrite	discovery	teach purpose/use clearly; magnetic_levitation_rail overlaps mms railways, check
+alexscaves:alexscaves/bioluminescent_torch	Glow Sticks	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/bioluminesscence	Another Kind of Slime	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/breed_grottoceratops	Didn't Make it on the Ark	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/burrowing_arrow	Chattering Teeth	keep	discovery	
+alexscaves:alexscaves/candy_cane_hook	Hooked on a Feeling	keep	discovery	
+alexscaves:alexscaves/caramel	Unwrapped Candy	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/caramel_apple	A Day at the Fair	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/cave_book	Once Upon a Cave	rewrite	discovery	teach purpose/use clearly; magnetic_levitation_rail overlaps mms railways, check
+alexscaves:alexscaves/cave_codex	Lorem Ipsum	rewrite	discovery	teach purpose/use clearly; magnetic_levitation_rail overlaps mms railways, check
+alexscaves:alexscaves/cave_map	The Journey Begins	keep	progression	teaches how to locate a cave biome
+alexscaves:alexscaves/cave_painting	Modern Art. It'll Never Last	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/cave_tablet	It Belongs in a Museum	keep	progression	cave tablets point to biomes
+alexscaves:alexscaves/confection_oven	Tiny Battle in a Block	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/conversion_crucible	Biome Reactors	keep	discovery	
+alexscaves:alexscaves/convert_biome	Look Mom, No World Edit!	keep	discovery	
+alexscaves:alexscaves/convert_nether_biome	Welcome Back, Nether Reactor	keep	discovery	
+alexscaves:alexscaves/cooked_dinosaur_chop	Tastes Like Chicken	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/cooked_mussel	Slurp Up	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/deep_one_items	Powers of Poseidon	rewrite	discovery	teach purpose/use clearly; magnetic_levitation_rail overlaps mms railways, check
+alexscaves:alexscaves/deep_ones_become_helpful	All Buddies Now	keep	discovery	reputation payoff
+alexscaves:alexscaves/deep_ones_become_neutral	Nautical Neighbors	keep	discovery	teaches Deep One reputation
+alexscaves:alexscaves/deep_sea_sushi_roll	Pass the Wasabi	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/deepsight	A Lighthouse in Your Eyes	rewrite	discovery	teach purpose/use clearly; magnetic_levitation_rail overlaps mms railways, check
+alexscaves:alexscaves/defeat_big_dinosaur	Re-Extinct	keep	progression	
+alexscaves:alexscaves/defeat_boundroid	Worthless	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/defeat_brainiac	Brains and Brawn	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/defeat_caniac	Caniac No More	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/defeat_corrodent	Corrodon't	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/defeat_forsaken	Demonslayer	keep	progression	
+alexscaves:alexscaves/defeat_gloomoth	Got Lamps?	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/defeat_gum_worm	The (Cinnamon) Spice Must Flow	keep	progression	
+alexscaves:alexscaves/defeat_gumbeeper	I Found the Coin Slot	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/defeat_luxtructosaurus	The End... of the Beginning	keep	progression	
+alexscaves:alexscaves/defeat_magnetron	Magnetron No More	keep	progression	
+alexscaves:alexscaves/defeat_mine_guardian	Those Aren't Balloons...	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/defeat_notor	Publicity Stunt	cut		filler
+alexscaves:alexscaves/defeat_nucleeper	Crisis Adverted	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/defeat_watcher	This is my Boomstick	keep	progression	
+alexscaves:alexscaves/defuse_nuclear_bomb	Cut the Red Wire	keep	discovery	
+alexscaves:alexscaves/desolate_dagger	Knives Out	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/dinosaur_nugget	Swaggy Meal Mommy Made It	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/dinosaurs_minecart	Dinosaur Train	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/discover_abyssal_chasm	Beyond the Sea	keep	progression	
+alexscaves:alexscaves/discover_abyssal_ruins	Shell City	keep	progression	
+alexscaves:alexscaves/discover_candy_cavity	Pure Imagination	keep	progression	
+alexscaves:alexscaves/discover_dinosaur	Life Finds A Way	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/discover_forlorn_hollows	Forlornliest Day of My Life	keep	progression	
+alexscaves:alexscaves/discover_magnetic_caves	Opposites Attract	keep	progression	
+alexscaves:alexscaves/discover_primordial_caves	The Cave That Time Forgot	keep	progression	
+alexscaves:alexscaves/discover_toxic_caves	Radiation Vibe	keep	progression	
+alexscaves:alexscaves/discover_underzealot	Hans Moleman	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/diving_armor	The Cyclops	keep	discovery	
+alexscaves:alexscaves/dreadbow	Blot Out The Sun	keep	discovery	
+alexscaves:alexscaves/eat_block_of_chocolate	Choc-o-Block	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/eat_candy_cane	Tis the Season	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/eat_darkened_apple	Find a Meaningless Animal	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/eat_radiation_foods	Shelf Life	rewrite	cooking	list the foods, tie to radiation mechanic
+alexscaves:alexscaves/enter_acid_with_armor	Bath Bomb	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/enter_purple_soda	Carbonated Swim	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/extinction_spear	Spear of Ages	keep	discovery	
+alexscaves:alexscaves/feed_gammaroach	Apocalypse-Proof	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/feed_gummy_bear	Talking Walking Gummy Bear	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/feed_relicheirus	Lumberjackosaurus	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/fiddlehead	Fronds Like These	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/finished_quarry	Bedrock or Bust	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/floater	Surface or Bust	keep	discovery	
+alexscaves:alexscaves/frostmint_explosion	Explosive Combination	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/frostmint_spear	Spear Mint	rewrite	discovery	teach purpose/use clearly; magnetic_levitation_rail overlaps mms railways, check
+alexscaves:alexscaves/galena_gauntlet_challenge	Mind over Magnet	keep	discovery	
+alexscaves:alexscaves/gelatin	Where's Goopy?	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/gingerbread_armor	Run, Run as Fast as You Can	keep	discovery	
+alexscaves:alexscaves/gingerbread_crumbs	You're a Monster	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/gingerbread_town	Oh Little Town of Gingerbread	keep	progression	
+alexscaves:alexscaves/gobthumper	Walk Without Rhythm	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/guano	That is One Big Pile of...	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/gummy_rings	Life Saving Collection	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/hatch_tremorzilla_egg	The Folly of Man	keep	discovery	
+alexscaves:alexscaves/hazmat_armor	The One Who Knocks	keep	discovery	
+alexscaves:alexscaves/hologram_projector	You Look Like a Good Joe	keep	discovery	unique gadget
+alexscaves:alexscaves/jelly_bean	Not a Fan of the Red Flavor	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/licowitch_tower	The Dark (Chocolate) Tower	keep	progression	
+alexscaves:alexscaves/limestone	Town of Bedrock	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/magnet	Magnets, How Do They Work?	keep	discovery	
+alexscaves:alexscaves/magnetic_levitation_rail	Bullet Train	rewrite	discovery	teach purpose/use clearly; magnetic_levitation_rail overlaps mms railways, check
+alexscaves:alexscaves/marine_snow	Catching Flakes	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/moth_ball	Bug Repellent	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/mussel	Bring Forth The Mollusk	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/mystery_cave_painting	Time of the Titans	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/neodymium	Push and Pull	rewrite	discovery	fold into one magnetism lesson with neodymium_ingot
+alexscaves:alexscaves/neodymium_ingot	An Alloy To Remember	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/nuclear_bomb	I Am Become Death	keep	discovery	
+alexscaves:alexscaves/nuclear_furnace_component	3.6 Roentgen	rewrite	discovery	teach purpose/use clearly; magnetic_levitation_rail overlaps mms railways, check
+alexscaves:alexscaves/ominous_catalyst	Suspicious Looking Item	keep	progression	
+alexscaves:alexscaves/pearl	Diamonds of the Sea	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/pearl_on_abyssal_altar	Order of Dagon	keep	discovery	abyssal altar trading
+alexscaves:alexscaves/polymer_plate	Toxic Alloy	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/primitive_club	Law of Club and Fang	keep	discovery	
+alexscaves:alexscaves/primordial_armor	Encino Man	keep	discovery	
+alexscaves:alexscaves/quarry	Tech-It	keep	discovery	
+alexscaves:alexscaves/radgill_bucket	Three Eyes on Every Fish	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/radiant_essence	The Secret Ingredient	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/radon_bottle	Gassed Up	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/rainbounce_boots	No Slime No Service	keep	discovery	
+alexscaves:alexscaves/raygun	Revive Me, I Have a Raygun	keep	discovery	
+alexscaves:alexscaves/remote_detonation	The Big Red Button	keep	discovery	
+alexscaves:alexscaves/repair_submarine	Buff Out Those Scratches	keep	discovery	submarine upkeep
+alexscaves:alexscaves/resistor_shield	Come on and Slam	keep	discovery	
+alexscaves:alexscaves/ride_gum_worm	Dessert Power	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/ride_nuclear_bomb	We'll Meet Again	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/ride_submarine	Captain Nemo	keep	discovery	
+alexscaves:alexscaves/root	Alex's Caves	cut	progression	mod-name root
+alexscaves:alexscaves/sack_of_sating	Freaky Item	keep	discovery	
+alexscaves:alexscaves/seeking_arrow	R.I.P. Yondu	keep	discovery	
+alexscaves:alexscaves/serene_salad	Strictly Medicinal Purposes	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/shadow_armor	Paint It Black	keep	discovery	
+alexscaves:alexscaves/shadow_silk	Black Velvet	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/shot_gum	And I'm All Out of Gum	keep	discovery	
+alexscaves:alexscaves/stalked_by_deep_one	The Shadow Over Mine's Craft	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/stop_nuclear_furnace_meltdown	Total Meltdown	keep	discovery	
+alexscaves:alexscaves/sugar_rush	Sweet Sweet Speeding Up	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/sulfur_dust	Smelly Situation	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/summon_luxtructosaurus	The Beginning of the End	keep	progression	
+alexscaves:alexscaves/sundae	Easy like a Sundae Morning	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/sweetish_fish_bucket	Gummy Gumbo	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/tame_candicorn	Rainbows and Candicorns	keep	discovery	
+alexscaves:alexscaves/tame_raycat	The Ray Cat Solution	keep	discovery	
+alexscaves:alexscaves/tame_subterranodon	Prehistoric Elytra	keep	discovery	
+alexscaves:alexscaves/tame_tremorsaurus	Tyrant King	keep	discovery	
+alexscaves:alexscaves/tame_tremorzilla	King of Monsters	keep	discovery	
+alexscaves:alexscaves/tame_vallumraptor	Clever Girl	keep	discovery	
+alexscaves:alexscaves/telecore	Teletor's Telecore	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/totem_of_possession	I Put a Spell on You	keep	discovery	
+alexscaves:alexscaves/toxic_paste	THE OOOOOOOOZE	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/trade_with_deep_one	An Understanding	keep	progression	
+alexscaves:alexscaves/tree_star	Tree Stars!!!	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/tremorzilla_egg	Century Egg	keep	progression	
+alexscaves:alexscaves/tremorzilla_kill_beam	Destroy All Monsters	keep	discovery	
+alexscaves:alexscaves/trilocaris_bucket	Abnormal Shrimp	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/underzealot_sacrifice	The Black Parade	keep	progression	
+alexscaves:alexscaves/uranium	Uranium Fever	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+alexscaves:alexscaves/uranium_rod	Hot Rod	rewrite	discovery	teach the nuclear furnace
+alexscaves:alexscaves/walk_on_rock_candy	Yellow Brick Road	cut	discovery	filler: basic obtain/food/joke/trivial mob or item
+minecraft:bountiful-fishall_fish	The Best Angler There Ever Was	keep	cooking	
+minecraft:bountiful-fishall_regular_fish	Pro Fisherman	keep	cooking	
+minecraft:bountiful-fishbottled_message	I Wonder Who This Is From?	keep	cooking	
+minecraft:bountiful-fishcrab_slab	Just Don't Ask.	cut	cooking	root/joke/filler
+minecraft:bountiful-fishfish_chips	Insert British Joke Here	cut	cooking	root/joke/filler
+minecraft:bountiful-fishget_all_special	Master Angler	keep	cooking	
+minecraft:bountiful-fishget_amefish	Crystallized Cuisine	rewrite	cooking	rare catch: say where/when to teach habitat mechanic; drop joke title
+minecraft:bountiful-fishget_anchor	Sunk To The Bottom Of The Sea!	keep	cooking	
+minecraft:bountiful-fishget_blahaj	Trans-Atlantic Icon	cut	cooking	root/joke/filler
+minecraft:bountiful-fishget_blue_lobster	One In A Krillion	rewrite	cooking	rare catch: say where/when to teach habitat mechanic; drop joke title
+minecraft:bountiful-fishget_diamond_crate	Lucky Catch!	keep	cooking	
+minecraft:bountiful-fishget_elder_trident	Finally, A Craftable Trident	keep	cooking	
+minecraft:bountiful-fishget_large_tuna	A Rocky Catch	keep	cooking	
+minecraft:bountiful-fishget_rifteye	What Even Is That	rewrite	cooking	rare catch: say where/when to teach habitat mechanic; drop joke title
+minecraft:bountiful-fishget_star_fish	It Came From Outer Space	rewrite	cooking	rare catch: say where/when to teach habitat mechanic; drop joke title
+minecraft:bountiful-fishget_weird_octopus	Is This Considered Cannibalism?	rewrite	cooking	rare catch: say where/when to teach habitat mechanic; drop joke title
+minecraft:bountiful-fishpearl	Cracking Clams	cut	cooking	root/joke/filler
+minecraft:bountiful-fishpickled_elder_guardian	Did You Seriously Just Waste That...	cut	cooking	root/joke/filler
+minecraft:bountiful-fishrelic_collecter	Relic Collecter	keep	cooking	
+minecraft:bountiful-fishroot	Bountiful Fish	cut	cooking	root/joke/filler
+minecraft:bountiful-fishroot2	Bountiful Fish: Special Edition!	cut	cooking	root/joke/filler
+minecraft:bountiful-fishshrimp_fried_rice	You Telling Me A Shrimp Fried This Rice?!	cut	cooking	root/joke/filler
+bubblellaneous:player/event/break_no_base_block		technical		hidden helper
+bubblellaneous:player/event/gui/open		technical		hidden helper
+bubblellaneous:player/event/hit_dummy_player		technical		hidden helper
+bubblellaneous:player/event/use_block/call_bell		technical		hidden helper
+bubblellaneous:player/event/use_block/computer		technical		hidden helper
+bubblellaneous:player/event/use_block/curtains		technical		hidden helper
+bubblellaneous:player/event/use_block/electrical_box		technical		hidden helper
+bubblellaneous:player/event/use_block/hatch		technical		hidden helper
+bubblellaneous:player/event/use_block/keypad_lock/click_button		technical		hidden helper
+bubblellaneous:player/event/use_block/keypad_lock/click_enter		technical		hidden helper
+bubblellaneous:player/event/use_block/padlock		technical		hidden helper
+bubblellaneous:player/event/use_block/radiator		technical		hidden helper
+bubblellaneous:player/event/use_block/rising_door		technical		hidden helper
+bubblellaneous:player/event/use_block/seat		technical		hidden helper
+bubblellaneous:player/event/use_block/security_monitor		technical		hidden helper
+bubblellaneous:player/event/use_block/shelf/put		technical		hidden helper
+bubblellaneous:player/event/use_block/shelf/take		technical		hidden helper
+bubblellaneous:player/event/use_block/sink		technical		hidden helper
+bubblellaneous:player/event/use_block/surveillance_camera/toggle_mode		technical		hidden helper
+bubblellaneous:player/event/use_block/surveillance_camera/turn_left		technical		hidden helper
+bubblellaneous:player/event/use_block/surveillance_camera/turn_right		technical		hidden helper
+bubblellaneous:player/event/use_block/surveillance_camera		technical		hidden helper
+bubblellaneous:player/event/use_block/telescope		technical		hidden helper
+bubblellaneous:player/event/world/join		technical		hidden helper
+ddd:adventure/find_dungeon	A deadly deadly dungeon	rewrite	progression	counts the MMS dungeon labyrinths
+ddd:adventure/find_lair	An intricate situation	cut	progression	minor structure find
+ddd:adventure/find_tower	Reverse tower defense	cut	progression	minor structure find
+ddd:adventure/find_wizard	Hogwarts Was Full	cut	progression	wizard towers are not placed
+direbats:direbat_picks_up_egg	Angry Bats	cut	progression	joke
+nova_structures:adventure/conquer_barrack_captain	Harbinger	keep	progression	
+nova_structures:adventure/conquer_barrack_captain_repeat		technical		hidden helper
+nova_structures:adventure/conquer_miner_outpost	Miner Inconvenience	cut	progression	minor structure find covered by aggregate advancements
+nova_structures:adventure/cure_zillager_pale_residence	Villages Pale in Comparison	cut	progression	minor structure find covered by aggregate advancements
+nova_structures:adventure/find_all_illager_structures	The Ill Manored	keep	progression	
+nova_structures:adventure/find_all_taverns	Networking	keep	progression	
+nova_structures:adventure/find_all_wells	Well well well well well well well well well well well well well!!	cut	progression	minor structure find covered by aggregate advancements
+nova_structures:adventure/find_catacomb	Sub Y 0	cut	progression	minor structure find covered by aggregate advancements
+nova_structures:adventure/find_dappled_townhall	Pumpkin Pastures	cut	progression	minor structure find covered by aggregate advancements
+nova_structures:adventure/find_desert_ruins	Sands of Time	cut	progression	minor structure find covered by aggregate advancements
+nova_structures:adventure/find_illager_barracks	Ill Intentions	rewrite	progression	weak criteria; make single clear goal
+nova_structures:adventure/find_illager_camp	Grumpy Camper	cut	progression	minor structure find covered by aggregate advancements
+nova_structures:adventure/find_illager_manor	Mind Your Manors	rewrite	progression	weak criteria; make single clear goal
+nova_structures:adventure/find_illager_mansion	Deep in the Dark Woodland	keep	progression	
+nova_structures:adventure/find_jungle_ruins	Lush Leavings	cut	progression	minor structure find covered by aggregate advancements
+nova_structures:adventure/find_lone_citadel	Frozen Remnants	keep	progression	
+nova_structures:adventure/find_overworld_skull_camps	Bone to Pick With You	keep	progression	
+nova_structures:adventure/find_pale_residence	Residential Evil	keep	progression	
+nova_structures:adventure/find_pillager_outpost	Intruder Alert	cut	progression	minor structure find covered by aggregate advancements
+nova_structures:adventure/find_shrine	A Major Trial Of Strength	keep	progression	
+nova_structures:adventure/find_shrine_plus	A Major Trial Of Strength+	rewrite	progression	weak criteria; make single clear goal
+nova_structures:adventure/find_stray_fort	If Winter Doesn't Come...	cut	progression	minor structure find covered by aggregate advancements
+nova_structures:adventure/find_stray_outlook	I-ce Some Strays	cut	progression	minor structure find covered by aggregate advancements
+nova_structures:adventure/find_swamp_village	Bewitched	cut	progression	minor structure find covered by aggregate advancements
+nova_structures:adventure/find_tavern	Safe Haven	cut	progression	minor structure find covered by aggregate advancements
+nova_structures:adventure/find_tavern_unsafe	Safe Haven..?	cut	progression	minor structure find covered by aggregate advancements
+nova_structures:adventure/find_toxic_lair	Poison Swamp Enjoyers Rejoice!	rewrite	progression	weak criteria; make single clear goal
+nova_structures:adventure/find_trident_trial_monument	Breathtaking	keep	progression	
+nova_structures:adventure/find_well	Well well well!	cut	progression	minor structure find covered by aggregate advancements
+nova_structures:adventure/find_witch_huts	Couple of Covens	cut	progression	minor structure find covered by aggregate advancements
+nova_structures:adventure/find_witch_villa	Trouble is Brewing	cut	progression	minor structure find covered by aggregate advancements
+nova_structures:adventure/kill_all_minibosses	Dungeon Master	keep	progression	
+nova_structures:adventure/kill_breeze_boss	Freezing Breeze	keep	progression	
+nova_structures:adventure/kill_cave_spider_boss	Detoxified Lair	keep	progression	
+nova_structures:adventure/kill_guardian_boss	Abysmally Ancient	keep	progression	
+nova_structures:adventure/loot_illager_hideout	Hide And Seek	rewrite	progression	weak criteria; make single clear goal
+nova_structures:adventure/master_quest_trader	Charter to All	keep	progression	
+nova_structures:adventure/raid_pale_residence	Ouroboros	cut	progression	minor structure find covered by aggregate advancements
+nova_structures:adventure/tavern_quest	Call for Adventure	keep	progression	
+nova_structures:charts/bundle_check		technical		hidden helper
+nova_structures:charts/unfolding		technical		hidden helper
+nova_structures:charts/using		technical		hidden helper
+nova_structures:end/find_end_castle	Spied Eye	keep	progression	
+nova_structures:end/find_end_lighthouse	The Light at the End of the Game	cut	progression	minor structure find covered by aggregate advancements
+nova_structures:end/find_end_ship	In Transit	cut	progression	minor structure find covered by aggregate advancements
+nova_structures:end/kill_phantom_boss	Afraid of Heights?	keep	progression	
+nova_structures:how_did_that_get_there	How Did That Get There?	cut	progression	joke/technical enchant notice
+nova_structures:mark_quest_trader		technical		hidden helper
+nova_structures:nether/find_donjon	Bastion of Bastions	keep	progression	
+nova_structures:nether/find_hamlet	The Heist	rewrite	progression	weak criteria; make single clear goal
+nova_structures:nether/find_keep	Concrete Halls	rewrite	progression	weak criteria; make single clear goal
+nova_structures:nether/find_nether_skeleton	Skull Collector	keep	progression	
+nova_structures:nether/find_piglin_camps	Prospigtors	cut	progression	minor structure find covered by aggregate advancements
+nova_structures:nether/find_piglin_outpost	Grounds for Gold	cut	progression	minor structure find covered by aggregate advancements
+nova_structures:nether/find_piglins	Hog Hunt	keep	progression	
+nova_structures:nether/find_port	Port o' Magma	cut	progression	minor structure find covered by aggregate advancements
+nova_structures:nether/find_sealing_halls	Ribs and Tears until it's Done	keep	progression	
+nova_structures:nether/find_skeleton_encampments	Bone Crusher	rewrite	progression	weak criteria; make single clear goal
+nova_structures:nether/give_netherite_piglin_gold_armor	Fashion Disaster	keep	progression	
+nova_structures:nether/powder_snow_keep	Cool Off	cut	progression	minor structure find covered by aggregate advancements
+nova_structures:nether/use_sealing_boss_key	Ghastbuster!	keep	progression	
+nova_structures:phantom_boss_make_fall		technical		hidden helper
+nova_structures:root	Welcome to Dungeons and Taverns	cut	progression	mod-name root
+nova_structures:story/bookworm	Bookworm	rewrite	progression	weak criteria; make single clear goal
+nova_structures:story/librarian_desert_ruins	Papyrus of the Sands	cut	progression	13 near-identical grind trades; replaced by bookworm
+nova_structures:story/librarian_end_castle	Records of the Void	cut	progression	13 near-identical grind trades; replaced by bookworm
+nova_structures:story/librarian_illager	Secrets of the Illager	cut	progression	13 near-identical grind trades; replaced by bookworm
+nova_structures:story/librarian_jungle_ruins	Knowledge of the Jungle	cut	progression	13 near-identical grind trades; replaced by bookworm
+nova_structures:story/librarian_lone_citadel	Books of the Snow	cut	progression	13 near-identical grind trades; replaced by bookworm
+nova_structures:story/librarian_nether_keep	Volumes of the Fortress	cut	progression	13 near-identical grind trades; replaced by bookworm
+nova_structures:story/librarian_nether_port	Logs of the Port	cut	progression	13 near-identical grind trades; replaced by bookworm
+nova_structures:story/librarian_pale_residence	Glossaries of the Haunted	cut	progression	13 near-identical grind trades; replaced by bookworm
+nova_structures:story/librarian_piglin_donjon	Reports of the Gilded	cut	progression	13 near-identical grind trades; replaced by bookworm
+nova_structures:story/librarian_sealing_halls	Tomes of the Weeping	cut	progression	13 near-identical grind trades; replaced by bookworm
+nova_structures:story/librarian_toxic_lair	Spells of the Swamps	cut	progression	13 near-identical grind trades; replaced by bookworm
+nova_structures:story/librarian_traveler	Pages of the Wanderer	cut	progression	13 near-identical grind trades; replaced by bookworm
+nova_structures:story/librarian_witch_villa	Scrolls of the Coven	cut	progression	13 near-identical grind trades; replaced by bookworm
+nova_structures:tech_enchant_remover		technical		hidden helper
+enderscape:activate_end_haven	The Last Resort	keep	progression	
+enderscape:bottle_drift_jelly	You Catch My Drift?	cut	progression	trivial/joke filler
+enderscape:craft_nebulite	Nebulous Activity	keep	discovery	
+enderscape:drift_leggings	Otherwordly Drip	rewrite	discovery	teach Drift armor/mirror range; thin criteria
+enderscape:explore_end	Beyond the End	keep	progression	
+enderscape:fall_onto_chanterelle_cap	Trust Fall	cut	progression	trivial/joke filler
+enderscape:glide_onto_drifter	Terminal Jellocity	cut	progression	trivial/joke filler
+enderscape:long_distance	Not Quite Long Distance	rewrite	discovery	teach Drift armor/mirror range; thin criteria
+enderscape:mirror_teleport	Through the Looking Glass	keep	discovery	
+enderscape:music_disc_bliss	Time Capsule	cut	progression	trivial/joke filler
+enderscape:pull_item_with_attractor	Magnificent Reach!	cut	progression	trivial/joke filler
+enderscape:rubble_shield_dash	Not Today, Maybe Another	keep	discovery	
+enderscape:rustle_bucket	The Rustle Hustle	cut	progression	trivial/joke filler
+enderscape:stun_attack	A Stunning Blow	keep	discovery	
+enderscape:transdimensional	A Link Between Worlds	keep	discovery	
+enderscape:unlock_end_vault	Lifting the Lockdown	keep	progression	
+minecraft:nether/netherite_armor	advancements.nether.netherite_armor.title	technical		vanilla override from restricted weapon add-on (Expanded Weaponry); drop
+minecraft:story/obtain_armor	advancements.story.obtain_armor.title	technical		vanilla override from restricted weapon add-on (Expanded Weaponry); drop
+minecraft:story/shiny_gear	advancements.story.shiny_gear.title	technical		vanilla override from restricted weapon add-on (Expanded Weaponry); drop
+fishofthieves:ancient_myth	Ancient Myth	keep	cooking	
+fishofthieves:crush_pomegranate	Fresh Red	cut	cooking	root/joke/filler/duplicate collector
+fishofthieves:drunken_sailor	Drunken Sailor	cut	cooking	root/joke/filler/duplicate collector
+fishofthieves:equip_pineapple_block	Pirate Crown	cut	cooking	root/joke/filler/duplicate collector
+fishofthieves:explore_tropical_island	Island of Thieves	keep	progression	
+fishofthieves:feed_axolotl_with_lava_devilfish	Hottest Fish	cut	cooking	root/joke/filler/duplicate collector
+fishofthieves:fish_collectors	Fish Collectors	keep	cooking	
+fishofthieves:fruit_diet	A Fruit Diet	keep	cooking	
+fishofthieves:island_rainwater	Island Rainwater	cut	cooking	root/joke/filler/duplicate collector
+fishofthieves:legendary_fish_collectors	Legendary Fish Collectors	keep	cooking	
+fishofthieves:lightning_straight_to_my_fish	Lightning Straight to My Fish	cut	cooking	root/joke/filler/duplicate collector
+fishofthieves:lost_sally	Is that you? Sally?	cut	cooking	root/joke/filler/duplicate collector
+fishofthieves:mango_gravity	Eureka!	cut	cooking	root/joke/filler/duplicate collector
+fishofthieves:master_fish_collectors	Master Fish Collectors	cut	cooking	root/joke/filler/duplicate collector
+fishofthieves:play_jukebox_near_fish	Fish Dance Beach Parade	cut	cooking	root/joke/filler/duplicate collector
+fishofthieves:root	Fish of Thieves	cut	cooking	root/joke/filler/duplicate collector
+fishofthieves:shoal_hunter	Shoal Hunter	keep	cooking	
+fishofthieves:so_chill	Oh, you're so chill	cut	cooking	root/joke/filler/duplicate collector
+fishofthieves:spyglass_at_plentifins	Is that a Tropical Fish?	cut	cooking	root/joke/filler/duplicate collector
+fishofthieves:taste_the_deep	Taste the Deep	cut	cooking	root/joke/filler/duplicate collector
+fishofthieves:treasured_fish_collectors	Treasured Fish Collectors	cut	cooking	root/joke/filler/duplicate collector
+friendsandfoes:adventure/activate_zombie_horse_trap	Riders On The Storm	cut	progression	minor mob kill/joke/trivial
+friendsandfoes:adventure/complete_hide_and_seek_game	Hide and Seek	cut	progression	minor mob kill/joke/trivial
+friendsandfoes:adventure/it_bites	It Bites	cut	progression	minor mob kill/joke/trivial
+friendsandfoes:adventure/kill_barnacle	The Monster of the Ocean Depths	cut	progression	minor mob kill/joke/trivial
+friendsandfoes:adventure/kill_iceologer	I was here, i lived, i..	cut	progression	minor mob kill/joke/trivial
+friendsandfoes:adventure/kill_illusioner	World of illusion	cut	progression	minor mob kill/joke/trivial
+friendsandfoes:adventure/the_magicians	The Magicians	keep	progression	
+friendsandfoes:husbandry/beehive	Be Keeper	cut	progression	minor mob kill/joke/trivial
+friendsandfoes:husbandry/shear_a_moobloom	MooBoom!	cut	progression	minor mob kill/joke/trivial
+friendsandfoes:husbandry/tame_a_glare	Grumpy and Cute	rewrite	discovery	explain glare darkness-finding use
+friendsandfoes:misc/yellow_dye_from_buttercup		technical		hidden helper
+friendsandfoes:nether/find_citadel	A fortress? No, a citadel!	keep	progression	
+friendsandfoes:nether/kill_wildfire	Drop it like it's hot	keep	progression	
+friendsandfoes:nether/obtain_wildfire_crown	Who's da New King of Nether?	keep	progression	
+frostiful:adventure/add_log_to_campfire	Timber Hearth	cut	discovery	trivial/trim filler
+frostiful:adventure/brush_polar_bear	If not friend, why friend shaped?	cut	discovery	trivial/trim filler
+frostiful:adventure/chain_fur_armor	Armored Furry	cut	discovery	trivial/trim filler
+frostiful:adventure/craft_any_fur_armor	Winter Wardrobe	keep	discovery	
+frostiful:adventure/find_chillager_outpost	Making Camp	keep	progression	
+frostiful:adventure/find_frostologer_castle	Packed In	keep	progression	
+frostiful:adventure/freeze_creepers	Stop Right There!	rewrite	discovery	teach temperature/frost wand mechanic; name the survival use
+frostiful:adventure/kill_frostologer	Just Getting Warmed Up	keep	progression	
+frostiful:adventure/obtain_frostology_cloak	I'm the Frostologer Now!	keep	progression	
+frostiful:adventure/obtain_ice_skates	Sword Shoes	keep	discovery	
+frostiful:adventure/root	Frostiful	cut	progression	mod-name root
+frostiful:adventure/step_on_sun_lichen	Ouch! That Burns!	cut	discovery	trivial/trim filler
+frostiful:adventure/trim_with_glacial_pattern	King in the North	cut	discovery	trivial/trim filler
+frostiful:adventure/trim_with_packed_snow_patterns	Frosty the Snow Man	cut	discovery	trivial/trim filler
+frostiful:adventure/warm_by_light	A Warm and Beautiful Light	rewrite	discovery	teach temperature/frost wand mechanic; name the survival use
+furnish:a_fine_gourmet	A Fine Gourmet	rewrite	discovery	rare plates: say where to find them
+furnish:carpet_everything	Carpet Everything	keep	discovery	
+furnish:in_the_mail	It's in the mail!	keep	discovery	
+furnish:root	Welcome to Furnish!	cut	discovery	mod-name root
+jujucorp:just2/craft_netherite		technical		hidden helper
+jujucorp:just2/just_scythe	Just Scythe	cut	discovery	root / joke desc, no teaching
+jujucorp:just2/root	Just2	cut	discovery	root / joke desc, no teaching
+mms_gameplay:into_the_skies	Into The Skies!	keep	mms	
+mms_origins:arachnid/bane_of_arthropods	Begone!	rewrite	origin	tie criteria to the origin ability being taught
+mms_origins:arachnid/craft_cobweb	Recycling	cut	origin	joke/trivial or does not teach an ability
+mms_origins:arachnid/poison_illager	Biological Warfare	rewrite	origin	tie criteria to the origin ability being taught
+mms_origins:arachnid/root	Arachnid	cut	origin	You chose X fires on selection
+mms_origins:arachnid/webshot	The Amazing Spider-Man	keep	origin	
+mms_origins:avian/buildlimit_sleep	Some Serious Gourmet Air	rewrite	origin	tie criteria to the origin ability being taught
+mms_origins:avian/crash	Mayday, Mayday	cut	origin	joke/trivial or does not teach an ability
+mms_origins:avian/flight_attack	Air Support	keep	origin	
+mms_origins:avian/harvest_golden_crop	So good and tasty	cut	origin	joke/trivial or does not teach an ability
+mms_origins:avian/player_mount	To Infinity and Beyond!	rewrite	origin	tie criteria to the origin ability being taught
+mms_origins:avian/root	Avian	cut	origin	You chose X fires on selection
+mms_origins:avian/speed	Gotta Go Fast	keep	origin	
+mms_origins:avian/tame	Dr. Dolittle	cut	origin	joke/trivial or does not teach an ability
+mms_origins:avian/y_700	MAJESTICA - Above The Sky	keep	origin	
+mms_origins:beastfolk/break_tough_stone	A Stubborn One	rewrite	origin	tie criteria to the origin ability being taught
+mms_origins:beastfolk/cooked_fish_stack	Fish Hoarder	cut	origin	joke/trivial or does not teach an ability
+mms_origins:beastfolk/root	Beastfolk	cut	origin	You chose X fires on selection
+mms_origins:beastfolk/sharp_claws	Lookin Sharp	rewrite	origin	tie criteria to the origin ability being taught
+mms_origins:beastfolk/sleep_in_village	Safe and Sound	cut	origin	joke/trivial or does not teach an ability
+mms_origins:blazeborn/fuel	Fire is Fuel. Nether is Full.	keep	origin	
+mms_origins:blazeborn/kill_wither_nether	Lord of the Nether	keep	origin	
+mms_origins:blazeborn/lava_bath	Hot Spring	cut	origin	joke/trivial or does not teach an ability
+mms_origins:blazeborn/reach_overworld	We Need to Go Higher	keep	origin	
+mms_origins:blazeborn/root	Blazeborn	cut	origin	You chose X fires on selection
+mms_origins:enderian/dodge_projectile	Skill Issue	keep	origin	
+mms_origins:enderian/max_waterprotection	Waterproof	rewrite	origin	tie criteria to the origin ability being taught
+mms_origins:enderian/punch_pumpkin	Hide N Seek	keep	origin	
+mms_origins:enderian/rain	Risk of Rain	cut	origin	joke/trivial or does not teach an ability
+mms_origins:enderian/root	Enderian	cut	origin	You chose X fires on selection
+mms_origins:fishman/clear_monument	Guardian Season	keep	origin	
+mms_origins:fishman/conduit_power	Maelstrom	keep	origin	
+mms_origins:fishman/loyalty_channeling	Odinson	keep	origin	
+mms_origins:fishman/nether	Hostile Environment	cut	origin	joke/trivial or does not teach an ability
+mms_origins:fishman/root	Fishman	cut	origin	You chose X fires on selection
+mms_origins:phantom/absorb_boss_soul	Fetch me their Souls	keep	origin	
+mms_origins:phantom/absorb_soulfire	Rejuvenating	keep	origin	
+mms_origins:phantom/phase_attack	Ankle Biter	keep	origin	
+mms_origins:phantom/root	Phantom	cut	origin	You chose X fires on selection
+mms_origins:phantom/spectral_wail	Echolocation	keep	origin	
+mms_origins:shulk/inventory	Keep some Inventory	keep	origin	
+mms_origins:shulk/max_armor	Topped Off	keep	origin	
+mms_origins:shulk/root	Shulk	cut	origin	You chose X fires on selection
+mms_origins:shulk/shulker_bullet	Friendly Fire	cut	origin	joke/trivial or does not teach an ability
+mms_origins:shulk/tank_warden	Irresistible Force Paradox	rewrite	origin	tie criteria to the origin ability being taught
+mob-ai-tweaks:apparitions_stalk_the_night	Apparitions Stalk The Night	keep	progression	
+mob-ai-tweaks:decade_of_decay	Decade of Decay	cut	progression	duplicates vanilla boss kill/trivial/grind
+mob-ai-tweaks:didnt_ask_how_big_the_room_was	Didn't Ask How Big The Room Was!	cut	progression	duplicates vanilla boss kill/trivial/grind
+mob-ai-tweaks:i_cast_fire_charge	I Cast... Fire Charge!	cut	progression	duplicates vanilla boss kill/trivial/grind
+mob-ai-tweaks:literal_withering_heights	Withering Heights... Literally	keep	progression	
+mob-ai-tweaks:never_let_your_guard_down	Never Let Your Guard Down!	cut	progression	duplicates vanilla boss kill/trivial/grind
+mob-ai-tweaks:orphan_obliterator	Orphan Obliterator	cut	progression	duplicates vanilla boss kill/trivial/grind
+mob-ai-tweaks:prison_of_elders	Prison of Elders	cut	progression	duplicates vanilla boss kill/trivial/grind
+mob-ai-tweaks:stay_mad	Stay Mad	keep	progression	
+mob-ai-tweaks:tinnitus	Tinnitus	keep	discovery	
+mob-ai-tweaks:uh_oh_its_mad	Uh Oh... Its Mad!	keep	progression	
+mob-ai-tweaks:unplugged_life_support	Unplugged Life Support	keep	progression	
+mob-ai-tweaks:warden_of_nothing	Warden of Nothing	keep	progression	
+mob-ai-tweaks:wombo_combo	Wombo Combo	keep	discovery	
+farmersdelight:main/craft_knife	advancements.farmersdelight.craft_knife.title	cut	cooking	duplicate
+moredelight:combat/stone_knife		technical		hidden helper
+moredelight:combat/wooden_knife		technical		hidden helper
+moredelight:main/get_chicken_sandwich_with_egg_and_tomato	The Ultimate Bite	rewrite	cooking	"merge the 8 recipe goals into one ""cook N More Delight dishes"" advancement"
+moredelight:main/get_cooked_rice_with	From Grain to Gourmet	rewrite	cooking	"merge the 8 recipe goals into one ""cook N More Delight dishes"" advancement"
+moredelight:main/get_creamy_pasta_with_ham	Creamy Ham	rewrite	cooking	"merge the 8 recipe goals into one ""cook N More Delight dishes"" advancement"
+moredelight:main/get_diced_potatoes_with	Master of Potatoes	cut	cooking	single-recipe obtain; folded into merged dish advancement
+moredelight:main/get_egg_with_bacon_sandwich	Breakfast of Champions	cut	cooking	single-recipe obtain; folded into merged dish advancement
+moredelight:main/get_mashed_potatoes	Potato Power	cut	cooking	single-recipe obtain; folded into merged dish advancement
+moredelight:main/get_omelette	Golden Morning	cut	cooking	single-recipe obtain; folded into merged dish advancement
+moredelight:main/get_toast_with_egg	Breakfast Classic	cut	cooking	single-recipe obtain; folded into merged dish advancement
+moredelight:main/root	More Delight	cut	cooking	mod-name root
+nutritious-feast:food/toast_with_blueberries		technical		hidden helper
+mutantmonsters:burn_zombie_burn	Burn Zombie Burn	cut	progression	joke/trivial
+mutantmonsters:frosty_the_snow_golem	Frosty the Snow Golem	cut	progression	joke/trivial
+mutantmonsters:gunpowder_spice	Gunpowder, spice...	keep	progression	
+mutantmonsters:hulk_smash	Hulk Smash!	keep	progression	
+mutantmonsters:no_bones_about_it	No Bones About It	rewrite	progression	hulk hammer is allowed but mutant armour/crossbow combo is a heavy gate; simplify
+mutantmonsters:root	Mutant Monsters	cut	progression	mod-name root
+mutantmonsters:spider_pig_spider_pig	Spider-Pig, Spider-Pig...	cut	progression	joke/trivial
+mutantmonsters:you_da_bomby	You da Bomby	cut	progression	joke/trivial
+rpg_series:path_choose_paladin	Path of Justice	keep	discovery	
+rpg_series:path_choose_priest	Path of Light	keep	discovery	
+rpg_series:spell_cast_paladin_book	Paladin Training	keep	discovery	
+rpg_series:spell_cast_priest_book	Holy Empowerment	keep	discovery	
+rpg_series:spell_cast_priest_wand	Heals for Feels	cut	discovery	duplicate of book cast/early filler or root
+rpg_series:spell_master_paladin	Judgement Time	keep	discovery	
+rpg_series:spell_master_priest	Servant of the Ori	keep	discovery	
+rpg_series:spell_novice_paladin	Ardent Defender	cut	discovery	duplicate of book cast/early filler or root
+rpg_series:spell_novice_priest	Promise of Ascension	cut	discovery	duplicate of book cast/early filler or root
+rpg_series:trade_with_monk	Healers Exchange	cut	discovery	duplicate of book cast/early filler or root
+rusticdelight:main/all_bell_peppers	A Colorful Harvest	rewrite	cooking	state the use of the item (potion/recipe) instead of bare obtain
+rusticdelight:main/batter	Batter Up!	rewrite	cooking	state the use of the item (potion/recipe) instead of bare obtain
+rusticdelight:main/bell_pepper	Feeling Peppery	cut	cooking	root/basic harvest/trivial step
+rusticdelight:main/bell_pepper_medley	Stuffed to Perfection	keep	cooking	
+rusticdelight:main/coffee	But First, Coffee	keep	cooking	
+rusticdelight:main/coffee_beans	Bean There, Done That	cut	cooking	root/basic harvest/trivial step
+rusticdelight:main/cooking_oil	Now We’re Cooking	keep	cooking	
+rusticdelight:main/cotton	Cotton On	cut	cooking	root/basic harvest/trivial step
+rusticdelight:main/golden_coffee_beans	Golden Grind	rewrite	cooking	state the use of the item (potion/recipe) instead of bare obtain
+rusticdelight:main/pancakes	Fresh Off the Griddle	cut	cooking	root/basic harvest/trivial step
+rusticdelight:main/rice_roll_royale	Rice to the Occasion	keep	cooking	
+rusticdelight:main/roasted_coffee_beans	A Perfect Roast	cut	cooking	root/basic harvest/trivial step
+rusticdelight:main/root	Rustic Delight	cut	cooking	root/basic harvest/trivial step
+rusticdelight:main/special_coffee	A Latte Effort	keep	cooking	
+rusticdelight:main/string	Who Needs Spiders?	keep	cooking	
+rusticdelight:main/stuffed_bell_pepper	Hot Stuff	cut	cooking	root/basic harvest/trivial step
+rusticdelight:main/syrup	A Taste of Sweetness	keep	cooking	
+scorchful:adventure/drink_cactus_juice	It's the Quenchiest!	rewrite	progression	teach desert heat survival
+scorchful:adventure/shoot_paranoia_arrow	The Mind Killer	cut	progression	joke/trivial
+scorchful:husbandry/obtain_turtle_armor	Duck and Cover	cut	progression	joke/trivial
+shield_upgrades:fire		technical		hidden helper
+shield_upgrades:wither		technical		hidden helper
+rpg_series:classes	Choose your path	rewrite	discovery	merge per-school masters into a few; teach casting loop
+rpg_series:enchant_spell_infinity	Free Energy	cut	discovery	duplicate of book cast/early filler or root
+rpg_series:misc_items	Magical Items	rewrite	discovery	merge per-school masters into a few; teach casting loop
+rpg_series:root	Spells	cut	discovery	duplicate of book cast/early filler or root
+global:root	Installed Datapacks	technical		datapack helper root
+global:stonecutter_damage	Stonecutter Damage	technical		datapack helper root
+global:un_pogaz	un_pogaz	technical		datapack helper root
+takesapillage:adventure/bastille	Eh-eh-oh, eh-oh	keep	progression	
+takesapillage:adventure/pillager_camp	Campfire Song Song	cut	progression	minor structure find
+uselessreptile:dragon/eat_from_inventory	Yoink	cut	progression	root/trivial; get_vortex_horn may be embargoed
+uselessreptile:dragon/equip_full_diamond_dragon_armor	Decked Out	keep	progression	
+uselessreptile:dragon/equip_full_netherite_dragon_armor	I've Got Too Much Netherite	rewrite	progression	vortex horn may be embargoed (unstable-recipe-embargo); check, else teach dragon calling
+uselessreptile:dragon/full_vortex_horn	High Density Residence	rewrite	progression	vortex horn may be embargoed (unstable-recipe-embargo); check, else teach dragon calling
+uselessreptile:dragon/gather_acid	Hazardous Material	cut	progression	root/trivial; get_vortex_horn may be embargoed
+uselessreptile:dragon/get_vortex_horn	Doot Doot	cut	progression	root/trivial; get_vortex_horn may be embargoed
+uselessreptile:dragon/give_potion	Power Up	cut	progression	root/trivial; get_vortex_horn may be embargoed
+uselessreptile:dragon/magmamuncher_apply_fire_resistance	Fighting Fire with Fire	cut	progression	root/trivial; get_vortex_horn may be embargoed
+uselessreptile:dragon/moleclaw_helmet	Light in an End of a Tunnel	cut	progression	root/trivial; get_vortex_horn may be embargoed
+uselessreptile:dragon/root	Useless Reptile	cut	progression	root/trivial; get_vortex_horn may be embargoed
+uselessreptile:dragon/sit_down_dragon	Sit!	cut	progression	root/trivial; get_vortex_horn may be embargoed
+uselessreptile:dragon/tame_any_dragon	Not so Useless	keep	progression	
+uselessreptile:dragon/tame_lightning_chaser	Thunderstruck	keep	progression	
+uselessreptile:dragon/tame_magmamuncher	A Friend from Hell	keep	progression	
+uselessreptile:dragon/tame_moleclaw	What Lies Beneath	keep	progression	
+uselessreptile:dragon/tame_river_pikehorn	Unicorns are Real	keep	progression	
+uselessreptile:dragon/tame_wyvern	Wings, Legs and Tails	keep	progression	
+uselessreptile:dragon/use_flute	The Pied Piper	keep	progression	
+uselessreptile:dragon/use_horn	Can you hear me?	rewrite	progression	vortex horn may be embargoed (unstable-recipe-embargo); check, else teach dragon calling
+weaponsexpanded:diamond_weapon	Diamond Warrior	rewrite	discovery	Weapons Expanded weapons partly replaced; retarget to mms-weapons tiers; restricted/replaced weapons family
+weaponsexpanded:netherite_weapon	Nether Maniac	rewrite	discovery	Weapons Expanded weapons partly replaced; retarget to mms-weapons tiers; restricted/replaced weapons family
+weaponsexpanded:weapons_expanded	Weapons Expanded	cut	discovery	requires every netherite weapon incl. glaives/greatswords/hammers/hatchets replaced by mms-weapons; restricted/replaced weapons family
+rpg_series:obtain_wizard_robes	A Wizard Is Never Late	keep	discovery	
+rpg_series:path_choose_arcane	Path of Arcane	keep	discovery	
+rpg_series:path_choose_fire	Path of Fire	keep	discovery	
+rpg_series:path_choose_frost	Path of Frost	keep	discovery	
+rpg_series:spell_cast_arcane_book	Arcane Empowerment	keep	discovery	
+rpg_series:spell_cast_arcane_wand	Arcane Practice	cut	discovery	duplicate of book cast/early filler or root
+rpg_series:spell_cast_fire_book	Fire Empowerment	keep	discovery	
+rpg_series:spell_cast_fire_wand	Fiery Practice	cut	discovery	duplicate of book cast/early filler or root
+rpg_series:spell_cast_frost_book	Frost Empowerment	keep	discovery	
+rpg_series:spell_cast_frost_wand	Frosty Practice	cut	discovery	duplicate of book cast/early filler or root
+rpg_series:spell_master_arcane	Mind Mastery	rewrite	discovery	merge per-school masters into a few; teach casting loop
+rpg_series:spell_master_fire	Pyromaniac	rewrite	discovery	merge per-school masters into a few; teach casting loop
+rpg_series:spell_master_frost	Icy Veins	rewrite	discovery	merge per-school masters into a few; teach casting loop
+rpg_series:spell_novice_arcane	Magic Attunement	cut	discovery	duplicate of book cast/early filler or root
+rpg_series:spell_novice_fire	Playing with fire	cut	discovery	duplicate of book cast/early filler or root
+rpg_series:spell_novice_frost	Keep it cool	cut	discovery	duplicate of book cast/early filler or root
+rpg_series:trade_with_wizard	Magic Sale	cut	discovery	duplicate of book cast/early filler or root

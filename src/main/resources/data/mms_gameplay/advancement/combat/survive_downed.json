@@ -1,0 +1,32 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_tweaks"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:combat/root",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.combat.survive_downed.description"
+    },
+    "icon": {
+      "id": "minecraft:golden_apple"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.combat.survive_downed.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

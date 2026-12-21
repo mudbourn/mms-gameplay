@@ -1,0 +1,10 @@
+{
+  "values": [
+    "minecraft:camel_husk",
+    "minecraft:sulfur_cube",
+    {
+      "id": "kobolds:kobold_enchanter",
+      "required": false
+    }
+  ]
+}

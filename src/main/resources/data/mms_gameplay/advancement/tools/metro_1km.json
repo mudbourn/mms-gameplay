@@ -1,0 +1,32 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_metro"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:tools/metro_board",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.tools.metro_1km.description"
+    },
+    "icon": {
+      "id": "minecraft:rail"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.tools.metro_1km.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "parent": "brewinandchewin:main/brew_drink",
+  "criteria": {
+    "brewinandchewin:beer": {
+      "conditions": {"item": {"items": "brewinandchewin:beer"}},
+      "trigger": "minecraft:consume_item"
+    },
+    "brewinandchewin:vodka": {
+      "conditions": {"item": {"items": "brewinandchewin:vodka"}},
+      "trigger": "minecraft:consume_item"
+    },
+    "brewinandchewin:mead": {
+      "conditions": {"item": {"items": "brewinandchewin:mead"}},
+      "trigger": "minecraft:consume_item"
+    },
+    "brewinandchewin:bloody_mary": {
+      "conditions": {"item": {"items": "brewinandchewin:bloody_mary"}},
+      "trigger": "minecraft:consume_item"
+    },
+    "brewinandchewin:dread_nog": {
+      "conditions": {"item": {"items": "brewinandchewin:dread_nog"}},
+      "trigger": "minecraft:consume_item"
+    }
+  },
+  "display": {
+    "description": {"translate": "advancements.mms_gameplay.rewrite.brewinandchewin.main.crafting_problem.description"},
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "brewinandchewin:steel_toe_stout"
+    },
+    "title": {"translate": "advancements.mms_gameplay.rewrite.brewinandchewin.main.crafting_problem.title"}
+  },
+  "requirements": [
+    ["brewinandchewin:beer"],
+    ["brewinandchewin:vodka"],
+    ["brewinandchewin:mead"],
+    ["brewinandchewin:bloody_mary"],
+    ["brewinandchewin:dread_nog"]
+  ],
+  "rewards": {"experience": 100},
+  "sends_telemetry_event": true
+}

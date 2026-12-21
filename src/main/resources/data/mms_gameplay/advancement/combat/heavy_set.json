@@ -1,0 +1,310 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "expanded_weaponry",
+        "mms_weapons"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:combat/root",
+  "criteria": {
+    "azurite": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mms_weapons:heavy_azurite_helmet"
+          },
+          {
+            "items": "mms_weapons:heavy_azurite_chestplate"
+          },
+          {
+            "items": "mms_weapons:heavy_azurite_leggings"
+          },
+          {
+            "items": "mms_weapons:heavy_azurite_boots"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "lunatic": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mms_weapons:heavy_lunatic_helmet"
+          },
+          {
+            "items": "mms_weapons:heavy_lunatic_chestplate"
+          },
+          {
+            "items": "mms_weapons:heavy_lunatic_leggings"
+          },
+          {
+            "items": "mms_weapons:heavy_lunatic_boots"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "magmatic_gel": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mms_weapons:heavy_magmatic_gel_helmet"
+          },
+          {
+            "items": "mms_weapons:heavy_magmatic_gel_chestplate"
+          },
+          {
+            "items": "mms_weapons:heavy_magmatic_gel_leggings"
+          },
+          {
+            "items": "mms_weapons:heavy_magmatic_gel_boots"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obsidian": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mms_weapons:heavy_obsidian_helmet"
+          },
+          {
+            "items": "mms_weapons:heavy_obsidian_chestplate"
+          },
+          {
+            "items": "mms_weapons:heavy_obsidian_leggings"
+          },
+          {
+            "items": "mms_weapons:heavy_obsidian_boots"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "phoenix": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mms_weapons:heavy_phoenix_helmet"
+          },
+          {
+            "items": "mms_weapons:heavy_phoenix_chestplate"
+          },
+          {
+            "items": "mms_weapons:heavy_phoenix_leggings"
+          },
+          {
+            "items": "mms_weapons:heavy_phoenix_boots"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "ruby": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mms_weapons:heavy_ruby_helmet"
+          },
+          {
+            "items": "mms_weapons:heavy_ruby_chestplate"
+          },
+          {
+            "items": "mms_weapons:heavy_ruby_leggings"
+          },
+          {
+            "items": "mms_weapons:heavy_ruby_boots"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "shadoline": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mms_weapons:heavy_shadoline_helmet"
+          },
+          {
+            "items": "mms_weapons:heavy_shadoline_chestplate"
+          },
+          {
+            "items": "mms_weapons:heavy_shadoline_leggings"
+          },
+          {
+            "items": "mms_weapons:heavy_shadoline_boots"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "shadow": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mms_weapons:heavy_shadow_helmet"
+          },
+          {
+            "items": "mms_weapons:heavy_shadow_chestplate"
+          },
+          {
+            "items": "mms_weapons:heavy_shadow_leggings"
+          },
+          {
+            "items": "mms_weapons:heavy_shadow_boots"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "volucite": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mms_weapons:heavy_volucite_helmet"
+          },
+          {
+            "items": "mms_weapons:heavy_volucite_chestplate"
+          },
+          {
+            "items": "mms_weapons:heavy_volucite_leggings"
+          },
+          {
+            "items": "mms_weapons:heavy_volucite_boots"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "copper": {
+      "conditions": {
+        "items": [
+          {
+            "items": "expanded_weaponry:heavy_copper_helmet"
+          },
+          {
+            "items": "expanded_weaponry:heavy_copper_chestplate"
+          },
+          {
+            "items": "expanded_weaponry:heavy_copper_leggings"
+          },
+          {
+            "items": "expanded_weaponry:heavy_copper_boots"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "iron": {
+      "conditions": {
+        "items": [
+          {
+            "items": "expanded_weaponry:heavy_iron_helmet"
+          },
+          {
+            "items": "expanded_weaponry:heavy_iron_chestplate"
+          },
+          {
+            "items": "expanded_weaponry:heavy_iron_leggings"
+          },
+          {
+            "items": "expanded_weaponry:heavy_iron_boots"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "golden": {
+      "conditions": {
+        "items": [
+          {
+            "items": "expanded_weaponry:heavy_golden_helmet"
+          },
+          {
+            "items": "expanded_weaponry:heavy_golden_chestplate"
+          },
+          {
+            "items": "expanded_weaponry:heavy_golden_leggings"
+          },
+          {
+            "items": "expanded_weaponry:heavy_golden_boots"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "diamond": {
+      "conditions": {
+        "items": [
+          {
+            "items": "expanded_weaponry:heavy_diamond_helmet"
+          },
+          {
+            "items": "expanded_weaponry:heavy_diamond_chestplate"
+          },
+          {
+            "items": "expanded_weaponry:heavy_diamond_leggings"
+          },
+          {
+            "items": "expanded_weaponry:heavy_diamond_boots"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "netherite": {
+      "conditions": {
+        "items": [
+          {
+            "items": "expanded_weaponry:heavy_netherite_helmet"
+          },
+          {
+            "items": "expanded_weaponry:heavy_netherite_chestplate"
+          },
+          {
+            "items": "expanded_weaponry:heavy_netherite_leggings"
+          },
+          {
+            "items": "expanded_weaponry:heavy_netherite_boots"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.combat.heavy_set.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "mms_weapons:heavy_obsidian_chestplate"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.combat.heavy_set.title"
+    }
+  },
+  "requirements": [
+    [
+      "azurite",
+      "lunatic",
+      "magmatic_gel",
+      "obsidian",
+      "phoenix",
+      "ruby",
+      "shadoline",
+      "shadow",
+      "volucite",
+      "copper",
+      "iron",
+      "golden",
+      "diamond",
+      "netherite"
+    ]
+  ]
+}

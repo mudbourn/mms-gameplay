@@ -1,0 +1,29 @@
+{
+  "parent": "nova_structures:adventure/find_shrine",
+  "criteria": {
+    "shrine": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"minecraft:location": {"structures": "nova_structures:shrine_combat_tier_6"}}
+        }
+      }
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {"translate": "advancements.mms_gameplay.rewrite.nova_structures.adventure.find_shrine_plus.description"},
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "count": 1,
+      "id": "minecraft:waxed_oxidized_copper_bulb"
+    },
+    "show_toast": true,
+    "title": {"translate": "advancements.mms_gameplay.rewrite.nova_structures.adventure.find_shrine_plus.title"}
+  },
+  "requirements": [["shrine"]],
+  "sends_telemetry_event": false
+}

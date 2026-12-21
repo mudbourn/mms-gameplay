@@ -1,0 +1,28 @@
+{
+  "display": {
+    "title": {"translate": "advancements.mms_gameplay.rewrite.mms_origins.arachnid.poison_illager.title"},
+    "description": {"translate": "advancements.mms_gameplay.rewrite.mms_origins.arachnid.poison_illager.description"},
+    "icon": {"id": "minecraft:spider_eye"},
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "pillager": {"trigger": "minecraft:impossible"},
+    "vindicator": {"trigger": "minecraft:impossible"},
+    "evoker": {"trigger": "minecraft:impossible"},
+    "vex": {"trigger": "minecraft:impossible"},
+    "ravager": {"trigger": "minecraft:impossible"},
+    "witch": {"trigger": "minecraft:impossible"}
+  },
+  "parent": "mms_origins:arachnid/root",
+  "requirements": [
+    ["pillager"],
+    ["vindicator"],
+    ["evoker"],
+    ["vex"],
+    ["ravager"],
+    ["witch"]
+  ]
+}

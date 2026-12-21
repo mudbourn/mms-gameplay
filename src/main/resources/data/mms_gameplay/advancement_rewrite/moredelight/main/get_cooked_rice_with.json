@@ -1,0 +1,31 @@
+{
+  "parent": "moredelight:main/get_diced_potatoes_with",
+  "criteria": {
+    "cooked_rice_with_chicken_cuts": {
+      "conditions": {"items": [{"items": "moredelight:cooked_rice_with_chicken_cuts"}]},
+      "trigger": "minecraft:inventory_changed"
+    },
+    "cooked_rice_with_beef": {
+      "conditions": {"items": [{"items": "moredelight:cooked_rice_with_beef"}]},
+      "trigger": "minecraft:inventory_changed"
+    },
+    "cooked_rice_with_porkchop": {
+      "conditions": {"items": [{"items": "moredelight:cooked_rice_with_porkchop"}]},
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {"translate": "advancements.mms_gameplay.rewrite.moredelight.main.get_cooked_rice_with.description"},
+    "icon": {
+      "count": 1,
+      "id": "moredelight:cooked_rice_with_beef"
+    },
+    "title": {"translate": "advancements.mms_gameplay.rewrite.moredelight.main.get_cooked_rice_with.title"}
+  },
+  "requirements": [
+    ["cooked_rice_with_chicken_cuts"],
+    ["cooked_rice_with_beef"],
+    ["cooked_rice_with_porkchop"]
+  ],
+  "sends_telemetry_event": true
+}

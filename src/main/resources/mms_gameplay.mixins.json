@@ -3,9 +3,14 @@
   "package": "info.mudbourn.mmsgameplay.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
+    "bestiary.MobGoalsAccessor",
+    "bestiary.NearestAttackableTargetGoalAccessor",
     "anvil.AnvilMenuMixin",
     "anvil.EnchantmentMenuMixin",
     "anvil.PlayerEnchantMixin",
+    "advancement.ItemStackCraftedMixin",
+    "advancement.PlayerAdvancementsMixin",
+    "advancement.ServerAdvancementManagerMixin",
     "anvil.ServerPlayerAccessor",
     "bundle.BundleItemMixin",
     "ghast.HappyGhastMixin",
@@ -22,6 +27,11 @@
     "water.SwimSpeedMixin"
   ],
   "client": [
+    "advancement.ClientAdvancementsMixin",
+    "bestiary.AbstractRecipeBookScreenMixin",
+    "bestiary.CreativeModeInventoryScreenMixin",
+    "bestiary.PictureInPictureRendererMixin",
+    "bestiary.RecipeBookComponentMixin",
     "anvil.AnvilScreenMixin",
     "caption.SubtitleOverlayMixin"
   ],

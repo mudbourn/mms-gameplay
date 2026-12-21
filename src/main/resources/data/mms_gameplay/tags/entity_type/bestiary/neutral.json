@@ -1,0 +1,31 @@
+{
+  "values": [
+    "minecraft:piglin",
+    "minecraft:spider",
+    "minecraft:cave_spider",
+    {
+      "id": "kobolds:kobold",
+      "required": false
+    },
+    {
+      "id": "kobolds:kobold_warrior",
+      "required": false
+    },
+    {
+      "id": "kobolds:kobold_rascal",
+      "required": false
+    },
+    {
+      "id": "kobolds:kobold_engineer",
+      "required": false
+    },
+    {
+      "id": "kobolds:kobold_pirate",
+      "required": false
+    },
+    {
+      "id": "kobolds:kobold_captain",
+      "required": false
+    }
+  ]
+}

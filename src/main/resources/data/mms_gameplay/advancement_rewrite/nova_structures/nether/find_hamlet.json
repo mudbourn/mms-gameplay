@@ -1,0 +1,29 @@
+{
+  "parent": "nova_structures:nether/find_piglins",
+  "criteria": {
+    "hamlet": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"minecraft:location": {"structures": "nova_structures:hamlet"}}
+        }
+      }
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {"translate": "advancements.mms_gameplay.rewrite.nova_structures.nether.find_hamlet.description"},
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "count": 1,
+      "id": "minecraft:polished_blackstone"
+    },
+    "show_toast": true,
+    "title": {"translate": "advancements.mms_gameplay.rewrite.nova_structures.nether.find_hamlet.title"}
+  },
+  "requirements": [["hamlet"]],
+  "sends_telemetry_event": false
+}

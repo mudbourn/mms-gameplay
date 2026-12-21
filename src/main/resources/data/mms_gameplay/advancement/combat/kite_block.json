@@ -1,0 +1,77 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_weapons",
+        "paladins"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:combat/root",
+  "criteria": {
+    "mainhand": {
+      "conditions": {
+        "damage": {
+          "blocked": true
+        },
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:equipment": {
+              "mainhand": {
+                "items": [
+                  "mms_weapons:phoenix_kite_shield",
+                  "paladins:iron_kite_shield",
+                  "paladins:netherite_kite_shield"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:entity_hurt_player"
+    },
+    "offhand": {
+      "conditions": {
+        "damage": {
+          "blocked": true
+        },
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:equipment": {
+              "offhand": {
+                "items": [
+                  "mms_weapons:phoenix_kite_shield",
+                  "paladins:iron_kite_shield",
+                  "paladins:netherite_kite_shield"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:entity_hurt_player"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.combat.kite_block.description"
+    },
+    "icon": {
+      "id": "paladins:iron_kite_shield"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.combat.kite_block.title"
+    }
+  },
+  "requirements": [
+    [
+      "mainhand",
+      "offhand"
+    ]
+  ]
+}

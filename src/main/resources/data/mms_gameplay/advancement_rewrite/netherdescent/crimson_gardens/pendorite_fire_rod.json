@@ -1,0 +1,17 @@
+{
+  "parent": "netherdescent:crimson_gardens/raw_pendorite",
+  "criteria": {
+    "has_pendorite_fire_rod": {
+      "conditions": {"items": [{"items": "netherdescent:pendorite_fire_rod"}]},
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {"translate": "advancements.mms_gameplay.rewrite.netherdescent.crimson_gardens.pendorite_fire_rod.description"},
+    "icon": {"id": "netherdescent:pendorite_fire_rod"},
+    "show_toast": false,
+    "title": {"translate": "advancements.mms_gameplay.rewrite.netherdescent.crimson_gardens.pendorite_fire_rod.title"}
+  },
+  "requirements": [["has_pendorite_fire_rod"]],
+  "sends_telemetry_event": true
+}

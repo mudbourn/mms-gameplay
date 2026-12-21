@@ -1,0 +1,45 @@
+{
+  "parent": "minecraft:nether/obtain_ancient_debris",
+  "criteria": {
+    "has_netherite_weapon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "weaponsexpanded:netherite_rapier",
+              "weaponsexpanded:netherite_sickle",
+              "weaponsexpanded:netherite_longsword",
+              "weaponsexpanded:netherite_katana",
+              "weaponsexpanded:netherite_warhammer",
+              "weaponsexpanded:netherite_battleaxe",
+              "weaponsexpanded:netherite_halberd",
+              "weaponsexpanded:netherite_broadsword",
+              "weaponsexpanded:netherite_scythe",
+              "weaponsexpanded:netherite_morningstar",
+              "minecraft:netherite_sword",
+              "minecraft:netherite_axe"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.rewrite.weaponsexpanded.netherite_weapon.description"
+    },
+    "icon": {
+      "id": "minecraft:netherite_sword"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.rewrite.weaponsexpanded.netherite_weapon.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_netherite_weapon"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,42 @@
+{
+  "parent": "nova_structures:nether/find_nether_skeleton",
+  "criteria": {
+    "encampment": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "nova_structures:nether_skeleton_camp_crimson",
+                "nova_structures:nether_skeleton_camp_fort",
+                "nova_structures:nether_skeleton_camp_soul",
+                "nova_structures:nether_skeleton_camp_warped",
+                "nova_structures:nether_skeleton_tower_crimson",
+                "nova_structures:nether_skeleton_tower_fort",
+                "nova_structures:nether_skeleton_tower_soul",
+                "nova_structures:nether_skeleton_tower_warped"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {"translate": "advancements.mms_gameplay.rewrite.nova_structures.nether.find_skeleton_encampments.description"},
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "count": 1,
+      "id": "minecraft:bone_block"
+    },
+    "show_toast": true,
+    "title": {"translate": "advancements.mms_gameplay.rewrite.nova_structures.nether.find_skeleton_encampments.title"}
+  },
+  "requirements": [["encampment"]],
+  "sends_telemetry_event": false
+}

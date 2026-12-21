@@ -1,0 +1,24 @@
+{
+  "parent": "mms_gameplay:tools/root",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.tools.full_bundle.description"
+    },
+    "icon": {
+      "id": "minecraft:bundle"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.tools.full_bundle.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

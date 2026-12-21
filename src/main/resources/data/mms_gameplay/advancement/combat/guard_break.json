@@ -1,0 +1,32 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_weapons"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:combat/kite_block",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.combat.guard_break.description"
+    },
+    "icon": {
+      "id": "mms_weapons:obsidian_battleaxe"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.combat.guard_break.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

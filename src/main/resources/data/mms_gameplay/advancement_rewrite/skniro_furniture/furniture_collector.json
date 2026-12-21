@@ -1,0 +1,52 @@
+{
+  "parent": "skniro_furniture:furnishing",
+  "criteria": {
+    "get_basics": {
+      "conditions": {
+        "items": [
+          {"items": "#skniro_furniture:cushions"},
+          {"items": "#skniro_furniture:chairs"},
+          {"items": "#skniro_furniture:coffee_chairs"},
+          {"items": "#skniro_furniture:sofas"}
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "get_bedroom": {
+      "conditions": {
+        "items": [
+          {"items": "#skniro_furniture:beds"},
+          {"items": "#skniro_furniture:bedside_cabinets"},
+          {"items": "#skniro_furniture:curtains"},
+          {"items": "#skniro_furniture:cushions"}
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "get_kitchen": {
+      "conditions": {
+        "items": [
+          {"items": "#skniro_furniture:counters"},
+          {"items": "#skniro_furniture:counter_drawers"},
+          {"items": "#skniro_furniture:kitchen_cabinets"},
+          {"items": "#skniro_furniture:sinks"},
+          {"items": "#skniro_furniture:ovens"},
+          {"items": "#skniro_furniture:fridges"}
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {"translate": "advancements.mms_gameplay.rewrite.skniro_furniture.furniture_collector.description"},
+    "frame": "challenge",
+    "icon": {"id": "skniro_furniture:acacia_bookshelf"},
+    "title": {"translate": "advancements.mms_gameplay.rewrite.skniro_furniture.furniture_collector.title"}
+  },
+  "requirements": [
+    ["get_basics"],
+    ["get_bedroom"],
+    ["get_kitchen"]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,25 @@
+{
+  "parent": "mms_gameplay:into_the_skies",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.tools.glide_1km.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "minecraft:feather"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.tools.glide_1km.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

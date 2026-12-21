@@ -1,0 +1,32 @@
+{
+  "parent": "biomeswevegone:biomeswevegone/adventure/root",
+  "criteria": {
+    "prairie_house": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "biomeswevegone:prairie_house",
+                "biomeswevegone:abandoned_prairie_house"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "description": {"translate": "advancements.mms_gameplay.rewrite.biomeswevegone.biomeswevegone.adventure.little_house_on_the_prairie.description"},
+    "icon": {
+      "count": 1,
+      "id": "biomeswevegone:prairie_grass"
+    },
+    "title": {"translate": "advancements.mms_gameplay.rewrite.biomeswevegone.biomeswevegone.adventure.little_house_on_the_prairie.title"}
+  },
+  "requirements": [["prairie_house"]],
+  "sends_telemetry_event": true
+}

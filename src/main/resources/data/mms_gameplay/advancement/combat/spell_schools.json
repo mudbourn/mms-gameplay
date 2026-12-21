@@ -1,0 +1,51 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_weapons"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:combat/tome_caster",
+  "criteria": {
+    "arcane": {
+      "trigger": "minecraft:impossible"
+    },
+    "fire": {
+      "trigger": "minecraft:impossible"
+    },
+    "frost": {
+      "trigger": "minecraft:impossible"
+    },
+    "healing": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.combat.spell_schools.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "id": "mms_weapons:phoenix_arcane_staff"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.combat.spell_schools.title"
+    }
+  },
+  "requirements": [
+    [
+      "arcane"
+    ],
+    [
+      "fire"
+    ],
+    [
+      "frost"
+    ],
+    [
+      "healing"
+    ]
+  ]
+}

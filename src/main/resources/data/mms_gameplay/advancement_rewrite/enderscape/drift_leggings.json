@@ -1,0 +1,16 @@
+{
+  "parent": "enderscape:bottle_drift_jelly",
+  "criteria": {
+    "obtained": {
+      "conditions": {"items": [{"items": "enderscape:drift_leggings"}]},
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {"translate": "advancements.mms_gameplay.rewrite.enderscape.drift_leggings.description"},
+    "icon": {"id": "enderscape:drift_leggings"},
+    "title": {"translate": "advancements.mms_gameplay.rewrite.enderscape.drift_leggings.title"}
+  },
+  "requirements": [["obtained"]],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,50 @@
+{
+  "parent": "frostiful:adventure/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:campfire"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.rewrite.frostiful.adventure.warm_by_light.title"
+    },
+    "description": {
+      "translate": "advancements.mms_gameplay.rewrite.frostiful.adventure.warm_by_light.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "place_torch_while_cold": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "player": {
+          "type": "thermoo:temperature",
+          "scale": {
+            "max": -0.1
+          }
+        },
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": [
+            "minecraft:torch",
+            "minecraft:wall_torch",
+            "minecraft:soul_torch",
+            "minecraft:soul_wall_torch",
+            "minecraft:copper_torch",
+            "minecraft:copper_wall_torch"
+          ]
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "place_torch_while_cold"
+    ]
+  ],
+  "rewards": {
+    "experience": 15
+  }
+}
