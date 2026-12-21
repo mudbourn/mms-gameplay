@@ -9,6 +9,10 @@ import net.fabricmc.fabric.api.attachment.v1.AttachmentType;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.inventory.AbstractContainerMenu;
+import net.minecraft.world.inventory.AbstractCraftingMenu;
+import net.minecraft.world.inventory.AbstractFurnaceMenu;
+import net.minecraft.world.inventory.SmokerMenu;
 import net.minecraft.world.item.ItemStack;
 
 public final class DishBook {
@@ -31,6 +35,8 @@ public final class DishBook {
     ) {
         if (!dish.has(DataComponents.FOOD)) return;
 
+        recordMethod(player);
+
         String id = BuiltInRegistries.ITEM.getKey(dish.getItem()).toString();
         List<String> cooked = player.getAttachedOrElse(
             DISHES,
@@ -49,5 +55,15 @@ public final class DishBook {
         );
 
         if (updated.size() >= DISHES_GOAL) CookingAdvancements.TEN_DISHES.grant(player);
+    }
+
+    private static void recordMethod(ServerPlayer player) {
+        AbstractContainerMenu menu = player.containerMenu;
+
+        if (menu instanceof AbstractCraftingMenu) CookingAdvancements.CRAFTED.grant(player);
+
+        if (menu instanceof AbstractFurnaceMenu) CookingAdvancements.COOKED.grant(player);
+
+        if (menu instanceof SmokerMenu) CookingAdvancements.SMOKED.grant(player);
     }
 }

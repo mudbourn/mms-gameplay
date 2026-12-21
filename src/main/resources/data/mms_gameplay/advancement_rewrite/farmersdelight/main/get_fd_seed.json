@@ -24,10 +24,7 @@
     "title": {"translate": "advancements.mms_gameplay.rewrite.farmersdelight.main.get_fd_seed.title"}
   },
   "requirements": [
-    ["cabbage_seeds"],
-    ["onion"],
-    ["rice"],
-    ["tomato_seeds"]
+    ["cabbage_seeds", "onion", "rice", "tomato_seeds"]
   ],
   "sends_telemetry_event": true
 }

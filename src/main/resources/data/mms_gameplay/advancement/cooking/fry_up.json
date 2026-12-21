@@ -1,0 +1,65 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "farmersdelight"
+      ]
+    }
+  ],
+  "parent": "farmersdelight:main/use_skillet",
+  "criteria": {
+    "fried_egg": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "farmersdelight:fried_egg"
+          }
+        ]
+      }
+    },
+    "cooked_bacon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "farmersdelight:cooked_bacon"
+          }
+        ]
+      }
+    },
+    "beef_patty": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "farmersdelight:beef_patty"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "title": {
+      "translate": "advancements.mms_gameplay.cooking.fry_up.title"
+    },
+    "description": {
+      "translate": "advancements.mms_gameplay.cooking.fry_up.description"
+    },
+    "icon": {
+      "id": "farmersdelight:fried_egg"
+    }
+  },
+  "requirements": [
+    [
+      "fried_egg"
+    ],
+    [
+      "cooked_bacon"
+    ],
+    [
+      "beef_patty"
+    ]
+  ]
+}

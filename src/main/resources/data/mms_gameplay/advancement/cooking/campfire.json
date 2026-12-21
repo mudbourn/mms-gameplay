@@ -1,0 +1,57 @@
+{
+  "parent": "mms_gameplay:cooking/cooked",
+  "criteria": {
+    "campfire": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:location_check",
+              "predicate": {
+                "block": {
+                  "blocks": "#minecraft:campfires",
+                  "state": {
+                    "lit": "true"
+                  }
+                }
+              }
+            },
+            {
+              "type": "minecraft:match_tool",
+              "predicate": {
+                "items": [
+                  "minecraft:beef",
+                  "minecraft:porkchop",
+                  "minecraft:chicken",
+                  "minecraft:mutton",
+                  "minecraft:rabbit",
+                  "minecraft:cod",
+                  "minecraft:salmon",
+                  "minecraft:potato"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "display": {
+    "title": {
+      "translate": "advancements.mms_gameplay.cooking.campfire.title"
+    },
+    "description": {
+      "translate": "advancements.mms_gameplay.cooking.campfire.description"
+    },
+    "icon": {
+      "id": "minecraft:campfire"
+    }
+  },
+  "requirements": [
+    [
+      "campfire"
+    ]
+  ]
+}

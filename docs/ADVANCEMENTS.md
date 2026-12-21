@@ -64,19 +64,23 @@ Alex's Caves and Aerial Hell can only be reached through the dungeons, so both
 hang off `mms_gameplay:enter_dungeon` ("Off the Map"), which is earned by
 entering the dungeon dimension.
 
-### Gates
+### Bite-sized branches
 
-An advancement the player cannot reach yet stays hidden until they earn the one
-that opens the way to it. The `gates` block of `advancement_layout.json` maps
-each hidden row to its gate:
+No row opens more than six others. Roots open five or fewer, because every
+root is earned on the first tick. Two rows are exceptions on paper. The Origin
+root has a branch per origin, but a player only sees their own. "Now Hiring"
+has a row per job, but a player only sees rows for the jobs they hold.
 
-- `enter_dungeon` hides the Alex's Caves biome and cave map rows, the way into
-  Aerial Hell and `ddd:adventure/find_dungeon`.
-- Each Alex's Caves `discover_` row hides what that biome holds.
-- The Aerial Hell `enter_` and `kill_` rows hide what comes after them.
+Finishing a row reveals only the rows directly under it. Vanilla reveals two
+levels, which opened whole branches at once. `AdvancementReveal` cuts it to
+one. A row earned early still shows, along with the rows that lead to it.
 
-A gated row can sit in any tab, since the gate is separate from its parent. A
-row earned early shows anyway. A gate that is not loaded counts as open.
+This also hides places the player has not reached. Alex's Caves gear sits
+under the biome it comes from, and Aerial Hell gear under the dungeon or boss
+that opens it, so neither appears in Combat or Tools and Technology.
+
+A new row goes under the closest row that teaches the step before it. If that
+row already has six children, nest further down.
 
 ## Sorting the 667 modded advancements
 
@@ -90,7 +94,8 @@ note).
 | cut | 318 | Filler, duplicate, joke grind or restricted item |
 | technical | 44 | Hidden helpers, left for their mod to use |
 
-The TSV still uses the old tab names. Its `discovery` rows split between
+The TSV still uses the old tab names, and `advancement_layout.json` has the
+final say on where a row sits. Its `discovery` rows split between
 Combat (weapons, armour, spells) and Tools and Technology (gadgets, machines,
 furniture). Creature taming moves to Progression, next to the biomes those
 creatures live in. Its `mms` row (Into the Skies) goes to Tools and
@@ -127,9 +132,11 @@ Restricted items:
 - Reach level 5, 15 and 30 in any job. Fired from mms-jobs
   `JobLevelUpMessageMixin`, which already sees the job and level.
 - One perk lesson per job: vein breaking (miner), timber yield (lumberjack),
-  harvest (farmer), wrench (smith), backstab (rogue), haggling (merchant),
-  dragon bond (beastmaster), travel (explorer), grindstone extraction
-  (alchemist).
+  harvest (farmer), wrench (smith), backstab (rogue), bartering (merchant),
+  travel then haggling (explorer), grindstone extraction (alchemist).
+  `JobAdvancements` in mms-jobs names the job of each row, and
+  `PlayerAdvancementsJobsMixin` hides the rows of jobs the player does not
+  hold. Finished rows come back without a toast when the job does.
 - Respec once.
 
 ### Combat
@@ -197,8 +204,7 @@ A modified client could fake which quip it saw but not the number.
 - Build a personal railway with 3 stops. Needs a placer UUID on stations,
   which nothing records yet, then a check through `StationIndex.stationsOnLine`.
 - Into the Skies (kept), glide 1 km, and boost the glider with a firework.
-- Alex's Caves magnets, nuclear furnace, submarine and hologram projector
-  (kept rows). Useless Reptile's dragon flute.
+- Useless Reptile's dragon flute.
 - Last a night in a cold biome with Frostiful gear. Cool off in a desert with
   Scorchful.
 - Fill a 9-slot bundle. Craft at the Superior Stonecutter.
@@ -221,9 +227,19 @@ grants, so ship it with or before mms-gameplay.
 
 ### Cooking
 
-Farmer's Delight's tree becomes the base. The add-ons branch off it, and
-fishing forms its own branch. More Delight's single-dish rows merge into one
-"cook 10 different dishes".
+The tab branches by how the food is made:
+
+- **Packed Lunch** (craft a food): sandwiches, rolls, feasts and "cook or craft
+  10 different foods".
+- **Something Warm** (take food from a furnace or smoker): smoker, campfire,
+  cooking pot, skillet, and the keg for drinks and cheese.
+- **Hunt and Gather** (craft a knife): crops, straw, compost, ham and the
+  cutting board.
+- **Fishy Business** (catch a fish): crates and relics, special fish and the
+  Fish of Thieves collections.
+
+`DishBook` grants Packed Lunch, Something Warm and the smoker row from the menu
+the food was taken from.
 
 ### Left out
 
@@ -237,7 +253,5 @@ fishing forms its own branch. More Delight's single-dish rows merge into one
 ## Open questions
 
 - Tab order is load order. The six roots may need a forced order.
-- Calls the sorter was unsure of: Alex's Caves nuclear bombs and Tremorzilla
-  (Combat or Progression), the
-  Fish of Thieves collector set (which duplicates to keep), and Dungeons and
+- Calls the sorter was unsure of: the Fish of Thieves collector set (which duplicates to keep), and Dungeons and
   Taverns `find_illager_mansion` (duplicates vanilla's mansion).

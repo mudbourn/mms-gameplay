@@ -78,10 +78,6 @@ public final class AdvancementLayout {
                     })
                 );
             });
-            root.getAsJsonObject("gates").entrySet().forEach(entry -> AdvancementGates.add(
-                Identifier.parse(entry.getKey()),
-                Identifier.parse(entry.getValue().getAsString())
-            ));
         } catch (Exception exception) {
             LOGGER.error("Could not read the advancement layout, so every modded advancement loads unfiltered", exception);
             unfiltered = true;

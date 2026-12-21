@@ -8,6 +8,9 @@ import net.minecraft.server.level.ServerPlayer;
 import java.util.Locale;
 
 public enum CookingAdvancements {
+    CRAFTED,
+    COOKED,
+    SMOKED,
     TEN_DISHES;
 
     private final Identifier id = Identifier.fromNamespaceAndPath(

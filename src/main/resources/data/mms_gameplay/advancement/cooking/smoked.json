@@ -1,0 +1,24 @@
+{
+  "parent": "mms_gameplay:cooking/cooked",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "title": {
+      "translate": "advancements.mms_gameplay.cooking.smoked.title"
+    },
+    "description": {
+      "translate": "advancements.mms_gameplay.cooking.smoked.description"
+    },
+    "icon": {
+      "id": "minecraft:smoker"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "parent": "mms_gameplay:cooking/root",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "title": {
+      "translate": "advancements.mms_gameplay.cooking.crafted.title"
+    },
+    "description": {
+      "translate": "advancements.mms_gameplay.cooking.crafted.description"
+    },
+    "icon": {
+      "id": "minecraft:bread"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}
