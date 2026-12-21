@@ -1,6 +1,7 @@
 package info.mudbourn.mmsgameplay;
 
 import info.mudbourn.mmsgameplay.advancement.DishBook;
+import info.mudbourn.mmsgameplay.advancement.KindCounts;
 import info.mudbourn.mmsgameplay.bestiary.Bestiary;
 import info.mudbourn.mmsgameplay.bundle.BundleOpening;
 import info.mudbourn.mmsgameplay.ghast.GhastBoost;
@@ -28,6 +29,7 @@ public class MmsGameplay implements ModInitializer {
         BundleOpening.register();
         DishBook.register();
         Bestiary.register();
+        KindCounts.register();
         if (FabricLoader.getInstance().isModLoaded("thermoo")) {
             ThermalProfiles.register();
         }

@@ -21,6 +21,8 @@ features.
   of every mob with a 3D model. Looking at a mob or dying to it adds its name,
   and killing one fills in its stats, habitats and drops. Passive mobs are filled
   in on sight. Creative mode shows every entry in full, with its mob id.
+  The vanilla recipe book is gone from every screen, and recipes no longer unlock
+  or show a notice unless the `limited_crafting` game rule is on.
 - Advancements: six tabs in place of one or more per mod. Goals the player
   cannot reach yet stay hidden until they open the way.
 - Stonecutters: standing on one hurts, except for villagers. Many more blocks

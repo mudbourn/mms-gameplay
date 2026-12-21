@@ -1,0 +1,48 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "expanded_weaponry"
+      ]
+    }
+  ],
+  "parent": "minecraft:adventure/shoot_arrow",
+  "criteria": {
+    "arrow": {
+      "conditions": {
+        "fired_from_weapon": {
+          "items": "#mms_gameplay:slingshots"
+        }
+      },
+      "trigger": "minecraft:killed_by_arrow"
+    },
+    "thrown": {
+      "conditions": {
+        "killing_blow": {
+          "direct_entity": {
+            "minecraft:entity_type": "#mms_gameplay:slingshot_shots"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.combat.slingshot_kill.description"
+    },
+    "icon": {
+      "id": "expanded_weaponry:slingshot"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.combat.slingshot_kill.title"
+    }
+  },
+  "requirements": [
+    [
+      "arrow",
+      "thrown"
+    ]
+  ]
+}

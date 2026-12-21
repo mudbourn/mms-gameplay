@@ -1,0 +1,10 @@
+{
+  "values": [
+    "minecraft:crossbow",
+    "#c:tools/crossbow",
+    {
+      "id": "weaponsexpanded:chain_crossbow",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "parent": "minecraft:husbandry/breed_an_animal",
+  "criteria": {
+    "kind_1": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_2": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_3": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_4": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_5": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_6": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_7": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_8": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_9": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_10": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_11": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_12": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_13": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_14": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_15": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_16": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_17": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_18": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_19": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_20": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_21": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_22": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_23": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_24": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_25": {
+      "trigger": "minecraft:impossible"
+    },
+    "minecraft:armadillo": {
+      "trigger": "minecraft:impossible"
+    },
+    "minecraft:axolotl": {
+      "trigger": "minecraft:impossible"
+    },
+    "minecraft:bee": {
+      "trigger": "minecraft:impossible"
+    },
+    "minecraft:camel": {
+      "trigger": "minecraft:impossible"
+    },
+    "minecraft:cat": {
+      "trigger": "minecraft:impossible"
+    },
+    "minecraft:chicken": {
+      "trigger": "minecraft:impossible"
+    },
+    "minecraft:cow": {
+      "trigger": "minecraft:impossible"
+    },
+    "minecraft:donkey": {
+      "trigger": "minecraft:impossible"
+    },
+    "minecraft:fox": {
+      "trigger": "minecraft:impossible"
+    },
+    "minecraft:frog": {
+      "trigger": "minecraft:impossible"
+    },
+    "minecraft:goat": {
+      "trigger": "minecraft:impossible"
+    },
+    "minecraft:hoglin": {
+      "trigger": "minecraft:impossible"
+    },
+    "minecraft:horse": {
+      "trigger": "minecraft:impossible"
+    },
+    "minecraft:llama": {
+      "trigger": "minecraft:impossible"
+    },
+    "minecraft:mooshroom": {
+      "trigger": "minecraft:impossible"
+    },
+    "minecraft:mule": {
+      "trigger": "minecraft:impossible"
+    },
+    "minecraft:nautilus": {
+      "trigger": "minecraft:impossible"
+    },
+    "minecraft:ocelot": {
+      "trigger": "minecraft:impossible"
+    },
+    "minecraft:panda": {
+      "trigger": "minecraft:impossible"
+    },
+    "minecraft:pig": {
+      "trigger": "minecraft:impossible"
+    },
+    "minecraft:rabbit": {
+      "trigger": "minecraft:impossible"
+    },
+    "minecraft:sheep": {
+      "trigger": "minecraft:impossible"
+    },
+    "minecraft:sniffer": {
+      "trigger": "minecraft:impossible"
+    },
+    "minecraft:strider": {
+      "trigger": "minecraft:impossible"
+    },
+    "minecraft:turtle": {
+      "trigger": "minecraft:impossible"
+    },
+    "minecraft:wolf": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.rewrite.minecraft.husbandry.bred_all_animals.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "id": "minecraft:golden_carrot"
+    },
+    "title": {
+      "translate": "advancements.husbandry.breed_all_animals.title"
+    }
+  },
+  "requirements": [
+    [
+      "kind_1",
+      "minecraft:armadillo",
+      "minecraft:axolotl",
+      "minecraft:bee",
+      "minecraft:camel",
+      "minecraft:cat",
+      "minecraft:chicken",
+      "minecraft:cow",
+      "minecraft:donkey",
+      "minecraft:fox",
+      "minecraft:frog",
+      "minecraft:goat",
+      "minecraft:hoglin",
+      "minecraft:horse",
+      "minecraft:llama",
+      "minecraft:mooshroom",
+      "minecraft:mule",
+      "minecraft:nautilus",
+      "minecraft:ocelot",
+      "minecraft:panda",
+      "minecraft:pig",
+      "minecraft:rabbit",
+      "minecraft:sheep",
+      "minecraft:sniffer",
+      "minecraft:strider",
+      "minecraft:turtle",
+      "minecraft:wolf"
+    ],
+    [
+      "kind_2"
+    ],
+    [
+      "kind_3"
+    ],
+    [
+      "kind_4"
+    ],
+    [
+      "kind_5"
+    ],
+    [
+      "kind_6"
+    ],
+    [
+      "kind_7"
+    ],
+    [
+      "kind_8"
+    ],
+    [
+      "kind_9"
+    ],
+    [
+      "kind_10"
+    ],
+    [
+      "kind_11"
+    ],
+    [
+      "kind_12"
+    ],
+    [
+      "kind_13"
+    ],
+    [
+      "kind_14"
+    ],
+    [
+      "kind_15"
+    ],
+    [
+      "kind_16"
+    ],
+    [
+      "kind_17"
+    ],
+    [
+      "kind_18"
+    ],
+    [
+      "kind_19"
+    ],
+    [
+      "kind_20"
+    ],
+    [
+      "kind_21"
+    ],
+    [
+      "kind_22"
+    ],
+    [
+      "kind_23"
+    ],
+    [
+      "kind_24"
+    ],
+    [
+      "kind_25"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  },
+  "sends_telemetry_event": true
+}

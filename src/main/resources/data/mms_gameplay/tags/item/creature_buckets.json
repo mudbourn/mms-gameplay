@@ -1,0 +1,49 @@
+{
+  "values": [
+    "#c:buckets/entity_water",
+    {
+      "id": "alexscaves:gossamer_worm_bucket",
+      "required": false
+    },
+    {
+      "id": "alexscaves:lanternfish_bucket",
+      "required": false
+    },
+    {
+      "id": "alexscaves:radgill_bucket",
+      "required": false
+    },
+    {
+      "id": "alexscaves:sea_pig_bucket",
+      "required": false
+    },
+    {
+      "id": "alexscaves:sweetish_fish_blue_bucket",
+      "required": false
+    },
+    {
+      "id": "alexscaves:sweetish_fish_green_bucket",
+      "required": false
+    },
+    {
+      "id": "alexscaves:sweetish_fish_pink_bucket",
+      "required": false
+    },
+    {
+      "id": "alexscaves:sweetish_fish_red_bucket",
+      "required": false
+    },
+    {
+      "id": "alexscaves:sweetish_fish_yellow_bucket",
+      "required": false
+    },
+    {
+      "id": "alexscaves:trilocaris_bucket",
+      "required": false
+    },
+    {
+      "id": "alexscaves:tripodfish_bucket",
+      "required": false
+    }
+  ]
+}

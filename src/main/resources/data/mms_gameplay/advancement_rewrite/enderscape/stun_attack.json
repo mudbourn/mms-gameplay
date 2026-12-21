@@ -1,0 +1,33 @@
+{
+  "parent": "enderscape:craft_nebulite",
+  "criteria": {
+    "stun_attack": {
+      "conditions": {
+        "affected_entities": [
+          {}
+        ]
+      },
+      "trigger": "enderscape:stun_attack"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.rewrite.enderscape.stun_attack.description"
+    },
+    "icon": {
+      "components": {
+        "enderscape:current_fuel": 1
+      },
+      "id": "enderscape:dagger"
+    },
+    "title": {
+      "translate": "advancement.enderscape.stun_attack"
+    }
+  },
+  "requirements": [
+    [
+      "stun_attack"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

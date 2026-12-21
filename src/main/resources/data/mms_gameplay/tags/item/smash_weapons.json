@@ -1,0 +1,10 @@
+{
+  "values": [
+    "minecraft:mace",
+    "#c:tools/mace",
+    {
+      "id": "#mms_weapons:mace_smash_weapons",
+      "required": false
+    }
+  ]
+}

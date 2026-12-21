@@ -1,0 +1,10 @@
+{
+  "values": [
+    "minecraft:bow",
+    "#c:tools/bow",
+    {
+      "id": "expanded_weaponry:longbow",
+      "required": false
+    }
+  ]
+}

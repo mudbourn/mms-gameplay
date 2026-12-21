@@ -1,0 +1,45 @@
+{
+  "values": [
+    "#minecraft:crops",
+    {
+      "id": "aerialhell:aerial_berry_bush",
+      "required": false
+    },
+    {
+      "id": "aerialhell:blue_meanie_crop",
+      "required": false
+    },
+    {
+      "id": "aerialhell:stellar_wheat",
+      "required": false
+    },
+    {
+      "id": "aerialhell:vibrant_aerial_berry_bush",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:rice",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:banana_shoots",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:pineapple_crop",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:pomegranate_plant",
+      "required": false
+    },
+    {
+      "id": "nekomasfixed:baobab_fruit",
+      "required": false
+    },
+    {
+      "id": "nekomasfixed:ghost_pepper_shrub",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "parent": "minecraft:adventure/kill_a_mob",
+  "criteria": {
+    "kind_1": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_2": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_3": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_4": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_5": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_6": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_7": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_8": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_9": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_10": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_11": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_12": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_13": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_14": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_15": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_16": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_17": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_18": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_19": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_20": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_21": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_22": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_23": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_24": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_25": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_26": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_27": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_28": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_29": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_30": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_31": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_32": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_33": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_34": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_35": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_36": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_37": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_38": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_39": {
+      "trigger": "minecraft:impossible"
+    },
+    "kind_40": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.rewrite.minecraft.adventure.kill_all_mobs.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "id": "minecraft:diamond_sword"
+    },
+    "title": {
+      "translate": "advancements.adventure.kill_all_mobs.title"
+    }
+  },
+  "requirements": [
+    [
+      "kind_1"
+    ],
+    [
+      "kind_2"
+    ],
+    [
+      "kind_3"
+    ],
+    [
+      "kind_4"
+    ],
+    [
+      "kind_5"
+    ],
+    [
+      "kind_6"
+    ],
+    [
+      "kind_7"
+    ],
+    [
+      "kind_8"
+    ],
+    [
+      "kind_9"
+    ],
+    [
+      "kind_10"
+    ],
+    [
+      "kind_11"
+    ],
+    [
+      "kind_12"
+    ],
+    [
+      "kind_13"
+    ],
+    [
+      "kind_14"
+    ],
+    [
+      "kind_15"
+    ],
+    [
+      "kind_16"
+    ],
+    [
+      "kind_17"
+    ],
+    [
+      "kind_18"
+    ],
+    [
+      "kind_19"
+    ],
+    [
+      "kind_20"
+    ],
+    [
+      "kind_21"
+    ],
+    [
+      "kind_22"
+    ],
+    [
+      "kind_23"
+    ],
+    [
+      "kind_24"
+    ],
+    [
+      "kind_25"
+    ],
+    [
+      "kind_26"
+    ],
+    [
+      "kind_27"
+    ],
+    [
+      "kind_28"
+    ],
+    [
+      "kind_29"
+    ],
+    [
+      "kind_30"
+    ],
+    [
+      "kind_31"
+    ],
+    [
+      "kind_32"
+    ],
+    [
+      "kind_33"
+    ],
+    [
+      "kind_34"
+    ],
+    [
+      "kind_35"
+    ],
+    [
+      "kind_36"
+    ],
+    [
+      "kind_37"
+    ],
+    [
+      "kind_38"
+    ],
+    [
+      "kind_39"
+    ],
+    [
+      "kind_40"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  },
+  "sends_telemetry_event": true
+}

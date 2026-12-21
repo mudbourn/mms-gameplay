@@ -1,0 +1,43 @@
+{
+  "parent": "minecraft:adventure/shoot_arrow",
+  "criteria": {
+    "kill": {
+      "conditions": {
+        "fired_from_weapon": {
+          "items": "#mms_gameplay:bows"
+        },
+        "victims": [
+          {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:distance": {
+                "horizontal": {
+                  "min": 50.0
+                }
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:killed_by_arrow"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.combat.bow_50.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "minecraft:bow"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.combat.bow_50.title"
+    }
+  },
+  "requirements": [
+    [
+      "kill"
+    ]
+  ]
+}

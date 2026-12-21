@@ -443,7 +443,7 @@ enderscape:music_disc_bliss	Time Capsule	cut	progression	trivial/joke filler
 enderscape:pull_item_with_attractor	Magnificent Reach!	cut	progression	trivial/joke filler
 enderscape:rubble_shield_dash	Not Today, Maybe Another	keep	discovery	
 enderscape:rustle_bucket	The Rustle Hustle	cut	progression	trivial/joke filler
-enderscape:stun_attack	A Stunning Blow	keep	discovery	
+enderscape:stun_attack	A Stunning Blow	rewrite	discovery	name the Twisted Shadoline Dagger, the only one that stuns
 enderscape:transdimensional	A Link Between Worlds	keep	discovery	
 enderscape:unlock_end_vault	Lifting the Lockdown	keep	progression	
 minecraft:nether/netherite_armor	advancements.nether.netherite_armor.title	technical		vanilla override from restricted weapon add-on (Expanded Weaponry); drop

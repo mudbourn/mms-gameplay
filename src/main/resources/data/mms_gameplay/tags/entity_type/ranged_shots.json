@@ -1,0 +1,9 @@
+{
+  "values": [
+    "#minecraft:arrows",
+    {
+      "id": "fangs_n_claws:poisonous_dart",
+      "required": false
+    }
+  ]
+}

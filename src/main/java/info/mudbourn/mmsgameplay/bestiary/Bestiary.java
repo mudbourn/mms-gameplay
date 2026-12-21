@@ -60,6 +60,21 @@ public final class Bestiary {
         ServerTickEvents.END_SERVER_TICK.register(Bestiary::look);
     }
 
+    public static boolean isMonster(EntityType<?> type) {
+        return index.isMonster(type);
+    }
+
+    public static int monsterKinds(ServerPlayer player) {
+        ServerStatsCounter stats = player.getStats();
+
+        return (int) index.entries()
+            .stream()
+            .map(MobEntry::type)
+            .filter(index::isMonster)
+            .filter(type -> stats.getValue(Stats.ENTITY_KILLED.get(type)) > 0)
+            .count();
+    }
+
     private static void rebuild(MinecraftServer server) {
         index = BestiaryIndex.build(
             server,

@@ -47,6 +47,34 @@ All of it lives in mms-gameplay.
 5. **Tab roots.** Six new roots under `mms_gameplay:<tab>/root`, each with its
    own icon and background.
 
+### Vanilla rows that take modded content
+
+Vanilla lists mobs, fish, crops and gear by name, so modded ones do not count.
+These rows are rewritten:
+
+| Row | What counts now |
+|---|---|
+| Monster Hunter | Any mob the bestiary calls hostile |
+| Monsters Hunted | 40 kinds of hostile mob, read from the kill stats |
+| Two by Two | 25 kinds of animal, kept in the `bred_animals` attachment |
+| Crafting a New Look | Any smithing trim recipe |
+| Fishy Business | `#c:foods/raw_fish` |
+| Tactical Fishing | `#mms_gameplay:creature_buckets` |
+| A Seedy Place | `#mms_gameplay:planted_crops` |
+| Take Aim | `#mms_gameplay:ranged_shots`, or damage in `#mms_gameplay:dark_arrows` for the Dreadbow |
+| Ol' Betsy, Arbalistic, Two Birds, One Arrow | `#mms_gameplay:crossbows` |
+| Over-Overkill | `#mms_gameplay:smash_weapons` |
+
+`KindCounts` grants the first four. The goals are the number of `kind_`
+criteria in each JSON. Counts are read again on join, so earlier kills and
+vanilla animals already bred still count. `#mms_gameplay:bestiary/monsters`
+adds the neutral mobs that vanilla counts as monsters.
+
+Who's the Pillager Now? is cut, because the crossbow had more rows than every
+other ranged weapon together.
+
+A Balanced Diet and Adventuring Time stay vanilla, and their text says so.
+
 ### Folding vanilla into Progression
 
 Done in the layout file, no JSON overrides. The story root keeps its JSON and
@@ -89,8 +117,8 @@ note).
 
 | Verdict | Count | Meaning |
 |---|---|---|
-| keep | 235 | Moves to a tab unchanged |
-| rewrite | 70 | Worth teaching, needs new text, criteria or target |
+| keep | 234 | Moves to a tab unchanged |
+| rewrite | 71 | Worth teaching, needs new text, criteria or target |
 | cut | 318 | Filler, duplicate, joke grind or restricted item |
 | technical | 44 | Hidden helpers, left for their mod to use |
 
@@ -178,6 +206,9 @@ Moves and gear:
   arrow in `LongbowVelocityMixin`, check on hit.
 - Land a headshot (`HeadshotBoxes.hurtAsHeadshot`). Get a crossbow kill past
   50 blocks.
+- Kill a mob with a bow or longbow past 50 blocks. Kill a mob with a slingshot.
+  Hit a mob with a blowgun dart. All three sit under Take Aim, which is now at
+  the six-row limit.
 - Cast a spell from each school once. Choose a Paladins or Wizards path. Cast
   from a tome-caster melee weapon.
 - Deal 100 damage to the training dummy in one combo.

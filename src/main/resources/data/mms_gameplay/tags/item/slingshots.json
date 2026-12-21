@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "expanded_weaponry:slingshot",
+      "required": false
+    },
+    {
+      "id": "nekomasfixed:slingshot",
+      "required": false
+    }
+  ]
+}

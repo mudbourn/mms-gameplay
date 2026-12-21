@@ -75,6 +75,13 @@ final class BestiaryIndex {
         return entries.containsKey(type);
     }
 
+    boolean isMonster(EntityType<?> type) {
+        MobEntry entry = entries.get(type);
+
+        return entry != null
+            && (entry.disposition() == Disposition.HOSTILE || type.builtInRegistryHolder().is(BestiaryTags.MONSTERS));
+    }
+
     List<MobEntry> entries() {
         return List.copyOf(entries.values());
     }

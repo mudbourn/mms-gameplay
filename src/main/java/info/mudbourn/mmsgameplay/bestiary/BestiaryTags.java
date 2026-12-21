@@ -10,6 +10,7 @@ final class BestiaryTags {
 
     static final TagKey<EntityType<?>> HIDDEN = of("hidden");
     static final TagKey<EntityType<?>> HOSTILE = of("hostile");
+    static final TagKey<EntityType<?>> MONSTERS = of("monsters");
     static final TagKey<EntityType<?>> NEUTRAL = of("neutral");
     static final TagKey<EntityType<?>> PASSIVE = of("passive");
 

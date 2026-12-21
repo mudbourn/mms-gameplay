@@ -1,0 +1,41 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_dungeons"
+      ]
+    }
+  ],
+  "parent": "minecraft:adventure/shoot_arrow",
+  "criteria": {
+    "hit": {
+      "conditions": {
+        "damage": {
+          "type": {
+            "direct_entity": {
+              "minecraft:entity_type": "#mms_gameplay:blowgun_darts"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:player_hurt_entity"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.combat.blowgun_hit.description"
+    },
+    "icon": {
+      "id": "fangs_n_claws:blowgun"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.combat.blowgun_hit.title"
+    }
+  },
+  "requirements": [
+    [
+      "hit"
+    ]
+  ]
+}
