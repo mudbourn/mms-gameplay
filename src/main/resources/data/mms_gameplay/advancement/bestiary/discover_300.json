@@ -1,0 +1,28 @@
+{
+  "parent": "mms_gameplay:bestiary/discover_200",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.bestiary.discover_300.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "id": "minecraft:enchanted_book"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.bestiary.discover_300.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  }
+}

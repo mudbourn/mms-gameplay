@@ -26,6 +26,7 @@
     "glider.V1460Mixin",
     "golem.CopperGolemMixin",
     "golem.TransportItemsBetweenContainersMixin",
+    "horse.AbstractHorseMixin",
     "stonecutter.StonecutterDamageMixin",
     "water.EntityCurrentMixin",
     "water.SwimSpeedMixin"

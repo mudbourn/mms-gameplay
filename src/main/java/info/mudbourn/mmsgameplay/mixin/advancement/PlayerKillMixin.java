@@ -1,5 +1,6 @@
 package info.mudbourn.mmsgameplay.mixin.advancement;
 
+import info.mudbourn.mmsgameplay.advancement.BestiaryMilestones;
 import info.mudbourn.mmsgameplay.advancement.KindCounts;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
@@ -24,9 +25,13 @@ public abstract class PlayerKillMixin {
         DamageSource source,
         CallbackInfoReturnable<Boolean> cir
     ) {
-        if ((Object) this instanceof ServerPlayer player) KindCounts.killed(
+        if (!((Object) this instanceof ServerPlayer player)) return;
+
+        KindCounts.killed(
             player,
             killed.getType()
         );
+
+        BestiaryMilestones.check(player);
     }
 }

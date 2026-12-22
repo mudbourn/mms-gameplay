@@ -1,0 +1,24 @@
+{
+  "parent": "minecraft:story/root",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.bestiary.discover_10.description"
+    },
+    "icon": {
+      "id": "minecraft:spyglass"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.bestiary.discover_10.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

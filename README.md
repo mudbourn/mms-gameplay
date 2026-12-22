@@ -13,6 +13,8 @@ features.
 - Water: swimming is 15% faster. Currents speed up players and boats that move
   with them, and carry the ones that stay still.
 - Happy ghasts: faster when ridden, and faster again while the rider sprints.
+- Horses, donkeys and mules: ridden just above walking speed, and at their full
+  speed while the rider holds sprint.
 - Copper golems: sort bundles and shulker boxes by their contents, keep taking
   the item they last carried, and work faster.
 - Hang gliders: dyeable and special gliders that ride the air, with fire and
@@ -20,7 +22,8 @@ features.
 - Bestiary: a tab on the edge of the survival and creative inventories opens a list
   of every mob with a 3D model. Looking at a mob or dying to it adds its name,
   and killing one fills in its stats, habitats and drops. Passive mobs are filled
-  in on sight. Creative mode shows every entry in full, with its mob id.
+  in on sight. Discovering 10, 50, 100, 200 and 300 mobs each earn an
+  advancement in the Progression tab. Creative mode shows every entry in full, with its mob id.
   The vanilla recipe book is gone from every screen, and recipes no longer unlock
   or show a notice unless the `limited_crafting` game rule is on.
 - Advancements: six tabs in place of one or more per mod. Goals the player

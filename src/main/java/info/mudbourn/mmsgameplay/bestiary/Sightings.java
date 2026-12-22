@@ -38,7 +38,7 @@ final class Sightings {
         return seen(player).contains(EntityType.getKey(type));
     }
 
-    static void look(ServerPlayer player, BestiaryIndex index) {
+    static boolean look(ServerPlayer player, BestiaryIndex index) {
         Set<Identifier> known = seen(player);
         Set<Identifier> found = new HashSet<>();
 
@@ -51,7 +51,7 @@ final class Sightings {
             mob
         )) found.add(EntityType.getKey(mob.getType()));
 
-        if (found.isEmpty()) return;
+        if (found.isEmpty()) return false;
 
         found.addAll(known);
 
@@ -59,6 +59,8 @@ final class Sightings {
             SEEN,
             Set.copyOf(found)
         );
+
+        return true;
     }
 
     private static boolean inView(ServerPlayer player, Mob mob) {

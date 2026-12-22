@@ -1,0 +1,25 @@
+{
+  "parent": "mms_gameplay:bestiary/discover_50",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.bestiary.discover_100.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "minecraft:writable_book"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.bestiary.discover_100.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

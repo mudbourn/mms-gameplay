@@ -3,7 +3,7 @@
   "id": "mms_gameplay",
   "version": "${version}",
   "name": "MMS Gameplay",
-  "description": "Survival and progression changes for MMSLive: anvils, water currents, happy ghasts, copper golems, stonecutters and recipes.",
+  "description": "Survival and progression changes for MMSLive: anvils, water currents, happy ghasts, horses, copper golems, stonecutters and recipes.",
   "authors": [
     "mudbourn"
   ],

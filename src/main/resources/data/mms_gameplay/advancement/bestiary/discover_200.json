@@ -1,0 +1,25 @@
+{
+  "parent": "mms_gameplay:bestiary/discover_100",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.bestiary.discover_200.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "minecraft:zombie_head"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.bestiary.discover_200.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

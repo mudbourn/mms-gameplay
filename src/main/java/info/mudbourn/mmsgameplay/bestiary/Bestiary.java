@@ -1,5 +1,6 @@
 package info.mudbourn.mmsgameplay.bestiary;
 
+import info.mudbourn.mmsgameplay.advancement.BestiaryMilestones;
 import java.util.HashMap;
 import java.util.Map;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
@@ -75,6 +76,16 @@ public final class Bestiary {
             .count();
     }
 
+    public static int discoveries(ServerPlayer player) {
+        return (int) index.entries()
+            .stream()
+            .filter(entry -> discovered(
+                player,
+                entry.type()
+            ))
+            .count();
+    }
+
     private static void rebuild(MinecraftServer server) {
         index = BestiaryIndex.build(
             server,
@@ -84,10 +95,12 @@ public final class Bestiary {
 
     private static void look(MinecraftServer server) {
         for (ServerPlayer player : server.getPlayerList().getPlayers()) {
-            if ((server.getTickCount() + player.getId()) % LOOK_INTERVAL == 0 && !player.isSpectator()) Sightings.look(
+            if ((server.getTickCount() + player.getId()) % LOOK_INTERVAL != 0 || player.isSpectator()) continue;
+
+            if (Sightings.look(
                 player,
                 index
-            );
+            )) BestiaryMilestones.check(player);
         }
     }
 
@@ -107,22 +120,31 @@ public final class Bestiary {
     }
 
     private static Map<EntityType<?>, Integer> kills(ServerPlayer player) {
-        ServerStatsCounter stats = player.getStats();
         Map<EntityType<?>, Integer> kills = new HashMap<>();
 
         for (MobEntry entry : index.entries()) {
             EntityType<?> type = entry.type();
-            int killed = stats.getValue(Stats.ENTITY_KILLED.get(type));
 
-            if (killed > 0 || stats.getValue(Stats.ENTITY_KILLED_BY.get(type)) > 0 || Sightings.has(
+            if (discovered(
                 player,
                 type
             )) kills.put(
                 type,
-                killed
+                player.getStats().getValue(Stats.ENTITY_KILLED.get(type))
             );
         }
 
         return kills;
+    }
+
+    private static boolean discovered(ServerPlayer player, EntityType<?> type) {
+        ServerStatsCounter stats = player.getStats();
+
+        return stats.getValue(Stats.ENTITY_KILLED.get(type)) > 0
+            || stats.getValue(Stats.ENTITY_KILLED_BY.get(type)) > 0
+            || Sightings.has(
+                player,
+                type
+            );
     }
 }
