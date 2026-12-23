@@ -25,17 +25,19 @@ public abstract class LeavesBlockMixin extends Block {
         BlockPos pos,
         CollisionContext context
     ) {
-        VoxelShape shape = super.getCollisionShape(
+        if (HorseFoliage.isRidden(context)) {
+            return HorseFoliage.leavesShape(
+                state,
+                pos,
+                state.getShape(level, pos),
+                context
+            );
+        }
+
+        return super.getCollisionShape(
             state,
             level,
             pos,
-            context
-        );
-
-        return HorseFoliage.leavesShape(
-            state,
-            pos,
-            shape,
             context
         );
     }

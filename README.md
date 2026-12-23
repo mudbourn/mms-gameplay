@@ -15,7 +15,15 @@ features.
 - Happy ghasts: faster when ridden, and faster again while the rider sprints.
 - Horses, donkeys and mules: ridden just above walking speed, and at their full
   speed while the rider holds sprint. They pass through wild leaves and bushes
-  when ridden, but not through leaves a player placed.
+  when ridden, but not through leaves a player placed. A second player can ride
+  behind the first.
+- Mounts stop at any solid block that would suffocate their rider, such as a low
+  doorway or ceiling.
+- Undead horses: a skeleton horse can be tamed with bone meal and a zombie horse
+  with raw meat, once nothing is riding it. The same food heals a tamed one.
+- Tame food: every tamed mount heals from the food that tames it, including
+  elephants (cake) and the Alex's Caves mounts. Foods are listed per mob in
+  `data/mms_gameplay/tags/item/tame_food/`.
 - Copper golems: sort bundles and shulker boxes by their contents, keep taking
   the item they last carried, and work faster.
 - Hang gliders: dyeable and special gliders that ride the air, with fire and

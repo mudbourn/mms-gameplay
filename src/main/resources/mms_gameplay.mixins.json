@@ -27,8 +27,12 @@
     "golem.CopperGolemMixin",
     "golem.TransportItemsBetweenContainersMixin",
     "horse.AbstractHorseMixin",
+    "horse.EntityCollisionInvoker",
+    "horse.EntityMountMixin",
     "horse.LeavesBlockMixin",
     "horse.RotatedPillarBlockMixin",
+    "horse.SkeletonHorseMixin",
+    "horse.ZombieHorseMixin",
     "stonecutter.StonecutterDamageMixin",
     "water.EntityCurrentMixin",
     "water.SwimSpeedMixin"
@@ -39,7 +43,8 @@
     "bestiary.PictureInPictureRendererMixin",
     "bestiary.RecipeBookComponentMixin",
     "anvil.AnvilScreenMixin",
-    "caption.SubtitleOverlayMixin"
+    "caption.SubtitleOverlayMixin",
+    "horse.LocalPlayerInventoryMixin"
   ],
   "injectors": {
     "defaultRequire": 1

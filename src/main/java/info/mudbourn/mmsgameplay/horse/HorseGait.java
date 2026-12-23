@@ -10,6 +10,7 @@ import net.minecraft.world.entity.ai.attributes.AttributeInstance;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.animal.equine.AbstractHorse;
+import net.minecraft.world.entity.animal.equine.SkeletonHorse;
 
 public final class HorseGait {
 
@@ -22,6 +23,8 @@ public final class HorseGait {
 
     private static final double COAST_SPEED = 0.115D;
 
+    private static final double LOOSE_SPEED = 0.2D;
+
     private HorseGait() {}
 
     public static void update(AbstractHorse horse) {
@@ -30,8 +33,8 @@ public final class HorseGait {
             return;
         }
 
-        double amount = COAST_SPEED - speed.getBaseValue();
-        if (amount >= 0.0D || !isCoasting(horse)) {
+        double amount = pace(horse, speed.getBaseValue()) - speed.getBaseValue();
+        if (amount >= 0.0D) {
             speed.removeModifier(MODIFIER);
             return;
         }
@@ -48,9 +51,11 @@ public final class HorseGait {
         ));
     }
 
-    private static boolean isCoasting(AbstractHorse horse) {
-        return horse.is(COASTING)
-            && horse.getControllingPassenger() instanceof ServerPlayer rider
-            && !rider.getLastClientInput().sprint();
+    private static double pace(AbstractHorse horse, double fullSpeed) {
+        if (horse.getControllingPassenger() instanceof ServerPlayer rider) {
+            return horse.is(COASTING) && !rider.getLastClientInput().sprint() ? COAST_SPEED : fullSpeed;
+        }
+
+        return horse instanceof SkeletonHorse ? LOOSE_SPEED : fullSpeed;
     }
 }

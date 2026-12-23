@@ -19,6 +19,12 @@ public final class HorseFoliage {
 
     private HorseFoliage() {}
 
+    public static boolean isRidden(CollisionContext context) {
+        return context instanceof EntityCollisionContext entityContext
+            && entityContext.getEntity() instanceof AbstractHorse horse
+            && horse.getControllingPassenger() instanceof Player;
+    }
+
     public static VoxelShape leavesShape(
         BlockState state,
         BlockPos pos,
@@ -45,10 +51,7 @@ public final class HorseFoliage {
         BlockPos pos,
         CollisionContext context
     ) {
-        return context instanceof EntityCollisionContext entityContext
-            && entityContext.getEntity() instanceof AbstractHorse horse
-            && horse.getControllingPassenger() instanceof Player
-            && !context.isAbove(shape, pos, false);
+        return isRidden(context) && !context.isAbove(shape, pos, false);
     }
 
     private static boolean isNaturalLeaves(BlockState state) {

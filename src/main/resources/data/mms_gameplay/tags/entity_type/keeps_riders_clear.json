@@ -1,0 +1,21 @@
+{
+  "values": [
+    "minecraft:horse",
+    "minecraft:donkey",
+    "minecraft:mule",
+    "minecraft:skeleton_horse",
+    "minecraft:zombie_horse",
+    "minecraft:camel",
+    "minecraft:camel_husk",
+    "minecraft:llama",
+    "minecraft:trader_llama",
+    {
+      "id": "fangs_n_claws:horse_bat",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:nightmare_horse",
+      "required": false
+    }
+  ]
+}

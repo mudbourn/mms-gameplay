@@ -3,6 +3,14 @@
     "minecraft:giant",
     "minecraft:illusioner",
     {
+      "id": "fangs_n_claws:zombie_horse",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:skeleton_horse",
+      "required": false
+    },
+    {
       "id": "alexscaves:boundroid_winch",
       "required": false
     },

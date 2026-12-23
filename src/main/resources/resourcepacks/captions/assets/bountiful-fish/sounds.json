@@ -1,0 +1,12 @@
+{
+  "metal_clang": {
+    "replace": true,
+    "subtitle": "subtitles.bountiful-fish.metal_clang",
+    "sounds": [
+      {
+        "name": "bountiful-fish:metal_clang",
+        "stream": true
+      }
+    ]
+  }
+}
