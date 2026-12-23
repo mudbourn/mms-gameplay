@@ -19,9 +19,13 @@ features.
   Every mount steps up full blocks. They pass through wild leaves and
   bushes when ridden, but not through leaves a player placed. A second player can
   ride behind the first on a horse, donkey or mule.
-- Gallop speeds in blocks per second: elephant 17, camel 18.5, horse 18.5 to
-  21.5, llama 21.5, donkey 23, mule 24.5, strider on lava 26, zombie horse 26,
-  skeleton horse 36.
+- Gallop speeds in blocks per second: elephant 16.5, camel 17.5, horse 18 to
+  20.5, llama 20, donkey 21, mule 22, strider on lava 23.5, zombie horse 24,
+  skeleton horse 26.
+- Four-legged mounts take slopes and stairs with care. They slow by up to a
+  quarter going up and a third going down, turn to face straight up or down the
+  slope unless the rider steers well away from it, and set their feet on each
+  step on the way down. A single block barely matters.
 - Mount storage: a chest adds 9 slots to a mule, 14 to a donkey, 18 to a llama,
   20 to a horse, 23 to a camel and 27 to an elephant.
 - Llamas are steered by their rider. A donkey takes half fall damage. An elephant

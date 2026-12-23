@@ -4,6 +4,7 @@ import com.llamalad7.mixinextras.injector.ModifyReturnValue;
 import com.llamalad7.mixinextras.sugar.Local;
 import info.mudbourn.mmsgameplay.horse.HorseToughness;
 import info.mudbourn.mmsgameplay.horse.SecondSeat;
+import info.mudbourn.mmsgameplay.horse.Slope;
 import info.mudbourn.mmsgameplay.horse.UndeadHorses;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
@@ -14,6 +15,7 @@ import net.minecraft.world.entity.animal.Animal;
 import net.minecraft.world.entity.animal.equine.AbstractHorse;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.phys.Vec2;
 import net.minecraft.world.phys.Vec3;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
@@ -71,6 +73,17 @@ public abstract class AbstractHorseMixin extends Animal {
             passenger,
             scale
         ));
+    }
+
+    @ModifyReturnValue(
+        method = "getRiddenRotation",
+        at = @At("RETURN")
+    )
+    private Vec2 mmsGameplay$faceSlope(Vec2 rotation) {
+        return new Vec2(
+            rotation.x,
+            Slope.guide(this, rotation.y)
+        );
     }
 
     @Inject(

@@ -16,7 +16,7 @@ public final class ElephantCharge {
 
     private static final double COAST = 0.383D;
 
-    private static final double GALLOP = 1.317D;
+    private static final double GALLOP = 1.278D;
 
     private static final double CHARGE_SPEED = 0.3D;
 

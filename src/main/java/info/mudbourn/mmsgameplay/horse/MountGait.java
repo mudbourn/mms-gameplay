@@ -35,13 +35,17 @@ public final class MountGait {
 
     private static final Identifier STEP = MmsGameplay.id("mount_step");
 
+    private static final Identifier SLOPE = MmsGameplay.id("mount_slope");
+
     private static final double COAST_SPEED = 0.115D;
 
     private static final double LOOSE_SKELETON_SPEED = 0.2D;
 
-    private static final double COLD_STRIDER_SPEED = 0.455D;
+    private static final double COLD_STRIDER_SPEED = 0.41D;
 
     private static final double SPRINT_BOOST = 0.5D;
+
+    private static final double COASTING_SLOPE_CUT = 0.4D;
 
     private static final double FULL_BLOCK = 1.0D;
 
@@ -52,14 +56,14 @@ public final class MountGait {
     private static final Map<EntityType<?>, Pace> PACES = new HashMap<>();
 
     static {
-        gallop(EntityTypes.CAMEL, 0.43D);
-        gallop(EntityTypes.CAMEL_HUSK, 0.43D);
-        gallop(EntityTypes.LLAMA, 0.5D);
-        gallop(EntityTypes.TRADER_LLAMA, 0.5D);
-        gallop(EntityTypes.DONKEY, 0.535D);
-        gallop(EntityTypes.MULE, 0.57D);
-        gallop(EntityTypes.STRIDER, 0.6D);
-        gallop(EntityTypes.ZOMBIE_HORSE, 0.605D);
+        gallop(EntityTypes.CAMEL, 0.407D);
+        gallop(EntityTypes.CAMEL_HUSK, 0.407D);
+        gallop(EntityTypes.LLAMA, 0.465D);
+        gallop(EntityTypes.TRADER_LLAMA, 0.465D);
+        gallop(EntityTypes.DONKEY, 0.49D);
+        gallop(EntityTypes.MULE, 0.512D);
+        gallop(EntityTypes.STRIDER, 0.542D);
+        gallop(EntityTypes.ZOMBIE_HORSE, 0.558D);
 
         gallop(
             EntityTypes.SKELETON_HORSE,
@@ -70,8 +74,8 @@ public final class MountGait {
             EntityTypes.HORSE,
             new Pace(
                 COAST_SPEED,
-                0.43D,
-                0.5D
+                0.42D,
+                0.477D
             )
         );
     }
@@ -89,13 +93,14 @@ public final class MountGait {
         );
     }
 
-    public static void update(Mob mob, Momentum momentum) {
+    public static void update(Mob mob, Momentum momentum, Slope slope) {
         if (mob.getControllingPassenger() instanceof ServerPlayer rider) {
             if (Mounts.isMount(mob)) {
                 ride(
                     mob,
                     rider,
-                    momentum
+                    momentum,
+                    slope
                 );
             }
 
@@ -109,6 +114,7 @@ public final class MountGait {
         }
 
         clear(mob, Attributes.STEP_HEIGHT, STEP);
+        clear(mob, Attributes.MOVEMENT_SPEED, SLOPE);
 
         if (!(mob instanceof SkeletonHorse horse)) {
             clear(mob, Attributes.MOVEMENT_SPEED, PACE);
@@ -126,7 +132,7 @@ public final class MountGait {
             && rider.getLastClientInput().sprint();
     }
 
-    private static void ride(Mob mob, ServerPlayer rider, Momentum momentum) {
+    private static void ride(Mob mob, ServerPlayer rider, Momentum momentum, Slope slope) {
         AttributeInstance step = mob.getAttribute(Attributes.STEP_HEIGHT);
         if (step != null) {
             set(
@@ -144,23 +150,34 @@ public final class MountGait {
         boolean afloat = mob instanceof SkeletonHorse horse && UndeadHorses.isAfloat(horse);
         momentum.update(Momentum.isUrged(rider) && !afloat);
 
+        AttributeInstance speed = mob.getAttribute(Attributes.MOVEMENT_SPEED);
+        if (speed == null) {
+            return;
+        }
+
+        set(
+            speed,
+            SLOPE,
+            -slope.speedCut() * momentum.between(COASTING_SLOPE_CUT, 1.0D),
+            AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL
+        );
+
         Pace pace = PACES.get(mob.getType());
         if (pace != null) {
-            double speed = momentum.between(
+            double target = momentum.between(
                 pace.coast(),
                 gallopSpeed(mob, pace)
             );
 
             setSpeed(
                 mob,
-                afloat ? pace.coast() : speed
+                afloat ? pace.coast() : target
             );
 
             return;
         }
 
-        AttributeInstance speed = mob.getAttribute(Attributes.MOVEMENT_SPEED);
-        if (speed != null && mob.is(SPRINTING)) {
+        if (mob.is(SPRINTING)) {
             set(
                 speed,
                 SPRINT,

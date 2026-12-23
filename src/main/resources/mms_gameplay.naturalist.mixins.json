@@ -4,7 +4,8 @@
   "compatibilityLevel": "JAVA_25",
   "plugin": "info.mudbourn.mmsgameplay.NaturalistMixinGate",
   "mixins": [
-    "ElephantMixin"
+    "ElephantMixin",
+    "NaturalistMountMixin"
   ],
   "injectors": {
     "defaultRequire": 1

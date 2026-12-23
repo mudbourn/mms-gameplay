@@ -27,6 +27,7 @@
     "golem.CopperGolemMixin",
     "golem.TransportItemsBetweenContainersMixin",
     "horse.AbstractHorseMixin",
+    "horse.AtlatitanMixin",
     "horse.CamelMixin",
     "horse.EntityCollisionInvoker",
     "horse.EntityMountMixin",

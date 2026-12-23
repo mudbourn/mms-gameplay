@@ -144,8 +144,16 @@ public record Footing(double[] legs, double slide, boolean frontLoose, boolean b
         double yaw = Math.toRadians(mount.yBodyRot);
         double x = mount.getX() - Math.sin(yaw) * forward + Math.cos(yaw) * side;
         double z = mount.getZ() + Math.cos(yaw) * forward + Math.sin(yaw) * side;
-        double feet = mount.getY();
 
+        return ground(
+            mount,
+            x,
+            mount.getY(),
+            z
+        );
+    }
+
+    static double ground(LivingEntity mount, double x, double feet, double z) {
         Level level = mount.level();
         CollisionContext context = CollisionContext.of(mount);
 

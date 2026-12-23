@@ -11,7 +11,7 @@ import net.minecraft.world.phys.Vec3;
 
 public final class UndeadHorses {
 
-    public static final double SKELETON_SPEED = 0.854D;
+    public static final double SKELETON_SPEED = 0.617D;
 
     public static final double SKELETON_HEALTH = 17.0D;
 
@@ -81,7 +81,7 @@ public final class UndeadHorses {
 
     private static void upgradeSpeed(AbstractHorse horse) {
         AttributeInstance speed = horse.getAttribute(Attributes.MOVEMENT_SPEED);
-        if (speed != null && speed.getBaseValue() < SKELETON_SPEED) {
+        if (speed != null && speed.getBaseValue() != SKELETON_SPEED) {
             speed.setBaseValue(SKELETON_SPEED);
         }
     }
