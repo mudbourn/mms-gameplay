@@ -12,6 +12,7 @@
   "item.mms_gameplay.mount_whistle": "Mount Whistle",
   "item.mms_gameplay.mount_whistle.none": "You have no named mounts to call",
   "item.mms_gameplay.mount_whistle.here": "Your named mounts are already here or being ridden",
+  "item.mms_gameplay.mount_whistle.away": "Mounts in another dimension cannot hear the whistle",
   "item.mms_gameplay.mount_whistle.no_room": "There is no room for %s here",
   "item.mms_gameplay.mount_whistle.lost": "%s did not answer",
   "item.mms_gameplay.mount_whistle.silent": "Mounts cannot be called here",

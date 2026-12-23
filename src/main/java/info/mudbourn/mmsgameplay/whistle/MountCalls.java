@@ -57,12 +57,18 @@ public final class MountCalls {
         MinecraftServer server = player.level().getServer();
         List<Mob> loaded = new ArrayList<>();
         Set<UUID> seen = new HashSet<>();
+        boolean away = false;
 
         for (ServerLevel level : server.getAllLevels()) {
             for (Entity entity : level.getAllEntities()) {
                 if (entity instanceof Mob mob && player.getUUID().equals(Mounts.namedMountOwner(mob))) {
-                    loaded.add(mob);
                     seen.add(mob.getUUID());
+
+                    if (level == player.level()) {
+                        loaded.add(mob);
+                    } else {
+                        away = true;
+                    }
                 }
             }
         }
@@ -83,29 +89,34 @@ public final class MountCalls {
         }
 
         for (Map.Entry<UUID, MountRecords.Entry> record : MountRecords.get(server).ownedBy(player.getUUID()).entrySet()) {
-            if (seen.add(record.getKey())) {
-                called |= load(
-                    record.getKey(),
-                    record.getValue(),
-                    player
-                );
+            if (!seen.add(record.getKey())) {
+                continue;
             }
+
+            if (!record.getValue().dimension().equals(player.level().dimension())) {
+                away = true;
+                continue;
+            }
+
+            called |= load(
+                record.getKey(),
+                record.getValue(),
+                player
+            );
         }
 
         if (!called && !blocked) {
-            player.sendOverlayMessage(Component.translatable(
-                seen.isEmpty()
-                    ? "item.mms_gameplay.mount_whistle.none"
-                    : "item.mms_gameplay.mount_whistle.here"
-            ));
+            String reason = away ? "away" : seen.isEmpty() ? "none" : "here";
+
+            player.sendOverlayMessage(Component.translatable("item.mms_gameplay.mount_whistle." + reason));
         }
 
         return called;
     }
 
     private static boolean load(UUID mount, MountRecords.Entry record, ServerPlayer player) {
-        ServerLevel level = player.level().getServer().getLevel(record.dimension());
-        if (level == null || PENDING.stream().anyMatch(pending -> pending.mount.equals(mount))) {
+        ServerLevel level = player.level();
+        if (PENDING.stream().anyMatch(pending -> pending.mount.equals(mount))) {
             return false;
         }
 
@@ -143,6 +154,11 @@ public final class MountCalls {
 
             if (call.level.getEntityInAnyDimension(call.mount) instanceof Mob mount) {
                 calls.remove();
+
+                if (mount.level() != player.level()) {
+                    player.sendOverlayMessage(Component.translatable("item.mms_gameplay.mount_whistle.away"));
+                    continue;
+                }
 
                 if (player.getUUID().equals(Mounts.namedMountOwner(mount)) && !isRidden(mount)) {
                     bring(

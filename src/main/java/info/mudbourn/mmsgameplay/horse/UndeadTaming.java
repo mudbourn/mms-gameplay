@@ -17,7 +17,11 @@ public final class UndeadTaming {
     private UndeadTaming() {}
 
     public static boolean wantsTreat(AbstractHorse horse) {
-        return !horse.isVehicle() && (!horse.isTamed() || horse.getHealth() < horse.getMaxHealth());
+        return !horse.isVehicle() && (!isOwned(horse) || horse.getHealth() < horse.getMaxHealth());
+    }
+
+    private static boolean isOwned(AbstractHorse horse) {
+        return horse.isTamed() && horse.getOwnerReference() != null;
     }
 
     public static InteractionResult feed(
@@ -34,9 +38,9 @@ public final class UndeadTaming {
         horse.setPersistenceRequired();
         horse.playSound(sound);
 
-        if (horse.isTamed()) {
+        if (isOwned(horse)) {
             horse.heal(HEALING);
-        } else if (horse.getRandom().nextInt(TAME_ODDS) == 0) {
+        } else if (horse.isTamed() || horse.getRandom().nextInt(TAME_ODDS) == 0) {
             horse.tameWithName(player);
         } else {
             level.broadcastEntityEvent(horse, EntityEvent.TAMING_FAILED);

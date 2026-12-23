@@ -20,7 +20,8 @@ features.
 - Mounts stop at any solid block that would suffocate their rider, such as a low
   doorway or ceiling.
 - Undead horses: a skeleton horse can be tamed with bone meal and a zombie horse
-  with raw meat, once nothing is riding it. The same food heals a tamed one.
+  with raw meat, once nothing is riding it. The same food heals a tamed one,
+  and claims a tamed one that has no owner, such as a skeleton trap horse.
 - Tame food: every tamed mount heals from the food that tames it, including
   elephants (cake) and the Alex's Caves mounts. Foods are listed per mob in
   `data/mms_gameplay/tags/item/tame_food/`.
@@ -29,8 +30,9 @@ features.
 - Hang gliders: dyeable and special gliders that ride the air, with fire and
   lava updrafts, plus Wind in a Bottle for a burst of speed.
 - Mount Whistle: calls every tamed mount its user owns and has named, from any
-  distance or dimension, even when the mount is in an unloaded area. It has 300
-  uses and cannot be used inside dungeons.
+  distance in the same dimension, even when the mount is in an unloaded area. A
+  mount in another dimension stays there. It has 300 uses and cannot be used
+  inside dungeons.
 - Bestiary: a tab on the edge of the survival and creative inventories opens a list
   of every mob with a 3D model. Looking at a mob or dying to it adds its name,
   and killing one fills in its stats, habitats and drops. Passive mobs are filled
