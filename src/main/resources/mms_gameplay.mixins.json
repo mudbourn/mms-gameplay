@@ -27,6 +27,8 @@
     "golem.CopperGolemMixin",
     "golem.TransportItemsBetweenContainersMixin",
     "horse.AbstractHorseMixin",
+    "horse.LeavesBlockMixin",
+    "horse.RotatedPillarBlockMixin",
     "stonecutter.StonecutterDamageMixin",
     "water.EntityCurrentMixin",
     "water.SwimSpeedMixin"

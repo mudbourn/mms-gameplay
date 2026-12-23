@@ -7,6 +7,12 @@
     ],
     "subtitle": "subtitle.mms_gameplay.hang_glider_opens"
   },
+  "item.mount_whistle.blow": {
+    "sounds": [
+      "mms_gameplay:mount_whistle/blow"
+    ],
+    "subtitle": "subtitle.mms_gameplay.mount_whistle"
+  },
   "generic.wind": {
     "sounds": [
       "mms_gameplay:wind/1",

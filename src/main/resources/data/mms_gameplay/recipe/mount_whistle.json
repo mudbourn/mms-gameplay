@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "G": "minecraft:gold_block"
+  },
+  "pattern": [
+    "IG ",
+    "III"
+  ],
+  "result": {
+    "id": "mms_gameplay:mount_whistle"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "values": [
+    {
+      "id": "alexscaves:atlatitan",
+      "required": false
+    },
+    {
+      "id": "alexscaves:subterranodon",
+      "required": false
+    },
+    {
+      "id": "alexscaves:tremorsaurus",
+      "required": false
+    },
+    {
+      "id": "alexscaves:tremorzilla",
+      "required": false
+    },
+    {
+      "id": "naturalist:elephant",
+      "required": false
+    },
+    {
+      "id": "naturalist:giraffe",
+      "required": false
+    },
+    {
+      "id": "uselessreptile:lightning_chaser",
+      "required": false
+    },
+    {
+      "id": "uselessreptile:moleclaw",
+      "required": false
+    },
+    {
+      "id": "uselessreptile:wyvern",
+      "required": false
+    }
+  ]
+}

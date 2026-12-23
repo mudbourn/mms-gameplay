@@ -14,11 +14,15 @@ features.
   with them, and carry the ones that stay still.
 - Happy ghasts: faster when ridden, and faster again while the rider sprints.
 - Horses, donkeys and mules: ridden just above walking speed, and at their full
-  speed while the rider holds sprint.
+  speed while the rider holds sprint. They pass through wild leaves and bushes
+  when ridden, but not through leaves a player placed.
 - Copper golems: sort bundles and shulker boxes by their contents, keep taking
   the item they last carried, and work faster.
 - Hang gliders: dyeable and special gliders that ride the air, with fire and
   lava updrafts, plus Wind in a Bottle for a burst of speed.
+- Mount Whistle: calls every tamed mount its user owns and has named, from any
+  distance or dimension, even when the mount is in an unloaded area. It has 300
+  uses and cannot be used inside dungeons.
 - Bestiary: a tab on the edge of the survival and creative inventories opens a list
   of every mob with a 3D model. Looking at a mob or dying to it adds its name,
   and killing one fills in its stats, habitats and drops. Passive mobs are filled

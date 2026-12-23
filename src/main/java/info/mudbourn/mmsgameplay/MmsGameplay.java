@@ -8,6 +8,7 @@ import info.mudbourn.mmsgameplay.bundle.BundleOpening;
 import info.mudbourn.mmsgameplay.ghast.GhastBoost;
 import info.mudbourn.mmsgameplay.glider.Gliders;
 import info.mudbourn.mmsgameplay.thermal.ThermalProfiles;
+import info.mudbourn.mmsgameplay.whistle.WhistleContent;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.resources.Identifier;
@@ -27,6 +28,7 @@ public class MmsGameplay implements ModInitializer {
     public void onInitialize() {
         GhastBoost.register();
         Gliders.register();
+        WhistleContent.register();
         BundleOpening.register();
         DishBook.register();
         Bestiary.register();
