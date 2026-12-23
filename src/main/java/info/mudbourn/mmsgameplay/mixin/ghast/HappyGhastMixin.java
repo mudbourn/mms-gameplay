@@ -16,7 +16,13 @@ public abstract class HappyGhastMixin {
     private static final int RAMP_TICKS = 40;
 
     @Unique
-    private final Momentum mmsGameplay$momentum = new Momentum(RAMP_TICKS);
+    private static final double TAPER = 1.0D;
+
+    @Unique
+    private final Momentum mmsGameplay$momentum = new Momentum(
+        RAMP_TICKS,
+        TAPER
+    );
 
     @Inject(
         method = "tick",

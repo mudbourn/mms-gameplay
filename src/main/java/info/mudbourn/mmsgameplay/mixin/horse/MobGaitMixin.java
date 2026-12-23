@@ -16,7 +16,13 @@ public abstract class MobGaitMixin {
     private static final int RAMP_TICKS = 100;
 
     @Unique
-    private final Momentum mmsGameplay$momentum = new Momentum(RAMP_TICKS);
+    private static final double TAPER = 3.0D;
+
+    @Unique
+    private final Momentum mmsGameplay$momentum = new Momentum(
+        RAMP_TICKS,
+        TAPER
+    );
 
     @Inject(
         method = "tick",

@@ -14,7 +14,8 @@ features.
   with them, and carry the ones that stay still.
 - Happy ghasts: faster when ridden, and faster again over 2 seconds of sprinting.
 - Mounts: ridden just above walking speed. While the rider holds sprint they
-  build up to a gallop over 5 seconds, and lose it within a second of letting go.
+  build up to a gallop over 5 seconds, with about half of it in the first second
+  and the rest more and more gradually, and lose it within a second of letting go.
   Every mount steps up full blocks. They pass through wild leaves and
   bushes when ridden, but not through leaves a player placed. A second player can
   ride behind the first on a horse, donkey or mule.

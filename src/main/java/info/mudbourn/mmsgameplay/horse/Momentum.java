@@ -10,10 +10,13 @@ public final class Momentum {
 
     private final double gain;
 
+    private final double taper;
+
     private double amount;
 
-    public Momentum(int rampTicks) {
+    public Momentum(int rampTicks, double taper) {
         this.gain = 1.0D / rampTicks;
+        this.taper = taper;
     }
 
     public static boolean isUrged(ServerPlayer rider) {
@@ -28,7 +31,7 @@ public final class Momentum {
 
     public void update(boolean urged) {
         amount = Mth.clamp(
-            amount + (urged ? gain : -LOSS),
+            urged ? raised() : amount - LOSS,
             0.0D,
             1.0D
         );
@@ -43,6 +46,18 @@ public final class Momentum {
             amount,
             slow,
             fast
+        );
+    }
+
+    private double raised() {
+        double remaining = Math.pow(
+            1.0D - amount,
+            1.0D / taper
+        );
+
+        return 1.0D - Math.pow(
+            Math.max(0.0D, remaining - gain),
+            taper
         );
     }
 }
