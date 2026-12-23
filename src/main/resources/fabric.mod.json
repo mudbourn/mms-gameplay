@@ -19,6 +19,7 @@
   },
   "mixins": [
     "mms_gameplay.mixins.json",
+    "mms_gameplay.horseman.mixins.json",
     "mms_gameplay.naturalist.mixins.json"
   ],
   "depends": {

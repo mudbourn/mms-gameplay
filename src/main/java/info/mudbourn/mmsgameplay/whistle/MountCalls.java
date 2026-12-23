@@ -28,7 +28,6 @@ import net.minecraft.world.entity.animal.nautilus.AbstractNautilus;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.vehicle.DismountHelper;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.Items;
 import net.minecraft.world.level.ChunkPos;
 import net.minecraft.world.level.ClipContext;
 import net.minecraft.world.level.portal.TeleportTransition;
@@ -336,11 +335,6 @@ public final class MountCalls {
             return false;
         }
 
-        boolean leashed = mount instanceof Leashable leashable && leashable.isLeashed();
-        if (leashed) {
-            mount.removeLeash();
-        }
-
         mount.getNavigation().stop();
 
         Entity arrived = mount.teleport(new TeleportTransition(
@@ -358,11 +352,8 @@ public final class MountCalls {
 
         arrived.resetFallDistance();
 
-        if (leashed) {
-            arrived.spawnAtLocation(
-                level,
-                Items.LEAD
-            );
+        if (arrived instanceof Leashable leashable && leashable.isLeashed()) {
+            leashable.dropLeash();
         }
 
         level.sendParticles(

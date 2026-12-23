@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "info.mudbourn.mmsgameplay.mixin.horseman",
+  "compatibilityLevel": "JAVA_25",
+  "plugin": "info.mudbourn.mmsgameplay.HorsemanMixinGate",
+  "mixins": [
+    "AbstractHorseMixin",
+    "LeashableMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

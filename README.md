@@ -44,6 +44,8 @@ features.
   the item they last carried, and work faster.
 - Hang gliders: dyeable and special gliders that ride the air, with fire and
   lava updrafts, plus Wind in a Bottle for a burst of speed.
+- Leads: with Horseman, a hitched mount keeps its lead in its slot when the lead
+  breaks, and never drops a second one.
 - Mount Whistle: calls every tamed mount its user owns and has named, from any
   distance in the same dimension, even when the mount is in an unloaded area. A
   mount in another dimension stays there. Mounts arrive in front of the player,
