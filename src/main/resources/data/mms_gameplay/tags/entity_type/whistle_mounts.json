@@ -1,5 +1,6 @@
 {
   "values": [
+    "minecraft:strider",
     {
       "id": "alexscaves:atlatitan",
       "required": false

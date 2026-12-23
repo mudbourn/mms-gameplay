@@ -2,6 +2,8 @@ package info.mudbourn.mmsgameplay.whistle;
 
 import info.mudbourn.mmsgameplay.MmsGameplay;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
+import net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry;
+import net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking;
 import net.minecraft.core.Holder;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -49,5 +51,23 @@ public final class WhistleContent {
         Mounts.register();
 
         MountCalls.register();
+
+        PayloadTypeRegistry.clientboundPlay().register(
+            MountList.TYPE,
+            MountList.CODEC
+        );
+
+        PayloadTypeRegistry.serverboundPlay().register(
+            MountCall.TYPE,
+            MountCall.CODEC
+        );
+
+        ServerPlayNetworking.registerGlobalReceiver(
+            MountCall.TYPE,
+            (call, context) -> MountWhistleItem.answer(
+                context.player(),
+                call.mount().orElse(null)
+            )
+        );
     }
 }

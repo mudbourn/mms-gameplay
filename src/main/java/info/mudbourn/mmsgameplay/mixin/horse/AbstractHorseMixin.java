@@ -2,7 +2,7 @@ package info.mudbourn.mmsgameplay.mixin.horse;
 
 import com.llamalad7.mixinextras.injector.ModifyReturnValue;
 import com.llamalad7.mixinextras.sugar.Local;
-import info.mudbourn.mmsgameplay.horse.HorseGait;
+import info.mudbourn.mmsgameplay.horse.HorseToughness;
 import info.mudbourn.mmsgameplay.horse.SecondSeat;
 import info.mudbourn.mmsgameplay.horse.UndeadHorses;
 import net.minecraft.world.InteractionHand;
@@ -77,11 +77,10 @@ public abstract class AbstractHorseMixin extends Animal {
         method = "tick",
         at = @At("TAIL")
     )
-    private void mmsGameplay$updateGait(CallbackInfo ci) {
+    private void mmsGameplay$upgradeUndead(CallbackInfo ci) {
         AbstractHorse horse = (AbstractHorse) (Object) this;
         if (!horse.level().isClientSide()) {
             UndeadHorses.upgrade(horse);
-            HorseGait.update(horse);
         }
     }
 
@@ -94,7 +93,7 @@ public abstract class AbstractHorseMixin extends Animal {
         float damage,
         @Local(argsOnly = true) DamageSource source
     ) {
-        return UndeadHorses.scaleDamage(
+        return HorseToughness.scaleDamage(
             (AbstractHorse) (Object) this,
             source,
             damage

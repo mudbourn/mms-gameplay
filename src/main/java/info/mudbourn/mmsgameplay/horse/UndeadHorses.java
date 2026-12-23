@@ -1,19 +1,13 @@
 package info.mudbourn.mmsgameplay.horse;
 
-import net.minecraft.core.BlockPos;
-import net.minecraft.core.Holder;
-import net.minecraft.tags.DamageTypeTags;
 import net.minecraft.tags.FluidTags;
-import net.minecraft.world.damagesource.DamageSource;
-import net.minecraft.world.entity.ai.attributes.Attribute;
+import net.minecraft.util.Mth;
 import net.minecraft.world.entity.ai.attributes.AttributeInstance;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.animal.equine.AbstractHorse;
 import net.minecraft.world.entity.animal.equine.SkeletonHorse;
 import net.minecraft.world.entity.animal.equine.ZombieHorse;
-import net.minecraft.world.level.block.Block;
-import net.minecraft.world.phys.shapes.CollisionContext;
-import net.minecraft.world.phys.shapes.VoxelShape;
+import net.minecraft.world.phys.Vec3;
 
 public final class UndeadHorses {
 
@@ -23,36 +17,31 @@ public final class UndeadHorses {
 
     public static final double ZOMBIE_HEALTH = 45.0D;
 
-    public static final VoxelShape FLOAT_SHAPE = Block.column(
-        16.0D,
-        0.0D,
-        14.0D
-    );
-
-    private static final double VANILLA_SKELETON_SPEED = 0.2F;
-
     private static final double VANILLA_SKELETON_HEALTH = 15.0D;
 
     private static final double VANILLA_ZOMBIE_HEALTH = 25.0D;
 
-    private static final float FIRE_WEAKNESS = 2.0F;
+    private static final double FLOAT_DEPTH = 1.0D;
 
-    private static final float FALL_TOUGHNESS = 0.5F;
+    private static final double SHORE_DEPTH = 0.5D;
 
-    private static final double SINK_DRAG = 0.5D;
+    private static final double SWIMMING_DEPTH = 0.6D;
 
-    private static final double BUOYANCY = 0.1D;
+    private static final double SUBMERGED_DEPTH = 1.3D;
+
+    private static final double BOB_HEIGHT = 0.1D;
+
+    private static final double BOB_RATE = 0.1D;
+
+    private static final double BUOYANCY = 0.25D;
+
+    private static final double WATER_DRAG = 0.4D;
 
     private UndeadHorses() {}
 
     public static void upgrade(AbstractHorse horse) {
         if (horse instanceof SkeletonHorse) {
-            replaceBase(
-                horse,
-                Attributes.MOVEMENT_SPEED,
-                VANILLA_SKELETON_SPEED,
-                SKELETON_SPEED
-            );
+            upgradeSpeed(horse);
 
             upgradeHealth(horse, VANILLA_SKELETON_HEALTH, SKELETON_HEALTH);
         } else if (horse instanceof ZombieHorse) {
@@ -60,66 +49,51 @@ public final class UndeadHorses {
         }
     }
 
-    public static float scaleDamage(AbstractHorse horse, DamageSource source, float damage) {
-        if (!(horse instanceof ZombieHorse)) {
-            return damage;
-        }
-
-        if (source.is(DamageTypeTags.IS_FIRE)) {
-            return damage * FIRE_WEAKNESS;
-        }
-
-        return source.is(DamageTypeTags.IS_FALL) ? damage * FALL_TOUGHNESS : damage;
-    }
-
     public static boolean isAfloat(AbstractHorse horse) {
         return horse.level().getFluidState(horse.blockPosition()).is(FluidTags.WATER);
     }
 
     public static void buoy(AbstractHorse horse) {
-        if (!isAfloat(horse)) {
+        if (!horse.isLocalInstanceAuthoritative() || !isAfloat(horse)) {
             return;
         }
 
-        BlockPos pos = horse.blockPosition();
-        boolean atSurface = CollisionContext.of(horse).isAbove(FLOAT_SHAPE, pos, true)
-            && !horse.level().getFluidState(pos.above()).is(FluidTags.WATER);
+        double depth = horse.getFluidHeight(FluidTags.WATER);
+        double bob = BOB_HEIGHT * Math.sin(horse.tickCount * BOB_RATE);
+        double restingDepth = horse.horizontalCollision ? SHORE_DEPTH : FLOAT_DEPTH + bob;
 
-        if (atSurface) {
+        Vec3 movement = horse.getDeltaMovement();
+
+        horse.setDeltaMovement(
+            movement.x,
+            Mth.lerp(
+                WATER_DRAG,
+                movement.y + horse.getGravity(),
+                (depth - restingDepth) * BUOYANCY
+            ),
+            movement.z
+        );
+
+        if (depth > SWIMMING_DEPTH && depth < SUBMERGED_DEPTH) {
             horse.setOnGround(true);
-            return;
         }
+    }
 
-        horse.setDeltaMovement(horse.getDeltaMovement().scale(SINK_DRAG).add(
-            0.0D,
-            BUOYANCY,
-            0.0D
-        ));
+    private static void upgradeSpeed(AbstractHorse horse) {
+        AttributeInstance speed = horse.getAttribute(Attributes.MOVEMENT_SPEED);
+        if (speed != null && speed.getBaseValue() < SKELETON_SPEED) {
+            speed.setBaseValue(SKELETON_SPEED);
+        }
     }
 
     private static void upgradeHealth(AbstractHorse horse, double from, double to) {
-        if (replaceBase(
-            horse,
-            Attributes.MAX_HEALTH,
-            from,
-            to
-        )) {
-            horse.setHealth((float) (horse.getHealth() * to / from));
-        }
-    }
-
-    private static boolean replaceBase(
-        AbstractHorse horse,
-        Holder<Attribute> attribute,
-        double from,
-        double to
-    ) {
-        AttributeInstance instance = horse.getAttribute(attribute);
-        if (instance == null || instance.getBaseValue() != from) {
-            return false;
+        AttributeInstance health = horse.getAttribute(Attributes.MAX_HEALTH);
+        if (health == null || health.getBaseValue() != from) {
+            return;
         }
 
-        instance.setBaseValue(to);
-        return true;
+        health.setBaseValue(to);
+
+        horse.setHealth((float) (horse.getHealth() * to / from));
     }
 }

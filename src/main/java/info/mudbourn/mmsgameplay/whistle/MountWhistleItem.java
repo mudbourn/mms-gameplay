@@ -1,6 +1,9 @@
 package info.mudbourn.mmsgameplay.whistle;
 
 import info.mudbourn.mmsgameplay.MmsGameplay;
+import java.util.List;
+import java.util.UUID;
+import net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;
@@ -14,6 +17,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.dimension.DimensionType;
+import org.jspecify.annotations.Nullable;
 
 public class MountWhistleItem extends Item {
 
@@ -34,9 +38,50 @@ public class MountWhistleItem extends Item {
             return InteractionResult.SUCCESS;
         }
 
+        if (!isSilent(player) && !player.isSecondaryUseActive() && ServerPlayNetworking.canSend(player, MountList.TYPE)) {
+            List<MountList.Mount> mounts = MountCalls.list(player);
+            if (mounts.size() > 1) {
+                ServerPlayNetworking.send(
+                    player,
+                    new MountList(mounts)
+                );
+
+                return InteractionResult.SUCCESS_SERVER;
+            }
+        }
+
+        blow(
+            player,
+            hand,
+            null
+        );
+
+        return InteractionResult.SUCCESS_SERVER;
+    }
+
+    public static void answer(ServerPlayer player, @Nullable UUID mount) {
+        if (!player.isAlive() || player.isSpectator()) {
+            return;
+        }
+
+        for (InteractionHand hand : InteractionHand.values()) {
+            ItemStack stack = player.getItemInHand(hand);
+            if (stack.getItem() instanceof MountWhistleItem && !player.getCooldowns().isOnCooldown(stack)) {
+                blow(
+                    player,
+                    hand,
+                    mount
+                );
+
+                return;
+            }
+        }
+    }
+
+    private static void blow(ServerPlayer player, InteractionHand hand, @Nullable UUID mount) {
         ItemStack stack = player.getItemInHand(hand);
 
-        level.playSound(
+        player.level().playSound(
             null,
             player,
             WhistleContent.BLOW.value(),
@@ -50,14 +95,13 @@ public class MountWhistleItem extends Item {
             COOLDOWN
         );
 
-        if (level.dimensionTypeRegistration().is(SILENT)) {
+        if (isSilent(player)) {
             player.sendOverlayMessage(Component.translatable("item.mms_gameplay.mount_whistle.silent"));
-
-            return InteractionResult.SUCCESS_SERVER;
+            return;
         }
 
-        if (MountCalls.call(player)) {
-            player.awardStat(Stats.ITEM_USED.get(this));
+        if (MountCalls.call(player, mount)) {
+            player.awardStat(Stats.ITEM_USED.get(stack.getItem()));
 
             stack.hurtAndBreak(
                 1,
@@ -65,7 +109,9 @@ public class MountWhistleItem extends Item {
                 hand
             );
         }
+    }
 
-        return InteractionResult.SUCCESS_SERVER;
+    private static boolean isSilent(ServerPlayer player) {
+        return player.level().dimensionTypeRegistration().is(SILENT);
     }
 }

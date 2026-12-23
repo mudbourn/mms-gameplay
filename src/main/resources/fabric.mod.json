@@ -18,7 +18,8 @@
     ]
   },
   "mixins": [
-    "mms_gameplay.mixins.json"
+    "mms_gameplay.mixins.json",
+    "mms_gameplay.naturalist.mixins.json"
   ],
   "depends": {
     "fabricloader": ">=0.20.1",

@@ -1,10 +1,13 @@
 package info.mudbourn.mmsgameplay.whistle;
 
 import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.HashMap;
 import java.util.HashSet;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
+import java.util.Optional;
 import java.util.Set;
 import java.util.UUID;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
@@ -19,6 +22,7 @@ import net.minecraft.server.level.TicketType;
 import net.minecraft.tags.FluidTags;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.Leashable;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.animal.nautilus.AbstractNautilus;
@@ -53,23 +57,66 @@ public final class MountCalls {
         ServerLifecycleEvents.SERVER_STOPPED.register(server -> PENDING.clear());
     }
 
-    public static boolean call(ServerPlayer player) {
+    public static List<MountList.Mount> list(ServerPlayer player) {
+        MinecraftServer server = player.level().getServer();
+        Map<UUID, MountList.Mount> mounts = new HashMap<>();
+
+        MountRecords.get(server).ownedBy(player.getUUID()).forEach((id, record) -> {
+            boolean near = record.dimension().equals(player.level().dimension());
+
+            mounts.put(
+                id,
+                new MountList.Mount(
+                    id,
+                    record.name(),
+                    record.type(),
+                    near ? MountList.State.READY : MountList.State.AWAY,
+                    near ? (int) Math.sqrt(player.blockPosition().distSqr(record.pos())) : 0
+                )
+            );
+        });
+
+        for (Mob mob : loadedMounts(player)) {
+            mounts.put(
+                mob.getUUID(),
+                new MountList.Mount(
+                    mob.getUUID(),
+                    mob.getName().getString(),
+                    Optional.of(EntityType.getKey(mob.getType())),
+                    state(mob, player),
+                    mob.level() == player.level() ? (int) mob.distanceTo(player) : 0
+                )
+            );
+        }
+
+        return mounts.values()
+            .stream()
+            .sorted(Comparator
+                .comparing(MountList.Mount::state)
+                .thenComparing(
+                    MountList.Mount::name,
+                    String.CASE_INSENSITIVE_ORDER
+                ))
+            .toList();
+    }
+
+    public static boolean call(ServerPlayer player, @Nullable UUID only) {
         MinecraftServer server = player.level().getServer();
         List<Mob> loaded = new ArrayList<>();
         Set<UUID> seen = new HashSet<>();
         boolean away = false;
 
-        for (ServerLevel level : server.getAllLevels()) {
-            for (Entity entity : level.getAllEntities()) {
-                if (entity instanceof Mob mob && player.getUUID().equals(Mounts.namedMountOwner(mob))) {
-                    seen.add(mob.getUUID());
+        for (Mob mob : loadedMounts(player)) {
+            if (only != null && !only.equals(mob.getUUID())) {
+                continue;
+            }
 
-                    if (level == player.level()) {
-                        loaded.add(mob);
-                    } else {
-                        away = true;
-                    }
-                }
+            seen.add(mob.getUUID());
+
+            if (mob.level() == player.level()) {
+                loaded.add(mob);
+            } else {
+                away = true;
             }
         }
 
@@ -89,7 +136,8 @@ public final class MountCalls {
         }
 
         for (Map.Entry<UUID, MountRecords.Entry> record : MountRecords.get(server).ownedBy(player.getUUID()).entrySet()) {
-            if (!seen.add(record.getKey())) {
+            boolean wanted = only == null || only.equals(record.getKey());
+            if (!wanted || !seen.add(record.getKey())) {
                 continue;
             }
 
@@ -106,12 +154,55 @@ public final class MountCalls {
         }
 
         if (!called && !blocked) {
-            String reason = away ? "away" : seen.isEmpty() ? "none" : "here";
-
-            player.sendOverlayMessage(Component.translatable("item.mms_gameplay.mount_whistle." + reason));
+            explain(
+                player,
+                only,
+                away ? "away" : seen.isEmpty() ? "none" : "here"
+            );
         }
 
         return called;
+    }
+
+    private static void explain(ServerPlayer player, @Nullable UUID only, String reason) {
+        String key = "item.mms_gameplay.mount_whistle.";
+        Optional<MountList.Mount> named = list(player)
+            .stream()
+            .filter(mount -> mount.id().equals(only))
+            .findFirst();
+
+        player.sendOverlayMessage(named.isPresent()
+            ? Component.translatable(
+                key + "one_" + reason,
+                named.get().name()
+            )
+            : Component.translatable(key + reason));
+    }
+
+    private static List<Mob> loadedMounts(ServerPlayer player) {
+        List<Mob> mounts = new ArrayList<>();
+
+        for (ServerLevel level : player.level().getServer().getAllLevels()) {
+            for (Entity entity : level.getAllEntities()) {
+                if (entity instanceof Mob mob && player.getUUID().equals(Mounts.namedMountOwner(mob))) {
+                    mounts.add(mob);
+                }
+            }
+        }
+
+        return mounts;
+    }
+
+    private static MountList.State state(Mob mount, ServerPlayer player) {
+        if (mount.level() != player.level()) {
+            return MountList.State.AWAY;
+        }
+
+        if (isRidden(mount)) {
+            return MountList.State.RIDDEN;
+        }
+
+        return isHere(mount, player) ? MountList.State.HERE : MountList.State.READY;
     }
 
     private static boolean load(UUID mount, MountRecords.Entry record, ServerPlayer player) {

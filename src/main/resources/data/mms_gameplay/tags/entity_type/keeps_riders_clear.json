@@ -9,12 +9,17 @@
     "minecraft:camel_husk",
     "minecraft:llama",
     "minecraft:trader_llama",
+    "minecraft:strider",
     {
       "id": "fangs_n_claws:horse_bat",
       "required": false
     },
     {
       "id": "fangs_n_claws:nightmare_horse",
+      "required": false
+    },
+    {
+      "id": "naturalist:elephant",
       "required": false
     }
   ]

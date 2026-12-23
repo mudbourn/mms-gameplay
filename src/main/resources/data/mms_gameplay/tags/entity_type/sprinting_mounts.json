@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "alexscaves:atlatitan",
+      "required": false
+    },
+    {
+      "id": "alexscaves:tremorsaurus",
+      "required": false
+    },
+    {
+      "id": "alexscaves:tremorzilla",
+      "required": false
+    },
+    {
+      "id": "naturalist:giraffe",
+      "required": false
+    }
+  ]
+}

@@ -19,7 +19,6 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.material.FluidState;
-import net.minecraft.world.phys.shapes.VoxelShape;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
@@ -51,13 +50,8 @@ public abstract class SkeletonHorseMixin extends AbstractHorse {
         }
 
         @Override
-        public boolean canStandOnFluid(FluidState fluid) {
-            return fluid.is(FluidTags.WATER);
-        }
-
-        @Override
-        public VoxelShape getLiquidCollisionShape() {
-            return UndeadHorses.FLOAT_SHAPE;
+        protected boolean shouldTravelInFluid(FluidState fluid) {
+            return !fluid.is(FluidTags.WATER) && super.shouldTravelInFluid(fluid);
         }
 
         @Override

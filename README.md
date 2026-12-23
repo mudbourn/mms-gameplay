@@ -13,15 +13,28 @@ features.
 - Water: swimming is 15% faster. Currents speed up players and boats that move
   with them, and carry the ones that stay still.
 - Happy ghasts: faster when ridden, and faster again while the rider sprints.
-- Horses, donkeys and mules: ridden just above walking speed, and at their full
-  speed while the rider holds sprint. They pass through wild leaves and bushes
-  when ridden, but not through leaves a player placed. A second player can ride
-  behind the first.
+- Mounts: ridden just above walking speed, and at a gallop while the rider holds
+  sprint. Every mount steps up full blocks. They pass through wild leaves and
+  bushes when ridden, but not through leaves a player placed. A second player can
+  ride behind the first on a horse, donkey or mule.
+- Gallop speeds in blocks per second: elephant 17, camel 18.5, horse 18.5 to
+  21.5, llama 21.5, donkey 23, mule 24.5, strider on lava 26, zombie horse 26,
+  skeleton horse 36.
+- Mount storage: a chest adds 9 slots to a mule, 14 to a donkey, 18 to a llama,
+  20 to a horse, 23 to a camel and 27 to an elephant.
+- Llamas are steered by their rider. A donkey takes half fall damage. An elephant
+  knocks mobs aside while it gallops. A strider can be tamed with warped fungus,
+  is steered without a fungus on a stick once tamed, and keeps its rider from
+  burning. Feeding a camel cactus makes the player its owner.
 - Mounts stop at any solid block that would suffocate their rider, such as a low
   doorway or ceiling.
+- Horses, donkeys, mules, undead horses, llamas and camels tilt with the ground
+  under them. Each leg reaches for its own footing, the head stays closer to
+  level, and the rider moves with the saddle. Foals and other young stay flat.
 - Undead horses: a skeleton horse can be tamed with bone meal and a zombie horse
   with raw meat, once nothing is riding it. The same food heals a tamed one,
   and claims a tamed one that has no owner, such as a skeleton trap horse.
+  A skeleton horse floats about a block deep in water, but cannot run in it.
 - Tame food: every tamed mount heals from the food that tames it, including
   elephants (cake) and the Alex's Caves mounts. Foods are listed per mob in
   `data/mms_gameplay/tags/item/tame_food/`.
@@ -31,8 +44,9 @@ features.
   lava updrafts, plus Wind in a Bottle for a burst of speed.
 - Mount Whistle: calls every tamed mount its user owns and has named, from any
   distance in the same dimension, even when the mount is in an unloaded area. A
-  mount in another dimension stays there. It has 300 uses and cannot be used
-  inside dungeons.
+  mount in another dimension stays there. With more than one mount it opens a list
+  to call one or all of them, and using it while sneaking skips the list. It has
+  300 uses and cannot be used inside dungeons.
 - Bestiary: a tab on the edge of the survival and creative inventories opens a list
   of every mob with a 3D model. Looking at a mob or dying to it adds its name,
   and killing one fills in its stats, habitats and drops. Passive mobs are filled

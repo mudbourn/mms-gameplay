@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "info.mudbourn.mmsgameplay.mixin.naturalist",
+  "compatibilityLevel": "JAVA_25",
+  "plugin": "info.mudbourn.mmsgameplay.NaturalistMixinGate",
+  "mixins": [
+    "ElephantMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,6 +1,7 @@
 package info.mudbourn.mmsgameplay.whistle;
 
 import info.mudbourn.mmsgameplay.MmsGameplay;
+import java.util.Optional;
 import java.util.UUID;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerEntityEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
@@ -31,13 +32,16 @@ public final class Mounts {
         ServerLifecycleEvents.BEFORE_SAVE.register((server, flush, force) -> recordLoaded(server));
     }
 
+    public static boolean isMount(Mob mob) {
+        return mob instanceof AbstractHorse || mob instanceof PlayerRideable || mob.is(MOUNTS);
+    }
+
     public static @Nullable UUID namedMountOwner(Entity entity) {
         if (!(entity instanceof Mob mob) || !(mob instanceof OwnableEntity ownable) || !mob.hasCustomName()) {
             return null;
         }
 
-        boolean mount = mob instanceof AbstractHorse || mob instanceof PlayerRideable || mob.is(MOUNTS);
-        if (!mount || ownable.getOwnerReference() == null) {
+        if (!isMount(mob) || ownable.getOwnerReference() == null) {
             return null;
         }
 
@@ -91,6 +95,7 @@ public final class Mounts {
             new MountRecords.Entry(
                 owner,
                 entity.getName().getString(),
+                Optional.of(EntityType.getKey(entity.getType())),
                 level.dimension(),
                 entity.blockPosition()
             )

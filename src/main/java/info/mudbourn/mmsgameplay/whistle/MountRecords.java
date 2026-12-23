@@ -5,10 +5,12 @@ import com.mojang.serialization.codecs.RecordCodecBuilder;
 import info.mudbourn.mmsgameplay.MmsGameplay;
 import java.util.HashMap;
 import java.util.Map;
+import java.util.Optional;
 import java.util.UUID;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.UUIDUtil;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.util.datafix.DataFixTypes;
@@ -18,11 +20,18 @@ import net.minecraft.world.level.saveddata.SavedDataType;
 
 public final class MountRecords extends SavedData {
 
-    public record Entry(UUID owner, String name, ResourceKey<Level> dimension, BlockPos pos) {
+    public record Entry(
+        UUID owner,
+        String name,
+        Optional<Identifier> type,
+        ResourceKey<Level> dimension,
+        BlockPos pos
+    ) {
 
         public static final Codec<Entry> CODEC = RecordCodecBuilder.create(instance -> instance.group(
             UUIDUtil.STRING_CODEC.fieldOf("owner").forGetter(Entry::owner),
             Codec.STRING.fieldOf("name").forGetter(Entry::name),
+            Identifier.CODEC.optionalFieldOf("type").forGetter(Entry::type),
             ResourceKey.codec(Registries.DIMENSION).fieldOf("dimension").forGetter(Entry::dimension),
             BlockPos.CODEC.fieldOf("pos").forGetter(Entry::pos)
         ).apply(
