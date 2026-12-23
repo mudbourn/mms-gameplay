@@ -57,7 +57,8 @@ public abstract class EquineModelMixin {
             this.leftHindLeg,
             this.rightHindLeg,
             this.leftFrontLeg,
-            this.rightFrontLeg
+            this.rightFrontLeg,
+            state.ageInTicks
         );
     }
 }

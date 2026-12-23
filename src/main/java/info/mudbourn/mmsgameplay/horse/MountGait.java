@@ -89,17 +89,20 @@ public final class MountGait {
         );
     }
 
-    public static void update(Mob mob) {
+    public static void update(Mob mob, Momentum momentum) {
         if (mob.getControllingPassenger() instanceof ServerPlayer rider) {
             if (Mounts.isMount(mob)) {
                 ride(
                     mob,
-                    rider
+                    rider,
+                    momentum
                 );
             }
 
             return;
         }
+
+        momentum.reset();
 
         if (!Mounts.isMount(mob)) {
             return;
@@ -123,7 +126,7 @@ public final class MountGait {
             && rider.getLastClientInput().sprint();
     }
 
-    private static void ride(Mob mob, ServerPlayer rider) {
+    private static void ride(Mob mob, ServerPlayer rider, Momentum momentum) {
         AttributeInstance step = mob.getAttribute(Attributes.STEP_HEIGHT);
         if (step != null) {
             set(
@@ -134,15 +137,24 @@ public final class MountGait {
             );
         }
 
-        boolean sprinting = rider.getLastClientInput().sprint();
+        if (mob instanceof SkeletonHorse horse && isLeaping(horse)) {
+            return;
+        }
+
+        boolean afloat = mob instanceof SkeletonHorse horse && UndeadHorses.isAfloat(horse);
+        momentum.update(Momentum.isUrged(rider) && !afloat);
+
         Pace pace = PACES.get(mob.getType());
         if (pace != null) {
-            if (!(mob instanceof SkeletonHorse horse) || !isLeaping(horse)) {
-                setSpeed(
-                    mob,
-                    sprinting ? gallopSpeed(mob, pace) : pace.coast()
-                );
-            }
+            double speed = momentum.between(
+                pace.coast(),
+                gallopSpeed(mob, pace)
+            );
+
+            setSpeed(
+                mob,
+                afloat ? pace.coast() : speed
+            );
 
             return;
         }
@@ -152,17 +164,13 @@ public final class MountGait {
             set(
                 speed,
                 SPRINT,
-                sprinting ? SPRINT_BOOST : 0.0D,
+                momentum.between(0.0D, SPRINT_BOOST),
                 AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL
             );
         }
     }
 
     private static double gallopSpeed(Mob mob, Pace pace) {
-        if (mob instanceof SkeletonHorse horse && UndeadHorses.isAfloat(horse)) {
-            return pace.coast();
-        }
-
         if (mob instanceof Strider strider && strider.isSuffocating()) {
             return COLD_STRIDER_SPEED;
         }

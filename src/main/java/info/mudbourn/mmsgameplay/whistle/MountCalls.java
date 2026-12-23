@@ -20,7 +20,6 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.server.level.TicketType;
 import net.minecraft.tags.FluidTags;
-import net.minecraft.util.RandomSource;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.Leashable;
@@ -28,6 +27,7 @@ import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.animal.nautilus.AbstractNautilus;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.vehicle.DismountHelper;
+import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.ChunkPos;
 import net.minecraft.world.level.ClipContext;
@@ -41,7 +41,15 @@ public final class MountCalls {
 
     private static final double NEAR_DISTANCE = 8.0;
 
-    private static final int PLACE_ATTEMPTS = 96;
+    private static final int AHEAD_ANGLE = 45;
+
+    private static final int ANGLE_STEP = 15;
+
+    private static final double AHEAD_COSINE = Math.cos(Math.toRadians(AHEAD_ANGLE + ANGLE_STEP));
+
+    private static final int PLACE_RANGE = 5;
+
+    private static final int[] PLACE_HEIGHTS = {0, 1, -1, 2, -2};
 
     private static final int LOAD_TIMEOUT = 200;
 
@@ -100,7 +108,8 @@ public final class MountCalls {
             .toList();
     }
 
-    public static boolean call(ServerPlayer player, @Nullable UUID only) {
+    public static void call(ServerPlayer player, ItemStack whistle, @Nullable UUID only) {
+        WhistleBlow blow = new WhistleBlow(whistle);
         MinecraftServer server = player.level().getServer();
         List<Mob> loaded = new ArrayList<>();
         Set<UUID> seen = new HashSet<>();
@@ -128,7 +137,7 @@ public final class MountCalls {
                 continue;
             }
 
-            if (bring(mount, player)) {
+            if (bring(mount, player, blow)) {
                 called = true;
             } else {
                 blocked = true;
@@ -149,7 +158,8 @@ public final class MountCalls {
             called |= load(
                 record.getKey(),
                 record.getValue(),
-                player
+                player,
+                blow
             );
         }
 
@@ -160,8 +170,6 @@ public final class MountCalls {
                 away ? "away" : seen.isEmpty() ? "none" : "here"
             );
         }
-
-        return called;
     }
 
     private static void explain(ServerPlayer player, @Nullable UUID only, String reason) {
@@ -205,7 +213,7 @@ public final class MountCalls {
         return isHere(mount, player) ? MountList.State.HERE : MountList.State.READY;
     }
 
-    private static boolean load(UUID mount, MountRecords.Entry record, ServerPlayer player) {
+    private static boolean load(UUID mount, MountRecords.Entry record, ServerPlayer player, WhistleBlow blow) {
         ServerLevel level = player.level();
         if (PENDING.stream().anyMatch(pending -> pending.mount.equals(mount))) {
             return false;
@@ -224,7 +232,8 @@ public final class MountCalls {
             player.getUUID(),
             record.name(),
             level,
-            chunk
+            chunk,
+            blow
         ));
 
         return true;
@@ -254,7 +263,8 @@ public final class MountCalls {
                 if (player.getUUID().equals(Mounts.namedMountOwner(mount)) && !isRidden(mount)) {
                     bring(
                         mount,
-                        player
+                        player,
+                        call.blow
                     );
                 }
 
@@ -286,7 +296,18 @@ public final class MountCalls {
 
     private static boolean isHere(Mob mount, ServerPlayer player) {
         return mount.level() == player.level()
-            && mount.distanceTo(player) < NEAR_DISTANCE + mount.getBbWidth() / 2.0;
+            && mount.distanceTo(player) < NEAR_DISTANCE + mount.getBbWidth() / 2.0
+            && isAhead(mount, player);
+    }
+
+    private static boolean isAhead(Mob mount, ServerPlayer player) {
+        Vec3 look = Vec3.directionFromRotation(
+            0.0F,
+            player.getYRot()
+        );
+        Vec3 offset = mount.position().subtract(player.position()).horizontal();
+
+        return offset.normalize().dot(look) >= AHEAD_COSINE;
     }
 
     private static boolean isRidden(Mob mount) {
@@ -299,7 +320,7 @@ public final class MountCalls {
         return false;
     }
 
-    private static boolean bring(Mob mount, ServerPlayer player) {
+    private static boolean bring(Mob mount, ServerPlayer player, WhistleBlow blow) {
         ServerLevel level = player.level();
         Vec3 place = findPlace(
             mount,
@@ -356,30 +377,69 @@ public final class MountCalls {
             0.02
         );
 
+        blow.pay(player);
+
         return true;
     }
 
     private static @Nullable Vec3 findPlace(Mob mount, ServerPlayer player) {
-        ServerLevel level = player.level();
-        RandomSource random = player.getRandom();
-        double nearest = 1.5 + mount.getBbWidth() / 2.0;
+        Vec3 ahead = findPlace(
+            mount,
+            player,
+            0,
+            AHEAD_ANGLE
+        );
+
+        return ahead != null ? ahead : findPlace(
+            mount,
+            player,
+            AHEAD_ANGLE + ANGLE_STEP,
+            180
+        );
+    }
+
+    private static @Nullable Vec3 findPlace(Mob mount, ServerPlayer player, int fromAngle, int toAngle) {
+        double nearest = 2.0 + mount.getBbWidth() / 2.0;
+
+        for (int away = 0; away <= PLACE_RANGE; away++) {
+            for (int angle = fromAngle; angle <= toAngle; angle += ANGLE_STEP) {
+                for (int side = -1; side <= 1; side += 2) {
+                    Vec3 place = placeAt(
+                        mount,
+                        player,
+                        player.getYRot() + angle * side,
+                        nearest + away
+                    );
+
+                    if (place != null) {
+                        return place;
+                    }
+                }
+            }
+        }
+
+        return null;
+    }
+
+    private static @Nullable Vec3 placeAt(Mob mount, ServerPlayer player, float yaw, double distance) {
         boolean swims = mount instanceof AbstractNautilus;
+        Vec3 spot = player.position().add(Vec3.directionFromRotation(
+            0.0F,
+            yaw
+        ).scale(distance));
 
-        for (int attempt = 0; attempt < PLACE_ATTEMPTS; attempt++) {
-            double angle = random.nextDouble() * Math.PI * 2.0;
-            double distance = nearest + random.nextDouble() * 4.0;
-
-            BlockPos pos = BlockPos.containing(
-                player.getX() + Math.cos(angle) * distance,
-                player.getY() + random.nextIntBetweenInclusive(-2, 2),
-                player.getZ() + Math.sin(angle) * distance
-            );
+        for (int height : PLACE_HEIGHTS) {
+            BlockPos pos = BlockPos.containing(spot.add(
+                0.0,
+                height,
+                0.0
+            ));
 
             Vec3 place = swims
                 ? Vec3.atBottomCenterOf(pos)
                 : DismountHelper.findSafeDismountLocation(
                     mount.getType(),
-                    level,
+                    player.level(),
                     pos,
                     true
                 );
@@ -401,6 +461,10 @@ public final class MountCalls {
             : !level.containsAnyLiquid(box);
 
         if (!medium || box.intersects(player.getBoundingBox()) || !level.noCollision(mount, box)) {
+            return false;
+        }
+
+        if (!level.getEntitiesOfClass(Mob.class, box, other -> other != mount && Mounts.isMount(other)).isEmpty()) {
             return false;
         }
 
@@ -427,16 +491,26 @@ public final class MountCalls {
 
         private final ChunkPos chunk;
 
+        private final WhistleBlow blow;
+
         private int age;
 
         private int missing;
 
-        private Pending(UUID mount, UUID player, String name, ServerLevel level, ChunkPos chunk) {
+        private Pending(
+            UUID mount,
+            UUID player,
+            String name,
+            ServerLevel level,
+            ChunkPos chunk,
+            WhistleBlow blow
+        ) {
             this.mount = mount;
             this.player = player;
             this.name = name;
             this.level = level;
             this.chunk = chunk;
+            this.blow = blow;
         }
     }
 }

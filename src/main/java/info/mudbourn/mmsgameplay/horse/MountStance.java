@@ -1,56 +1,76 @@
 package info.mudbourn.mmsgameplay.horse;
 
 import java.util.Map;
-import net.minecraft.core.BlockPos;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.animal.camel.Camel;
 import net.minecraft.world.entity.animal.equine.AbstractHorse;
-import net.minecraft.world.level.Level;
-import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.Vec3;
 
 public final class MountStance {
 
-    public record Build(double forward, double side, double hip) {}
+    public record Build(double front, double back, double side, double hip) {
+
+        // Legs //
+            public double forward(int leg) {
+                return leg < 2 ? -back : front;
+            }
+
+            public double side(int leg) {
+                return leg % 2 == 0 ? side : -side;
+            }
+        // END Legs //
+    }
 
     public static final int LEGS = 4;
 
+    private static final Build HORSE = new Build(0.69D, 0.48D, 0.2D, 0.69D);
+
+    private static final Build LLAMA = new Build(0.31D, 0.375D, 0.22D, 0.875D);
+
+    private static final Build CAMEL = new Build(0.65D, 0.59D, 0.31D, 1.44D);
+
     private static final Map<EntityType<?>, Build> BUILDS = Map.of(
-        EntityTypes.HORSE, new Build(0.55D, 0.2D, 0.69D),
-        EntityTypes.SKELETON_HORSE, new Build(0.55D, 0.2D, 0.69D),
-        EntityTypes.ZOMBIE_HORSE, new Build(0.55D, 0.2D, 0.69D),
-        EntityTypes.DONKEY, new Build(0.48D, 0.18D, 0.55D),
-        EntityTypes.MULE, new Build(0.5D, 0.19D, 0.58D),
-        EntityTypes.LLAMA, new Build(0.35D, 0.22D, 0.875D),
-        EntityTypes.TRADER_LLAMA, new Build(0.35D, 0.22D, 0.875D),
-        EntityTypes.CAMEL, new Build(0.62D, 0.31D, 1.44D),
-        EntityTypes.CAMEL_HUSK, new Build(0.62D, 0.31D, 1.44D)
+        EntityTypes.HORSE, HORSE,
+        EntityTypes.SKELETON_HORSE, HORSE,
+        EntityTypes.ZOMBIE_HORSE, HORSE,
+        EntityTypes.DONKEY, new Build(0.54D, 0.38D, 0.18D, 0.55D),
+        EntityTypes.MULE, new Build(0.575D, 0.4D, 0.19D, 0.58D),
+        EntityTypes.LLAMA, LLAMA,
+        EntityTypes.TRADER_LLAMA, LLAMA,
+        EntityTypes.CAMEL, CAMEL,
+        EntityTypes.CAMEL_HUSK, CAMEL
     );
-
-    private static final double REACH = 1.0D;
-
-    private static final double SEARCH_DEPTH = 1.5D;
 
     private static final double SMOOTHING = 0.3D;
 
     private static final double ROLL_STRENGTH = 0.5D;
 
-    private static final double MAX_PITCH = Math.toRadians(30.0D);
+    private static final double MAX_PITCH = Math.toRadians(35.0D);
 
     private static final double MAX_ROLL = Math.toRadians(12.0D);
 
-    private static final double EDGE = 1.0E-4D;
+    private static final double MAX_STEP = 1.1D;
 
     private final AbstractHorse mount;
 
-    private final double[] heights = new double[LEGS];
+    private final Eased[] heights = new Eased[LEGS];
 
-    private final double[] lastHeights = new double[LEGS];
+    private final Eased slide = new Eased();
+
+    private final Eased frontLoose = new Eased();
+
+    private final Eased backLoose = new Eased();
+
+    private double lastY;
 
     public MountStance(AbstractHorse mount) {
         this.mount = mount;
+
+        for (int leg = 0; leg < LEGS; leg++) {
+            heights[leg] = new Eased();
+        }
     }
 
     public void tick() {
@@ -59,29 +79,27 @@ public final class MountStance {
             return;
         }
 
-        boolean planted = isPlanted();
+        keepFeetStill();
 
-        double yaw = Math.toRadians(mount.yBodyRot);
-        double sin = Math.sin(yaw);
-        double cos = Math.cos(yaw);
+        if (!isPlanted()) {
+            aim(new Footing(
+                new double[LEGS],
+                0.0D,
+                false,
+                false
+            ));
+            return;
+        }
 
-        for (int leg = 0; leg < LEGS; leg++) {
-            double forward = forward(leg) * build.forward();
-            double side = side(leg) * build.side();
+        Footing footing = Footing.find(
+            mount,
+            build
+        );
 
-            double target = planted
-                ? groundHeight(
-                    mount.getX() - sin * forward + cos * side,
-                    mount.getZ() + cos * forward + sin * side
-                )
-                : 0.0D;
-
-            lastHeights[leg] = heights[leg];
-            heights[leg] = Mth.lerp(
-                SMOOTHING,
-                heights[leg],
-                target
-            );
+        if (footing != null) {
+            aim(footing);
+        } else {
+            ease();
         }
     }
 
@@ -89,39 +107,34 @@ public final class MountStance {
         return mount.isBaby() ? null : BUILDS.get(mount.getType());
     }
 
-    // Legs //
-        public static int forward(int leg) {
-            return leg < 2 ? -1 : 1;
-        }
-
-        public static int side(int leg) {
-            return leg % 2 == 0 ? 1 : -1;
-        }
-    // END Legs //
-
     public double height(int leg, float partialTick) {
-        return Mth.lerp(
-            partialTick,
-            lastHeights[leg],
-            heights[leg]
-        );
+        return heights[leg].at(partialTick);
     }
 
-    public double rise(float partialTick) {
-        double total = 0.0D;
-        for (int leg = 0; leg < LEGS; leg++) {
-            total += height(leg, partialTick);
-        }
+    public double slide(float partialTick) {
+        return slide.at(partialTick);
+    }
 
-        return total / LEGS;
+    public double frontLoose(float partialTick) {
+        return frontLoose.at(partialTick);
+    }
+
+    public double backLoose(float partialTick) {
+        return backLoose.at(partialTick);
+    }
+
+    public double rise(Build build, float partialTick) {
+        double lean = (build.front() - build.back()) * Math.sin(pitch(build, partialTick));
+
+        return (front(partialTick) + back(partialTick) - lean) / 2.0D;
     }
 
     public double pitch(Build build, float partialTick) {
-        double front = height(2, partialTick) + height(3, partialTick);
-        double back = height(0, partialTick) + height(1, partialTick);
-
         return Mth.clamp(
-            Math.atan2(front - back, 4.0D * build.forward()),
+            Math.atan2(
+                front(partialTick) - back(partialTick),
+                build.front() + build.back()
+            ),
             -MAX_PITCH,
             MAX_PITCH
         );
@@ -151,6 +164,11 @@ public final class MountStance {
             0.0D,
             Math.cos(yaw)
         );
+        Vec3 aside = new Vec3(
+            Math.cos(yaw),
+            0.0D,
+            Math.sin(yaw)
+        );
 
         Vec3 offset = seat.subtract(mount.position());
         double forward = offset.dot(ahead);
@@ -161,11 +179,65 @@ public final class MountStance {
 
         return seat
             .add(ahead.scale(tiltedForward - forward))
+            .add(aside.scale(slide(1.0F)))
             .add(
                 0.0D,
-                tiltedUp - up + rise(1.0F),
+                tiltedUp - up + rise(build, 1.0F),
                 0.0D
             );
+    }
+
+    private double front(float partialTick) {
+        return (height(2, partialTick) + height(3, partialTick)) / 2.0D;
+    }
+
+    private double back(float partialTick) {
+        return (height(0, partialTick) + height(1, partialTick)) / 2.0D;
+    }
+
+    private void keepFeetStill() {
+        double climbed = mount.getY() - lastY;
+        lastY = mount.getY();
+
+        boolean stepped = mount.onGround() && Math.abs(climbed) <= MAX_STEP;
+        boolean dropping = !mount.onGround() && climbed < 0.0D;
+
+        for (Eased height : heights) {
+            height.begin();
+
+            if (stepped) {
+                height.shift(-climbed);
+            } else if (dropping && height.value() < 0.0D) {
+                height.shift(Math.min(-climbed, -height.value()));
+            }
+        }
+    }
+
+    private void aim(Footing footing) {
+        for (int leg = 0; leg < LEGS; leg++) {
+            heights[leg].aim(footing.legs()[leg]);
+        }
+
+        slide.aim(footing.slide());
+        frontLoose.aim(footing.frontLoose() ? 1.0D : 0.0D);
+        backLoose.aim(footing.backLoose() ? 1.0D : 0.0D);
+
+        ease();
+    }
+
+    private void ease() {
+        for (Eased height : heights) {
+            height.ease();
+        }
+
+        slide.begin();
+        slide.ease();
+
+        frontLoose.begin();
+        frontLoose.ease();
+
+        backLoose.begin();
+        backLoose.ease();
     }
 
     private boolean isPlanted() {
@@ -175,29 +247,44 @@ public final class MountStance {
             && !(mount instanceof Camel camel && camel.refuseToMove());
     }
 
-    private double groundHeight(double x, double z) {
-        Level level = mount.level();
-        double feet = mount.getY();
-        double highest = feet - SEARCH_DEPTH - EDGE;
-        boolean found = false;
+    private static final class Eased {
 
-        for (int y = Mth.floor(feet + REACH); y >= Mth.floor(feet - SEARCH_DEPTH) - 1; y--) {
-            BlockPos pos = BlockPos.containing(x, y, z);
+        private double last;
 
-            for (AABB box : level.getBlockState(pos).getCollisionShape(level, pos).toAabbs()) {
-                double top = y + box.maxY;
-                if (x - pos.getX() >= box.minX
-                    && x - pos.getX() <= box.maxX
-                    && z - pos.getZ() >= box.minZ
-                    && z - pos.getZ() <= box.maxZ
-                    && top >= highest
-                    && top <= feet + REACH + EDGE) {
-                    highest = top;
-                    found = true;
-                }
-            }
+        private double value;
+
+        private double target;
+
+        private void begin() {
+            last = value;
         }
 
-        return found ? Math.max(highest - feet, -REACH) : 0.0D;
+        private void shift(double amount) {
+            value += amount;
+        }
+
+        private void aim(double goal) {
+            target = goal;
+        }
+
+        private void ease() {
+            value = Mth.lerp(
+                SMOOTHING,
+                value,
+                target
+            );
+        }
+
+        private double value() {
+            return value;
+        }
+
+        private double at(float partialTick) {
+            return Mth.lerp(
+                partialTick,
+                last,
+                value
+            );
+        }
     }
 }

@@ -8,7 +8,6 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundSource;
-import net.minecraft.stats.Stats;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
@@ -100,15 +99,11 @@ public class MountWhistleItem extends Item {
             return;
         }
 
-        if (MountCalls.call(player, mount)) {
-            player.awardStat(Stats.ITEM_USED.get(stack.getItem()));
-
-            stack.hurtAndBreak(
-                1,
-                player,
-                hand
-            );
-        }
+        MountCalls.call(
+            player,
+            stack,
+            mount
+        );
     }
 
     private static boolean isSilent(ServerPlayer player) {

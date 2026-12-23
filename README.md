@@ -12,9 +12,10 @@ features.
   many levels the player has saved above the requirement.
 - Water: swimming is 15% faster. Currents speed up players and boats that move
   with them, and carry the ones that stay still.
-- Happy ghasts: faster when ridden, and faster again while the rider sprints.
-- Mounts: ridden just above walking speed, and at a gallop while the rider holds
-  sprint. Every mount steps up full blocks. They pass through wild leaves and
+- Happy ghasts: faster when ridden, and faster again over 2 seconds of sprinting.
+- Mounts: ridden just above walking speed. While the rider holds sprint they
+  build up to a gallop over 5 seconds, and lose it within a second of letting go.
+  Every mount steps up full blocks. They pass through wild leaves and
   bushes when ridden, but not through leaves a player placed. A second player can
   ride behind the first on a horse, donkey or mule.
 - Gallop speeds in blocks per second: elephant 17, camel 18.5, horse 18.5 to
@@ -30,7 +31,8 @@ features.
   doorway or ceiling.
 - Horses, donkeys, mules, undead horses, llamas and camels tilt with the ground
   under them. Each leg reaches for its own footing, the head stays closer to
-  level, and the rider moves with the saddle. Foals and other young stay flat.
+  level, and the rider moves with the saddle. With its front over a deep drop, a
+  mount rears up and paws at the air. Foals and other young stay flat.
 - Undead horses: a skeleton horse can be tamed with bone meal and a zombie horse
   with raw meat, once nothing is riding it. The same food heals a tamed one,
   and claims a tamed one that has no owner, such as a skeleton trap horse.
@@ -44,7 +46,9 @@ features.
   lava updrafts, plus Wind in a Bottle for a burst of speed.
 - Mount Whistle: calls every tamed mount its user owns and has named, from any
   distance in the same dimension, even when the mount is in an unloaded area. A
-  mount in another dimension stays there. With more than one mount it opens a list
+  mount in another dimension stays there. Mounts arrive in front of the player,
+  or beside them if there is no room ahead, and a call that brings no mount
+  costs no durability. With more than one mount it opens a list
   to call one or all of them, and using it while sneaking skips the list. It has
   300 uses and cannot be used inside dungeons.
 - Bestiary: a tab on the edge of the survival and creative inventories opens a list

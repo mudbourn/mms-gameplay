@@ -65,7 +65,8 @@ public abstract class CamelModelMixin {
             this.mmsGameplay$leftHindLeg,
             this.mmsGameplay$rightHindLeg,
             this.mmsGameplay$leftFrontLeg,
-            this.mmsGameplay$rightFrontLeg
+            this.mmsGameplay$rightFrontLeg,
+            state.ageInTicks
         );
     }
 }
