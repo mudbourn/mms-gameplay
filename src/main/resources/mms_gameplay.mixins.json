@@ -36,6 +36,7 @@
     "horse.MobGaitMixin",
     "horse.MountStanceMixin",
     "horse.RotatedPillarBlockMixin",
+    "horse.SauropodMixin",
     "horse.SkeletonHorseMixin",
     "horse.StriderMixin",
     "horse.ZombieHorseMixin",

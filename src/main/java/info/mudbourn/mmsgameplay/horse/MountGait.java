@@ -12,6 +12,7 @@ import net.minecraft.tags.TagKey;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.EntityTypes;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.ai.attributes.Attribute;
 import net.minecraft.world.entity.ai.attributes.AttributeInstance;
@@ -130,6 +131,13 @@ public final class MountGait {
     public static boolean isGalloping(Mob mob) {
         return mob.getControllingPassenger() instanceof ServerPlayer rider
             && rider.getLastClientInput().sprint();
+    }
+
+    public static double sprintBoost(LivingEntity mount) {
+        AttributeInstance speed = mount.getAttribute(Attributes.MOVEMENT_SPEED);
+        AttributeModifier sprint = speed == null ? null : speed.getModifier(SPRINT);
+
+        return sprint == null ? 1.0D : 1.0D + sprint.amount();
     }
 
     private static void ride(Mob mob, ServerPlayer rider, Momentum momentum, Slope slope) {

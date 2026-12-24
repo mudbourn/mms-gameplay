@@ -25,7 +25,12 @@ features.
 - Four-legged mounts take slopes and stairs with care. They slow by up to a
   quarter going up and a third going down, turn to face straight up or down the
   slope unless the rider steers well away from it, and set their feet on each
-  step on the way down. A single block barely matters.
+  step on the way down. A single block barely matters. The Atlatitan climbs up to
+  4 blocks at once and is neither slowed nor turned by slopes.
+- The Atlatitan is too heavy to gallop. Holding sprint gives it a brisk walk
+  instead, with steps up to half again as quick.
+- A ridden Atlatitan's neck turns with its rider and no longer folds into its
+  body.
 - Mount storage: a chest adds 9 slots to a mule, 14 to a donkey, 18 to a llama,
   20 to a horse, 23 to a camel and 27 to an elephant.
 - Llamas are steered by their rider. A donkey takes half fall damage. An elephant

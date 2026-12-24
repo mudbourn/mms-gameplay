@@ -45,13 +45,15 @@ public final class MountStance {
 
     private static final double SMOOTHING = 0.3D;
 
+    private static final double LIFTING = 0.6D;
+
     private static final double ROLL_STRENGTH = 0.5D;
 
-    private static final double MAX_PITCH = Math.toRadians(35.0D);
+    private static final double MAX_PITCH = Math.toRadians(45.0D);
 
     private static final double MAX_ROLL = Math.toRadians(12.0D);
 
-    private static final double MAX_STEP = 1.1D;
+    private static final double MAX_STEP = 2.5D;
 
     private final AbstractHorse mount;
 
@@ -63,7 +65,7 @@ public final class MountStance {
 
     private final Eased backLoose = new Eased();
 
-    private double lastY;
+    private Vec3 lastPosition = Vec3.ZERO;
 
     public MountStance(AbstractHorse mount) {
         this.mount = mount;
@@ -79,7 +81,7 @@ public final class MountStance {
             return;
         }
 
-        keepFeetStill();
+        keepFeetStill(build);
 
         if (!isPlanted()) {
             aim(new Footing(
@@ -93,7 +95,8 @@ public final class MountStance {
 
         Footing footing = Footing.find(
             mount,
-            build
+            build,
+            pitch(build, 1.0F)
         );
 
         if (footing != null) {
@@ -130,11 +133,10 @@ public final class MountStance {
     }
 
     public double pitch(Build build, float partialTick) {
+        double lift = (front(partialTick) - back(partialTick)) / (build.front() + build.back());
+
         return Mth.clamp(
-            Math.atan2(
-                front(partialTick) - back(partialTick),
-                build.front() + build.back()
-            ),
+            Math.asin(Mth.clamp(lift, -1.0D, 1.0D)),
             -MAX_PITCH,
             MAX_PITCH
         );
@@ -195,9 +197,12 @@ public final class MountStance {
         return (height(0, partialTick) + height(1, partialTick)) / 2.0D;
     }
 
-    private void keepFeetStill() {
-        double climbed = mount.getY() - lastY;
-        lastY = mount.getY();
+    private void keepFeetStill(Build build) {
+        Vec3 moved = mount.position().subtract(lastPosition);
+        lastPosition = mount.position();
+
+        double climbed = moved.y;
+        double carried = carry(build, moved);
 
         boolean stepped = mount.onGround() && Math.abs(climbed) <= MAX_STEP;
         boolean dropping = !mount.onGround() && climbed < 0.0D;
@@ -206,11 +211,22 @@ public final class MountStance {
             height.begin();
 
             if (stepped) {
-                height.shift(-climbed);
+                height.shift(carried - climbed);
             } else if (dropping && height.value() < 0.0D) {
                 height.shift(Math.min(-climbed, -height.value()));
             }
         }
+    }
+
+    private double carry(Build build, Vec3 moved) {
+        if (frontLoose.target > 0.0D || backLoose.target > 0.0D) {
+            return 0.0D;
+        }
+
+        double yaw = Math.toRadians(mount.yBodyRot);
+        double forward = Math.cos(yaw) * moved.z - Math.sin(yaw) * moved.x;
+
+        return forward * Math.tan(pitch(build, 1.0F));
     }
 
     private void aim(Footing footing) {
@@ -227,17 +243,17 @@ public final class MountStance {
 
     private void ease() {
         for (Eased height : heights) {
-            height.ease();
+            height.ease(height.value < height.target ? LIFTING : SMOOTHING);
         }
 
         slide.begin();
-        slide.ease();
+        slide.ease(SMOOTHING);
 
         frontLoose.begin();
-        frontLoose.ease();
+        frontLoose.ease(SMOOTHING);
 
         backLoose.begin();
-        backLoose.ease();
+        backLoose.ease(SMOOTHING);
     }
 
     private boolean isPlanted() {
@@ -267,9 +283,9 @@ public final class MountStance {
             target = goal;
         }
 
-        private void ease() {
+        private void ease(double rate) {
             value = Mth.lerp(
-                SMOOTHING,
+                rate,
                 value,
                 target
             );

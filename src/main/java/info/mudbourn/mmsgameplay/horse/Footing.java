@@ -21,13 +21,13 @@ public record Footing(double[] legs, double slide, boolean frontLoose, boolean b
 
     private static final int SLIDE_STEPS = 6;
 
-    private static final double REAR_LIFT = 0.8D;
+    private static final double REAR_LIFT = 0.66D;
 
-    private static final double RUMP_DROP = 0.5D;
+    private static final double RUMP_DROP = 0.46D;
 
     private static final double DANGLE = 0.2D;
 
-    public static Footing find(LivingEntity mount, MountStance.Build build) {
+    public static Footing find(LivingEntity mount, MountStance.Build build, double pitch) {
         double[] best = null;
         double bestSlide = 0.0D;
         int mostHeld = 0;
@@ -38,6 +38,7 @@ public record Footing(double[] legs, double slide, boolean frontLoose, boolean b
                 double[] grounds = grounds(
                     mount,
                     build,
+                    Math.cos(pitch),
                     slide
                 );
                 int held = held(grounds);
@@ -127,12 +128,17 @@ public record Footing(double[] legs, double slide, boolean frontLoose, boolean b
         return held;
     }
 
-    private static double[] grounds(LivingEntity mount, MountStance.Build build, double slide) {
+    private static double[] grounds(
+        LivingEntity mount,
+        MountStance.Build build,
+        double spread,
+        double slide
+    ) {
         double[] grounds = new double[MountStance.LEGS];
         for (int leg = 0; leg < grounds.length; leg++) {
             grounds[leg] = ground(
                 mount,
-                build.forward(leg),
+                build.forward(leg) * spread,
                 build.side(leg) + slide
             );
         }

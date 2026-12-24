@@ -18,6 +18,11 @@ public final class Slope {
         MmsGameplay.id("four_legged_mounts")
     );
 
+    private static final TagKey<EntityType<?>> UNSLOWED = TagKey.create(
+        Registries.ENTITY_TYPE,
+        MmsGameplay.id("unslowed_by_slopes")
+    );
+
     private static final double SMOOTHING = 0.2D;
 
     private static final double GENTLE = 0.3D;
@@ -92,6 +97,10 @@ public final class Slope {
     }
 
     public double speedCut() {
+        if (mount.is(UNSLOWED)) {
+            return 0.0D;
+        }
+
         double yaw = Math.toRadians(mount.getYRot());
         double climb = Math.cos(yaw) * south - Math.sin(yaw) * east;
 
@@ -129,7 +138,7 @@ public final class Slope {
             return;
         }
 
-        double drop = Math.max(STEP, travelled) + EDGE;
+        double drop = STEP + travelled + EDGE;
         if (mount.level().noCollision(mount, mount.getBoundingBox().expandTowards(0.0D, -drop, 0.0D))) {
             return;
         }
