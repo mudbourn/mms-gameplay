@@ -1,0 +1,35 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_dungeons"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:dungeons/better_together",
+  "criteria": {
+    "done": {
+      "conditions": {
+        "milestone": "ghost_help"
+      },
+      "trigger": "mms_dungeons:milestone"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.dungeons.ghost_help.description"
+    },
+    "icon": {
+      "id": "minecraft:soul_lantern"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.dungeons.ghost_help.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

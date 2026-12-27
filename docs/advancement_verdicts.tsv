@@ -347,7 +347,7 @@ bubblellaneous:player/event/use_block/surveillance_camera/turn_right		technical	
 bubblellaneous:player/event/use_block/surveillance_camera		technical		hidden helper
 bubblellaneous:player/event/use_block/telescope		technical		hidden helper
 bubblellaneous:player/event/world/join		technical		hidden helper
-ddd:adventure/find_dungeon	A deadly deadly dungeon	rewrite	progression	counts the MMS dungeon labyrinths
+ddd:adventure/find_dungeon	A deadly deadly dungeon	cut	progression	the dungeon is not placed
 ddd:adventure/find_lair	An intricate situation	cut	progression	minor structure find
 ddd:adventure/find_tower	Reverse tower defense	cut	progression	minor structure find
 ddd:adventure/find_wizard	Hogwarts Was Full	cut	progression	wizard towers are not placed

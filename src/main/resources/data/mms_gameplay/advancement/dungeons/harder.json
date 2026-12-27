@@ -1,0 +1,35 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_dungeons"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:dungeons/first_clear",
+  "criteria": {
+    "done": {
+      "conditions": {
+        "milestone": "clear/normal"
+      },
+      "trigger": "mms_dungeons:milestone"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.dungeons.harder.description"
+    },
+    "icon": {
+      "id": "minecraft:iron_sword"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.dungeons.harder.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

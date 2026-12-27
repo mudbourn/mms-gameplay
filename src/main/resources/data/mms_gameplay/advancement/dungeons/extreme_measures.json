@@ -1,0 +1,36 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_dungeons"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:dungeons/unchained",
+  "criteria": {
+    "done": {
+      "conditions": {
+        "milestone": "clear/extreme"
+      },
+      "trigger": "mms_dungeons:milestone"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.dungeons.extreme_measures.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "id": "minecraft:netherite_sword"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.dungeons.extreme_measures.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

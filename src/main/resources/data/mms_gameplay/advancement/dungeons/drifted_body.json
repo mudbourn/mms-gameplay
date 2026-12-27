@@ -1,0 +1,35 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_dungeons"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:dungeons/into_the_dark",
+  "criteria": {
+    "done": {
+      "conditions": {
+        "milestone": "drifted_body"
+      },
+      "trigger": "mms_dungeons:milestone"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.dungeons.drifted_body.description"
+    },
+    "icon": {
+      "id": "minecraft:recovery_compass"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.dungeons.drifted_body.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

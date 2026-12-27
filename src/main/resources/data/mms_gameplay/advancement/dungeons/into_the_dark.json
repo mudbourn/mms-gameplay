@@ -1,0 +1,35 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_dungeons"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:dungeons/notice_board",
+  "criteria": {
+    "done": {
+      "conditions": {
+        "milestone": "expedition"
+      },
+      "trigger": "mms_dungeons:milestone"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.dungeons.into_the_dark.description"
+    },
+    "icon": {
+      "id": "minecraft:torch"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.dungeons.into_the_dark.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

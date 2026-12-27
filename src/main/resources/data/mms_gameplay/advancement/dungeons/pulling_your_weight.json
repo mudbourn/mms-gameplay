@@ -1,0 +1,35 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_dungeons"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:dungeons/signed_on",
+  "criteria": {
+    "done": {
+      "conditions": {
+        "milestone": "quota"
+      },
+      "trigger": "mms_dungeons:milestone"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.dungeons.pulling_your_weight.description"
+    },
+    "icon": {
+      "id": "minecraft:barrel"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.dungeons.pulling_your_weight.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

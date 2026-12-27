@@ -1,0 +1,35 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_dungeons"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:dungeons/notice_board",
+  "criteria": {
+    "done": {
+      "conditions": {
+        "milestone": "hand_in"
+      },
+      "trigger": "mms_dungeons:milestone"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.dungeons.honest_work.description"
+    },
+    "icon": {
+      "id": "minecraft:raw_iron"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.dungeons.honest_work.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

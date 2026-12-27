@@ -1,0 +1,41 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_dungeons"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:dungeons/into_the_dark",
+  "criteria": {
+    "done": {
+      "conditions": {
+        "milestone": "clear"
+      },
+      "trigger": "mms_dungeons:milestone"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.dungeons.first_clear.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "mms_dungeons:locator"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.dungeons.first_clear.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "rewards": {
+    "loot": [
+      "mms_gameplay:advancement_reward/first_clear"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_dungeons"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:dungeons/harder",
+  "criteria": {
+    "done": {
+      "conditions": {
+        "milestone": "clear/hard"
+      },
+      "trigger": "mms_dungeons:milestone"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.dungeons.hardest.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "minecraft:diamond_sword"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.dungeons.hardest.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

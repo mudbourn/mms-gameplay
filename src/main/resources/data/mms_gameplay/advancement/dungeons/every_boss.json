@@ -1,0 +1,63 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_dungeons"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:dungeons/first_clear",
+  "criteria": {
+    "wraith": {
+      "conditions": {
+        "milestone": "boss/orpiment:wraith"
+      },
+      "trigger": "mms_dungeons:milestone"
+    },
+    "golem": {
+      "conditions": {
+        "milestone": "boss/fangs_n_claws:golem"
+      },
+      "trigger": "mms_dungeons:milestone"
+    },
+    "warden": {
+      "conditions": {
+        "milestone": "boss/minecraft:warden"
+      },
+      "trigger": "mms_dungeons:milestone"
+    },
+    "ravager": {
+      "conditions": {
+        "milestone": "boss/minecraft:ravager"
+      },
+      "trigger": "mms_dungeons:milestone"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.dungeons.every_boss.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "id": "minecraft:skeleton_skull"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.dungeons.every_boss.title"
+    }
+  },
+  "requirements": [
+    [
+      "wraith"
+    ],
+    [
+      "golem"
+    ],
+    [
+      "warden"
+    ],
+    [
+      "ravager"
+    ]
+  ]
+}

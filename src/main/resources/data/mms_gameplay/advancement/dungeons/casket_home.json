@@ -1,0 +1,36 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_dungeons"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:dungeons/better_together",
+  "criteria": {
+    "done": {
+      "conditions": {
+        "milestone": "casket_home"
+      },
+      "trigger": "mms_dungeons:milestone"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.dungeons.casket_home.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "minecraft:chest"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.dungeons.casket_home.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

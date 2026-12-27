@@ -1,0 +1,35 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_dungeons"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:dungeons/notice_board",
+  "criteria": {
+    "done": {
+      "conditions": {
+        "milestone": "party"
+      },
+      "trigger": "mms_dungeons:milestone"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.dungeons.better_together.description"
+    },
+    "icon": {
+      "id": "minecraft:cake"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.dungeons.better_together.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

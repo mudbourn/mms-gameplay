@@ -1,0 +1,45 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mms_dungeons"
+      ]
+    }
+  ],
+  "parent": "mms_gameplay:dungeons/first_clear",
+  "criteria": {
+    "dark_dungeon": {
+      "conditions": {
+        "milestone": "dungeon/dark_dungeon"
+      },
+      "trigger": "mms_dungeons:milestone"
+    },
+    "temple_dungeon": {
+      "conditions": {
+        "milestone": "dungeon/temple_dungeon"
+      },
+      "trigger": "mms_dungeons:milestone"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mms_gameplay.dungeons.every_dungeon.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "minecraft:filled_map"
+    },
+    "title": {
+      "translate": "advancements.mms_gameplay.dungeons.every_dungeon.title"
+    }
+  },
+  "requirements": [
+    [
+      "dark_dungeon"
+    ],
+    [
+      "temple_dungeon"
+    ]
+  ]
+}

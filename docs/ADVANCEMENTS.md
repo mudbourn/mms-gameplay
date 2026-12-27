@@ -92,6 +92,10 @@ Alex's Caves and Aerial Hell can only be reached through the dungeons, so both
 hang off `mms_gameplay:enter_dungeon` ("Off the Map"), which is earned by
 entering the dungeon dimension.
 
+The dungeon rows under `mms_gameplay:dungeons/` start at Notice Board, beside
+that entry. They are earned through the `mms_dungeons:milestone` trigger, and
+First Clear gives a Locator.
+
 ### Bite-sized branches
 
 No row opens more than six others. Roots open five or fewer, because every
