@@ -7,6 +7,11 @@
   "authors": [
     "mudbourn"
   ],
+  "contributors": [
+    "Patbox (Glideaway: hang gliders and Wind in a Bottle)",
+    "Sauron974 (hang glider sounds)",
+    "Dynamicell (wind sounds)"
+  ],
   "license": "GPL-3.0-only",
   "environment": "*",
   "entrypoints": {

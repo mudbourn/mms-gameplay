@@ -85,5 +85,15 @@ features.
 ./gradlew build
 ```
 
+## Credits
+
+- The hang gliders and Wind in a Bottle are ported from
+  [Glideaway](https://github.com/Patbox/GlideAway) by Patbox, with changes, and
+  are licensed under the LGPL 3.0.
+- Hang glider sounds: [Cloth Flaps](https://freesound.org/people/Sauron974/sounds/188733/)
+  by Sauron974.
+- Wind sounds: [Wind_Howling_NIghttime.aif](https://freesound.org/people/Dynamicell/sounds/17553/)
+  by Dynamicell.
+
 Licenses of the mods these features are based on are in
 `src/main/resources/licenses/`.
