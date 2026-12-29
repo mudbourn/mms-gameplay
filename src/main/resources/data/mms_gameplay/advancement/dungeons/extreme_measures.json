@@ -11,7 +11,7 @@
   "criteria": {
     "done": {
       "conditions": {
-        "milestone": "clear/extreme"
+        "milestone": "clear/insane"
       },
       "trigger": "mms_dungeons:milestone"
     }
