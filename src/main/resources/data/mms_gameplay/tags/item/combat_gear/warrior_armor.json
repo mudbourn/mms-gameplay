@@ -1,0 +1,554 @@
+{
+  "values": [
+    {
+      "id": "aerialhell:aerial_tree_chest",
+      "required": false
+    },
+    {
+      "id": "aerialhell:arsonist_boots",
+      "required": false
+    },
+    {
+      "id": "aerialhell:arsonist_chestplate",
+      "required": false
+    },
+    {
+      "id": "aerialhell:arsonist_helmet",
+      "required": false
+    },
+    {
+      "id": "aerialhell:arsonist_leggings",
+      "required": false
+    },
+    {
+      "id": "aerialhell:azurite_boots",
+      "required": false
+    },
+    {
+      "id": "aerialhell:azurite_chestplate",
+      "required": false
+    },
+    {
+      "id": "aerialhell:azurite_helmet",
+      "required": false
+    },
+    {
+      "id": "aerialhell:azurite_leggings",
+      "required": false
+    },
+    {
+      "id": "aerialhell:copper_pine_chest",
+      "required": false
+    },
+    {
+      "id": "aerialhell:ghost_boat_chest",
+      "required": false
+    },
+    {
+      "id": "aerialhell:golden_beech_chest",
+      "required": false
+    },
+    {
+      "id": "aerialhell:golden_nether_chest",
+      "required": false
+    },
+    {
+      "id": "aerialhell:gray_shroom_chest",
+      "required": false
+    },
+    {
+      "id": "aerialhell:lapis_robinia_chest",
+      "required": false
+    },
+    {
+      "id": "aerialhell:lunatic_boots",
+      "required": false
+    },
+    {
+      "id": "aerialhell:lunatic_chest",
+      "required": false
+    },
+    {
+      "id": "aerialhell:lunatic_chestplate",
+      "required": false
+    },
+    {
+      "id": "aerialhell:lunatic_helmet",
+      "required": false
+    },
+    {
+      "id": "aerialhell:lunatic_leggings",
+      "required": false
+    },
+    {
+      "id": "aerialhell:magmatic_gel_boots",
+      "required": false
+    },
+    {
+      "id": "aerialhell:magmatic_gel_chestplate",
+      "required": false
+    },
+    {
+      "id": "aerialhell:magmatic_gel_helmet",
+      "required": false
+    },
+    {
+      "id": "aerialhell:magmatic_gel_leggings",
+      "required": false
+    },
+    {
+      "id": "aerialhell:mud_chest",
+      "required": false
+    },
+    {
+      "id": "aerialhell:obsidian_boots",
+      "required": false
+    },
+    {
+      "id": "aerialhell:obsidian_chestplate",
+      "required": false
+    },
+    {
+      "id": "aerialhell:obsidian_helmet",
+      "required": false
+    },
+    {
+      "id": "aerialhell:obsidian_leggings",
+      "required": false
+    },
+    {
+      "id": "aerialhell:ruby_boots",
+      "required": false
+    },
+    {
+      "id": "aerialhell:ruby_chestplate",
+      "required": false
+    },
+    {
+      "id": "aerialhell:ruby_helmet",
+      "required": false
+    },
+    {
+      "id": "aerialhell:ruby_leggings",
+      "required": false
+    },
+    {
+      "id": "aerialhell:shadow_boots",
+      "required": false
+    },
+    {
+      "id": "aerialhell:shadow_catacombs_chest",
+      "required": false
+    },
+    {
+      "id": "aerialhell:shadow_chestplate",
+      "required": false
+    },
+    {
+      "id": "aerialhell:shadow_helmet",
+      "required": false
+    },
+    {
+      "id": "aerialhell:shadow_leggings",
+      "required": false
+    },
+    {
+      "id": "aerialhell:shadow_pine_chest",
+      "required": false
+    },
+    {
+      "id": "aerialhell:sky_cactus_fiber_chest",
+      "required": false
+    },
+    {
+      "id": "aerialhell:stellar_jungle_tree_chest",
+      "required": false
+    },
+    {
+      "id": "aerialhell:volucite_boots",
+      "required": false
+    },
+    {
+      "id": "aerialhell:volucite_chest",
+      "required": false
+    },
+    {
+      "id": "aerialhell:volucite_chestplate",
+      "required": false
+    },
+    {
+      "id": "aerialhell:volucite_helmet",
+      "required": false
+    },
+    {
+      "id": "aerialhell:volucite_leggings",
+      "required": false
+    },
+    {
+      "id": "enderscape:shadoline_boots",
+      "required": false
+    },
+    {
+      "id": "enderscape:shadoline_chestplate",
+      "required": false
+    },
+    {
+      "id": "enderscape:shadoline_helmet",
+      "required": false
+    },
+    {
+      "id": "enderscape:shadoline_leggings",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:heavy_copper_boots",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:heavy_copper_chestplate",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:heavy_copper_helmet",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:heavy_copper_leggings",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:heavy_diamond_boots",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:heavy_diamond_chestplate",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:heavy_diamond_helmet",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:heavy_diamond_leggings",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:heavy_golden_boots",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:heavy_golden_chestplate",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:heavy_golden_helmet",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:heavy_golden_leggings",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:heavy_iron_boots",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:heavy_iron_chestplate",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:heavy_iron_helmet",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:heavy_iron_leggings",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:heavy_netherite_boots",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:heavy_netherite_chestplate",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:heavy_netherite_helmet",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:heavy_netherite_leggings",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:scorpion_boots",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:scorpion_chestplate",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:scorpion_helmet",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:scorpion_leggings",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:shrike_boots",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:shrike_chestplate",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:shrike_helmet",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:shrike_leggings",
+      "required": false
+    },
+    {
+      "id": "frostiful:fur_padded_chainmail_boots",
+      "required": false
+    },
+    {
+      "id": "frostiful:fur_padded_chainmail_chestplate",
+      "required": false
+    },
+    {
+      "id": "frostiful:fur_padded_chainmail_helmet",
+      "required": false
+    },
+    {
+      "id": "frostiful:fur_padded_chainmail_leggings",
+      "required": false
+    },
+    "minecraft:chainmail_boots",
+    "minecraft:chainmail_chestplate",
+    "minecraft:chainmail_helmet",
+    "minecraft:chainmail_leggings",
+    "minecraft:copper_boots",
+    "minecraft:copper_chest",
+    "minecraft:copper_chestplate",
+    "minecraft:copper_helmet",
+    "minecraft:copper_leggings",
+    "minecraft:diamond_boots",
+    "minecraft:diamond_chestplate",
+    "minecraft:diamond_helmet",
+    "minecraft:diamond_leggings",
+    "minecraft:golden_boots",
+    "minecraft:golden_chestplate",
+    "minecraft:golden_helmet",
+    "minecraft:golden_leggings",
+    "minecraft:iron_boots",
+    "minecraft:iron_chestplate",
+    "minecraft:iron_helmet",
+    "minecraft:iron_leggings",
+    "minecraft:netherite_boots",
+    "minecraft:netherite_chestplate",
+    "minecraft:netherite_helmet",
+    "minecraft:netherite_leggings",
+    "minecraft:turtle_helmet",
+    {
+      "id": "mms_weapons:heavy_azurite_boots",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_azurite_chestplate",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_azurite_helmet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_azurite_leggings",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_lunatic_boots",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_lunatic_chestplate",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_lunatic_helmet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_lunatic_leggings",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_magmatic_gel_boots",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_magmatic_gel_chestplate",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_magmatic_gel_helmet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_magmatic_gel_leggings",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_obsidian_boots",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_obsidian_chestplate",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_obsidian_helmet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_obsidian_leggings",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_phoenix_boots",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_phoenix_chestplate",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_phoenix_helmet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_phoenix_leggings",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_ruby_boots",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_ruby_chestplate",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_ruby_helmet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_ruby_leggings",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_shadoline_boots",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_shadoline_chestplate",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_shadoline_helmet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_shadoline_leggings",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_shadow_boots",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_shadow_chestplate",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_shadow_helmet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_shadow_leggings",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_volucite_boots",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_volucite_chestplate",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_volucite_helmet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_volucite_leggings",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:mutant_skeleton_boots",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:mutant_skeleton_chestplate",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:mutant_skeleton_leggings",
+      "required": false
+    },
+    {
+      "id": "nekomasfixed:goat_horn_copper_helmet",
+      "required": false
+    },
+    {
+      "id": "nekomasfixed:goat_horn_diamond_helmet",
+      "required": false
+    },
+    {
+      "id": "nekomasfixed:goat_horn_golden_helmet",
+      "required": false
+    },
+    {
+      "id": "nekomasfixed:goat_horn_iron_helmet",
+      "required": false
+    },
+    {
+      "id": "nekomasfixed:goat_horn_netherite_helmet",
+      "required": false
+    },
+    {
+      "id": "nekomasfixed:goat_horn_turtle_helmet",
+      "required": false
+    },
+    {
+      "id": "undergroundworlds:winter_boots",
+      "required": false
+    },
+    {
+      "id": "undergroundworlds:winter_chestplate",
+      "required": false
+    },
+    {
+      "id": "undergroundworlds:winter_helmet",
+      "required": false
+    },
+    {
+      "id": "undergroundworlds:winter_leggings",
+      "required": false
+    }
+  ]
+}

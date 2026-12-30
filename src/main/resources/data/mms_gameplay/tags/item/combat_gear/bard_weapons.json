@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "#mms_gameplay:combat_gear/instruments",
+      "required": false
+    },
+    {
+      "id": "#mms_weapons:bard_weapons",
+      "required": false
+    }
+  ]
+}

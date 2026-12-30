@@ -1,0 +1,361 @@
+{
+  "order": 5,
+  "icon": "wizards:wand_arcane",
+  "main_hand": [
+    "mms_gameplay:combat_gear/magic_weapons",
+    "mms_gameplay:combat_gear/tome_weapons",
+    "mms_gameplay:combat_gear/twin_blades"
+  ],
+  "buffs": [
+    {
+      "attribute": "spell_power:arcane",
+      "amount": 0.05,
+      "operation": "add_multiplied_base"
+    },
+    {
+      "attribute": "spell_power:fire",
+      "amount": 0.05,
+      "operation": "add_multiplied_base"
+    },
+    {
+      "attribute": "spell_power:frost",
+      "amount": 0.05,
+      "operation": "add_multiplied_base"
+    },
+    {
+      "attribute": "spell_power:water",
+      "amount": 0.05,
+      "operation": "add_multiplied_base"
+    },
+    {
+      "attribute": "spell_power:earth",
+      "amount": 0.05,
+      "operation": "add_multiplied_base"
+    },
+    {
+      "attribute": "spell_power:air",
+      "amount": 0.05,
+      "operation": "add_multiplied_base"
+    }
+  ],
+  "options": [
+    {
+      "id": "arcane",
+      "icon": "runes:arcane_stone",
+      "items": [
+        {
+          "item": "wizards:wand_novice"
+        },
+        {
+          "item": "runes:arcane_stone",
+          "count": 64
+        },
+        {
+          "item": "runes:small_rune_pouch"
+        },
+        {
+          "item": "wizards:wizard_robe_head",
+          "slot": "head"
+        },
+        {
+          "item": "wizards:wizard_robe_chest",
+          "slot": "chest"
+        },
+        {
+          "item": "wizards:wizard_robe_legs",
+          "slot": "legs"
+        },
+        {
+          "item": "wizards:wizard_robe_feet",
+          "slot": "feet"
+        }
+      ],
+      "book": {
+        "pool": "wizards:spell_book/arcane",
+        "spells": [
+          "wizards:arcane_missile"
+        ]
+      },
+      "tiers": [
+        "wizards:wand_arcane",
+        "wizards:wand_netherite_arcane",
+        "mms_weapons:ruby_arcane_wand",
+        "mms_weapons:phoenix_arcane_wand"
+      ],
+      "staff": {
+        "item": "wizards:staff_wizard",
+        "tiers": [
+          "wizards:staff_arcane",
+          "wizards:staff_netherite_arcane",
+          "mms_weapons:ruby_arcane_staff",
+          "mms_weapons:phoenix_arcane_staff"
+        ]
+      }
+    },
+    {
+      "id": "fire",
+      "icon": "runes:fire_stone",
+      "items": [
+        {
+          "item": "wizards:wand_novice"
+        },
+        {
+          "item": "runes:fire_stone",
+          "count": 64
+        },
+        {
+          "item": "runes:small_rune_pouch"
+        },
+        {
+          "item": "wizards:wizard_robe_head",
+          "slot": "head"
+        },
+        {
+          "item": "wizards:wizard_robe_chest",
+          "slot": "chest"
+        },
+        {
+          "item": "wizards:wizard_robe_legs",
+          "slot": "legs"
+        },
+        {
+          "item": "wizards:wizard_robe_feet",
+          "slot": "feet"
+        }
+      ],
+      "book": {
+        "pool": "wizards:spell_book/fire",
+        "spells": [
+          "wizards:fire_breath"
+        ]
+      },
+      "tiers": [
+        "wizards:wand_fire",
+        "wizards:wand_netherite_fire",
+        "mms_weapons:ruby_fire_wand",
+        "mms_weapons:phoenix_fire_wand"
+      ],
+      "staff": {
+        "item": "wizards:staff_wizard",
+        "tiers": [
+          "wizards:staff_fire",
+          "wizards:staff_netherite_fire",
+          "mms_weapons:ruby_fire_staff",
+          "mms_weapons:phoenix_fire_staff"
+        ]
+      }
+    },
+    {
+      "id": "frost",
+      "icon": "runes:frost_stone",
+      "items": [
+        {
+          "item": "wizards:wand_novice"
+        },
+        {
+          "item": "runes:frost_stone",
+          "count": 64
+        },
+        {
+          "item": "runes:small_rune_pouch"
+        },
+        {
+          "item": "wizards:wizard_robe_head",
+          "slot": "head"
+        },
+        {
+          "item": "wizards:wizard_robe_chest",
+          "slot": "chest"
+        },
+        {
+          "item": "wizards:wizard_robe_legs",
+          "slot": "legs"
+        },
+        {
+          "item": "wizards:wizard_robe_feet",
+          "slot": "feet"
+        }
+      ],
+      "book": {
+        "pool": "wizards:spell_book/frost",
+        "spells": [
+          "wizards:frost_nova"
+        ]
+      },
+      "tiers": [
+        "wizards:wand_frost",
+        "wizards:wand_netherite_frost",
+        "mms_weapons:ruby_frost_wand",
+        "mms_weapons:phoenix_frost_wand"
+      ],
+      "staff": {
+        "item": "wizards:staff_wizard",
+        "tiers": [
+          "wizards:staff_frost",
+          "wizards:staff_netherite_frost",
+          "mms_weapons:ruby_frost_staff",
+          "mms_weapons:phoenix_frost_staff"
+        ]
+      }
+    },
+    {
+      "id": "aqua",
+      "icon": "mrpg_lib:aqua_stone",
+      "items": [
+        {
+          "item": "elemental_wizards_rpg:wand_kelp"
+        },
+        {
+          "item": "mrpg_lib:aqua_stone",
+          "count": 64
+        },
+        {
+          "item": "runes:small_rune_pouch"
+        },
+        {
+          "item": "wizards:wizard_robe_head",
+          "slot": "head"
+        },
+        {
+          "item": "wizards:wizard_robe_chest",
+          "slot": "chest"
+        },
+        {
+          "item": "wizards:wizard_robe_legs",
+          "slot": "legs"
+        },
+        {
+          "item": "wizards:wizard_robe_feet",
+          "slot": "feet"
+        }
+      ],
+      "book": {
+        "pool": "elemental_wizards_rpg:spell_book/aqua",
+        "spells": [
+          "elemental_wizards_rpg:aqua_bubble_beam"
+        ]
+      },
+      "tiers": [
+        "elemental_wizards_rpg:wand_aqua",
+        "elemental_wizards_rpg:wand_netherite_aqua",
+        "mms_weapons:ruby_aqua_wand",
+        "mms_weapons:phoenix_aqua_wand"
+      ],
+      "staff": {
+        "item": "elemental_wizards_rpg:staff_elemental",
+        "tiers": [
+          "elemental_wizards_rpg:staff_aqua",
+          "elemental_wizards_rpg:staff_netherite_aqua",
+          "mms_weapons:ruby_aqua_staff",
+          "mms_weapons:phoenix_aqua_staff"
+        ]
+      }
+    },
+    {
+      "id": "terra",
+      "icon": "mrpg_lib:terra_stone",
+      "items": [
+        {
+          "item": "elemental_wizards_rpg:wand_clay"
+        },
+        {
+          "item": "mrpg_lib:terra_stone",
+          "count": 64
+        },
+        {
+          "item": "runes:small_rune_pouch"
+        },
+        {
+          "item": "wizards:wizard_robe_head",
+          "slot": "head"
+        },
+        {
+          "item": "wizards:wizard_robe_chest",
+          "slot": "chest"
+        },
+        {
+          "item": "wizards:wizard_robe_legs",
+          "slot": "legs"
+        },
+        {
+          "item": "wizards:wizard_robe_feet",
+          "slot": "feet"
+        }
+      ],
+      "book": {
+        "pool": "elemental_wizards_rpg:spell_book/terra",
+        "spells": [
+          "elemental_wizards_rpg:terra_stone_flesh"
+        ]
+      },
+      "tiers": [
+        "elemental_wizards_rpg:wand_terra",
+        "elemental_wizards_rpg:wand_netherite_terra",
+        "mms_weapons:ruby_terra_wand",
+        "mms_weapons:phoenix_terra_wand"
+      ],
+      "staff": {
+        "item": "elemental_wizards_rpg:staff_elemental",
+        "tiers": [
+          "elemental_wizards_rpg:staff_terra",
+          "elemental_wizards_rpg:staff_netherite_terra",
+          "mms_weapons:ruby_terra_staff",
+          "mms_weapons:phoenix_terra_staff"
+        ]
+      }
+    },
+    {
+      "id": "wind",
+      "icon": "mrpg_lib:storm_stone",
+      "items": [
+        {
+          "item": "elemental_wizards_rpg:wand_feather"
+        },
+        {
+          "item": "mrpg_lib:storm_stone",
+          "count": 64
+        },
+        {
+          "item": "runes:small_rune_pouch"
+        },
+        {
+          "item": "wizards:wizard_robe_head",
+          "slot": "head"
+        },
+        {
+          "item": "wizards:wizard_robe_chest",
+          "slot": "chest"
+        },
+        {
+          "item": "wizards:wizard_robe_legs",
+          "slot": "legs"
+        },
+        {
+          "item": "wizards:wizard_robe_feet",
+          "slot": "feet"
+        }
+      ],
+      "book": {
+        "pool": "elemental_wizards_rpg:spell_book/wind",
+        "spells": [
+          "elemental_wizards_rpg:wind_aeroblast"
+        ]
+      },
+      "tiers": [
+        "elemental_wizards_rpg:wand_wind",
+        "elemental_wizards_rpg:wand_netherite_wind",
+        "mms_weapons:ruby_wind_wand",
+        "mms_weapons:phoenix_wind_wand"
+      ],
+      "staff": {
+        "item": "elemental_wizards_rpg:staff_elemental",
+        "tiers": [
+          "elemental_wizards_rpg:staff_wind",
+          "elemental_wizards_rpg:staff_netherite_wind",
+          "mms_weapons:ruby_wind_staff",
+          "mms_weapons:phoenix_wind_staff"
+        ]
+      }
+    }
+  ]
+}

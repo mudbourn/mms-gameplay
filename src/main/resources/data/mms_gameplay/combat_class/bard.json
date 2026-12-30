@@ -1,0 +1,177 @@
+{
+  "order": 2,
+  "icon": "bards_rpg:wooden_lute",
+  "main_hand": [
+    "mms_gameplay:combat_gear/bard_weapons",
+    "mms_gameplay:combat_gear/twin_blades"
+  ],
+  "buffs": [
+    {
+      "attribute": "spell_power:arcane",
+      "amount": 0.05,
+      "operation": "add_multiplied_base"
+    },
+    {
+      "attribute": "spell_power:healing",
+      "amount": 0.05,
+      "operation": "add_multiplied_base"
+    },
+    {
+      "attribute": "ranged_weapon:damage",
+      "amount": 0.05,
+      "operation": "add_multiplied_base"
+    }
+  ],
+  "options": [
+    {
+      "id": "lute",
+      "icon": "bards_rpg:wooden_lute",
+      "items": [
+        {
+          "item": "bards_rpg:wooden_lute"
+        },
+        {
+          "item": "bards_rpg:entertainer_garb_head",
+          "slot": "head"
+        },
+        {
+          "item": "bards_rpg:entertainer_garb_chest",
+          "slot": "chest"
+        },
+        {
+          "item": "bards_rpg:entertainer_garb_legs",
+          "slot": "legs"
+        },
+        {
+          "item": "bards_rpg:entertainer_garb_feet",
+          "slot": "feet"
+        }
+      ],
+      "book": {
+        "pool": "bards_rpg:spell_book/bard",
+        "spells": [
+          "bards_rpg:magical_ballad"
+        ]
+      },
+      "tiers": [
+        "bards_rpg:diamond_lute",
+        "bards_rpg:netherite_lute",
+        "mms_weapons:ruby_lute",
+        "mms_weapons:phoenix_lute"
+      ]
+    },
+    {
+      "id": "lyre",
+      "icon": "bards_rpg:golden_lyre",
+      "items": [
+        {
+          "item": "bards_rpg:golden_lyre"
+        },
+        {
+          "item": "bards_rpg:entertainer_garb_head",
+          "slot": "head"
+        },
+        {
+          "item": "bards_rpg:entertainer_garb_chest",
+          "slot": "chest"
+        },
+        {
+          "item": "bards_rpg:entertainer_garb_legs",
+          "slot": "legs"
+        },
+        {
+          "item": "bards_rpg:entertainer_garb_feet",
+          "slot": "feet"
+        }
+      ],
+      "book": {
+        "pool": "bards_rpg:spell_book/bard",
+        "spells": [
+          "bards_rpg:magical_ballad"
+        ]
+      },
+      "tiers": [
+        "bards_rpg:diamond_lyre",
+        "bards_rpg:netherite_lyre",
+        "mms_weapons:ruby_lyre",
+        "mms_weapons:phoenix_lyre"
+      ]
+    },
+    {
+      "id": "rapier",
+      "icon": "bards_rpg:iron_rapier",
+      "items": [
+        {
+          "item": "bards_rpg:iron_rapier"
+        },
+        {
+          "item": "bards_rpg:entertainer_garb_head",
+          "slot": "head"
+        },
+        {
+          "item": "bards_rpg:entertainer_garb_chest",
+          "slot": "chest"
+        },
+        {
+          "item": "bards_rpg:entertainer_garb_legs",
+          "slot": "legs"
+        },
+        {
+          "item": "bards_rpg:entertainer_garb_feet",
+          "slot": "feet"
+        }
+      ],
+      "book": {
+        "pool": "bards_rpg:spell_book/bard",
+        "spells": [
+          "bards_rpg:magical_ballad"
+        ]
+      },
+      "tiers": [
+        "bards_rpg:diamond_rapier",
+        "bards_rpg:netherite_rapier",
+        "mms_weapons:ruby_rapier",
+        "mms_weapons:phoenix_rapier"
+      ]
+    },
+    {
+      "id": "harp_crossbow",
+      "icon": "bards_rpg:harp_crossbow",
+      "items": [
+        {
+          "item": "bards_rpg:harp_crossbow"
+        },
+        {
+          "item": "minecraft:arrow",
+          "count": 64
+        },
+        {
+          "item": "bards_rpg:entertainer_garb_head",
+          "slot": "head"
+        },
+        {
+          "item": "bards_rpg:entertainer_garb_chest",
+          "slot": "chest"
+        },
+        {
+          "item": "bards_rpg:entertainer_garb_legs",
+          "slot": "legs"
+        },
+        {
+          "item": "bards_rpg:entertainer_garb_feet",
+          "slot": "feet"
+        }
+      ],
+      "book": {
+        "pool": "bards_rpg:spell_book/bard",
+        "spells": [
+          "bards_rpg:magical_ballad"
+        ]
+      },
+      "tiers": [
+        "bards_rpg:diamond_harp_crossbow",
+        "bards_rpg:netherite_harp_crossbow"
+      ]
+    }
+  ]
+}

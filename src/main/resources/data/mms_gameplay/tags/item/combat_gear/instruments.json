@@ -1,0 +1,116 @@
+{
+  "values": [
+    {
+      "id": "bards_rpg:aeternium_lyre",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:aether_harp_crossbow",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:aether_lute",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:aether_lyre",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:diamond_harp_crossbow",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:diamond_lute",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:diamond_lyre",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:elder_guardian_harp_crossbow",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:elder_guardian_lyre",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:ender_dragon_lute",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:golden_lyre",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:harp_crossbow",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:netherite_harp_crossbow",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:netherite_lute",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:netherite_lyre",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:ruby_harp_crossbow",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:ruby_lute",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:unique_harp_crossbow_0",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:unique_harp_crossbow_1",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:unique_lute_0",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:unique_lute_1",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:unique_lyre_0",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:unique_lyre_1",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:wooden_lute",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_lute",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_lyre",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_lute",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_lyre",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "values": [
+    {
+      "id": "bards_rpg:diamond_rapier",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:diamond_sickle",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:diamond_longsword",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:diamond_katana",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:diamond_warhammer",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:diamond_battleaxe",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:diamond_halberd",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:diamond_broadsword",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:diamond_scythe",
+      "required": false
+    },
+    "minecraft:diamond_sword",
+    "minecraft:diamond_axe"
+  ]
+}

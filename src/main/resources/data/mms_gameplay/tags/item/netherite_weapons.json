@@ -1,0 +1,46 @@
+{
+  "values": [
+    {
+      "id": "bards_rpg:netherite_rapier",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:netherite_sickle",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:netherite_longsword",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:netherite_katana",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:netherite_warhammer",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:netherite_battleaxe",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:netherite_halberd",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:netherite_broadsword",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:netherite_scythe",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:netherite_morningstar",
+      "required": false
+    },
+    "minecraft:netherite_sword",
+    "minecraft:netherite_axe"
+  ]
+}

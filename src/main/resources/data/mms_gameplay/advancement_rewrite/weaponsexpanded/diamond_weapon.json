@@ -6,19 +6,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "weaponsexpanded:diamond_rapier",
-              "weaponsexpanded:diamond_sickle",
-              "weaponsexpanded:diamond_longsword",
-              "weaponsexpanded:diamond_katana",
-              "weaponsexpanded:diamond_warhammer",
-              "weaponsexpanded:diamond_battleaxe",
-              "weaponsexpanded:diamond_halberd",
-              "weaponsexpanded:diamond_broadsword",
-              "weaponsexpanded:diamond_scythe",
-              "minecraft:diamond_sword",
-              "minecraft:diamond_axe"
-            ]
+            "items": "#mms_gameplay:diamond_weapons"
           }
         ]
       }

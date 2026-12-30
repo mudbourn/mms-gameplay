@@ -1,0 +1,76 @@
+{
+  "values": [
+    {
+      "id": "mms_weapons:azurite_kite_shield",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:lunatic_kite_shield",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:magmatic_gel_kite_shield",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:obsidian_kite_shield",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_kite_shield",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_kite_shield",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:shadoline_kite_shield",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:shadow_kite_shield",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:sky_wood_kite_shield",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:stellar_stone_kite_shield",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:volucite_kite_shield",
+      "required": false
+    },
+    {
+      "id": "paladins:aeternium_kite_shield",
+      "required": false
+    },
+    {
+      "id": "paladins:aether_kite_shield",
+      "required": false
+    },
+    {
+      "id": "paladins:diamond_kite_shield",
+      "required": false
+    },
+    {
+      "id": "paladins:golden_kite_shield",
+      "required": false
+    },
+    {
+      "id": "paladins:iron_kite_shield",
+      "required": false
+    },
+    {
+      "id": "paladins:netherite_kite_shield",
+      "required": false
+    },
+    {
+      "id": "paladins:ruby_kite_shield",
+      "required": false
+    }
+  ]
+}

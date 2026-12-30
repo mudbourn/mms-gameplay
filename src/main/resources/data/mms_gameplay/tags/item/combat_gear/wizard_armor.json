@@ -1,0 +1,468 @@
+{
+  "values": [
+    {
+      "id": "elemental_wizards_rpg:dripstone_chest",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:dripstone_feet",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:dripstone_head",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:dripstone_legs",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:elemental_chest",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:elemental_feet",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:elemental_head",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:elemental_legs",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:hurricane_robe_chest",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:hurricane_robe_feet",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:hurricane_robe_head",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:hurricane_robe_legs",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:kelp_chest",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:kelp_feet",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:kelp_head",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:kelp_legs",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:mountain_robe_chest",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:mountain_robe_feet",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:mountain_robe_head",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:mountain_robe_legs",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:netherite_dripstone_chest",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:netherite_dripstone_feet",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:netherite_dripstone_head",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:netherite_dripstone_legs",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:netherite_kelp_chest",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:netherite_kelp_feet",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:netherite_kelp_head",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:netherite_kelp_legs",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:netherite_wind_chest",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:netherite_wind_feet",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:netherite_wind_head",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:netherite_wind_legs",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:ocean_robe_chest",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:ocean_robe_feet",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:ocean_robe_head",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:ocean_robe_legs",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:wind_chest",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:wind_feet",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:wind_head",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:wind_legs",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_aqua_robe_chest",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_aqua_robe_feet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_aqua_robe_head",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_aqua_robe_legs",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_arcane_robe_chest",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_arcane_robe_feet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_arcane_robe_head",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_arcane_robe_legs",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_fire_robe_chest",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_fire_robe_feet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_fire_robe_head",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_fire_robe_legs",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_frost_robe_chest",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_frost_robe_feet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_frost_robe_head",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_frost_robe_legs",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_terra_robe_chest",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_terra_robe_feet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_terra_robe_head",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_terra_robe_legs",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_wind_robe_chest",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_wind_robe_feet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_wind_robe_head",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_wind_robe_legs",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_aqua_robe_chest",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_aqua_robe_feet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_aqua_robe_head",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_aqua_robe_legs",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_arcane_robe_chest",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_arcane_robe_feet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_arcane_robe_head",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_arcane_robe_legs",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_fire_robe_chest",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_fire_robe_feet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_fire_robe_head",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_fire_robe_legs",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_frost_robe_chest",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_frost_robe_feet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_frost_robe_head",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_frost_robe_legs",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_terra_robe_chest",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_terra_robe_feet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_terra_robe_head",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_terra_robe_legs",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_wind_robe_chest",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_wind_robe_feet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_wind_robe_head",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_wind_robe_legs",
+      "required": false
+    },
+    {
+      "id": "wizards:arcane_robe_chest",
+      "required": false
+    },
+    {
+      "id": "wizards:arcane_robe_feet",
+      "required": false
+    },
+    {
+      "id": "wizards:arcane_robe_head",
+      "required": false
+    },
+    {
+      "id": "wizards:arcane_robe_legs",
+      "required": false
+    },
+    {
+      "id": "wizards:fire_robe_chest",
+      "required": false
+    },
+    {
+      "id": "wizards:fire_robe_feet",
+      "required": false
+    },
+    {
+      "id": "wizards:fire_robe_head",
+      "required": false
+    },
+    {
+      "id": "wizards:fire_robe_legs",
+      "required": false
+    },
+    {
+      "id": "wizards:frost_robe_chest",
+      "required": false
+    },
+    {
+      "id": "wizards:frost_robe_feet",
+      "required": false
+    },
+    {
+      "id": "wizards:frost_robe_head",
+      "required": false
+    },
+    {
+      "id": "wizards:frost_robe_legs",
+      "required": false
+    },
+    {
+      "id": "wizards:netherite_arcane_robe_chest",
+      "required": false
+    },
+    {
+      "id": "wizards:netherite_arcane_robe_feet",
+      "required": false
+    },
+    {
+      "id": "wizards:netherite_arcane_robe_head",
+      "required": false
+    },
+    {
+      "id": "wizards:netherite_arcane_robe_legs",
+      "required": false
+    },
+    {
+      "id": "wizards:netherite_fire_robe_chest",
+      "required": false
+    },
+    {
+      "id": "wizards:netherite_fire_robe_feet",
+      "required": false
+    },
+    {
+      "id": "wizards:netherite_fire_robe_head",
+      "required": false
+    },
+    {
+      "id": "wizards:netherite_fire_robe_legs",
+      "required": false
+    },
+    {
+      "id": "wizards:netherite_frost_robe_chest",
+      "required": false
+    },
+    {
+      "id": "wizards:netherite_frost_robe_feet",
+      "required": false
+    },
+    {
+      "id": "wizards:netherite_frost_robe_head",
+      "required": false
+    },
+    {
+      "id": "wizards:netherite_frost_robe_legs",
+      "required": false
+    },
+    {
+      "id": "wizards:wizard_robe_chest",
+      "required": false
+    },
+    {
+      "id": "wizards:wizard_robe_feet",
+      "required": false
+    },
+    {
+      "id": "wizards:wizard_robe_head",
+      "required": false
+    },
+    {
+      "id": "wizards:wizard_robe_legs",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "values": [
+    {
+      "id": "mms_weapons:phoenix_templar_armor_chest",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_templar_armor_feet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_templar_armor_head",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_templar_armor_legs",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_templar_armor_chest",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_templar_armor_feet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_templar_armor_head",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_templar_armor_legs",
+      "required": false
+    },
+    {
+      "id": "paladins:crusader_armor_chest",
+      "required": false
+    },
+    {
+      "id": "paladins:crusader_armor_feet",
+      "required": false
+    },
+    {
+      "id": "paladins:crusader_armor_head",
+      "required": false
+    },
+    {
+      "id": "paladins:crusader_armor_legs",
+      "required": false
+    },
+    {
+      "id": "paladins:netherite_crusader_armor_chest",
+      "required": false
+    },
+    {
+      "id": "paladins:netherite_crusader_armor_feet",
+      "required": false
+    },
+    {
+      "id": "paladins:netherite_crusader_armor_head",
+      "required": false
+    },
+    {
+      "id": "paladins:netherite_crusader_armor_legs",
+      "required": false
+    },
+    {
+      "id": "paladins:paladin_armor_chest",
+      "required": false
+    },
+    {
+      "id": "paladins:paladin_armor_feet",
+      "required": false
+    },
+    {
+      "id": "paladins:paladin_armor_head",
+      "required": false
+    },
+    {
+      "id": "paladins:paladin_armor_legs",
+      "required": false
+    }
+  ]
+}

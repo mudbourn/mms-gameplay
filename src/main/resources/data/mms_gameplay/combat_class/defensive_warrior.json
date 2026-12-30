@@ -1,0 +1,132 @@
+{
+  "order": 1,
+  "icon": "expanded_weaponry:iron_shield",
+  "main_hand": [
+    "mms_gameplay:combat_gear/one_handed_weapons"
+  ],
+  "off_hand": [
+    "mms_gameplay:combat_gear/shields"
+  ],
+  "buffs": [
+    {
+      "attribute": "minecraft:armor",
+      "amount": 2.0,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "minecraft:knockback_resistance",
+      "amount": 0.1,
+      "operation": "add_value"
+    }
+  ],
+  "options": [
+    {
+      "id": "warhammer",
+      "icon": "weaponsexpanded:copper_warhammer",
+      "items": [
+        {
+          "item": "weaponsexpanded:copper_warhammer"
+        },
+        {
+          "item": "expanded_weaponry:copper_shield",
+          "slot": "offhand"
+        },
+        {
+          "item": "minecraft:copper_helmet",
+          "slot": "head"
+        },
+        {
+          "item": "minecraft:copper_chestplate",
+          "slot": "chest"
+        },
+        {
+          "item": "minecraft:copper_leggings",
+          "slot": "legs"
+        },
+        {
+          "item": "minecraft:copper_boots",
+          "slot": "feet"
+        }
+      ],
+      "tiers": [
+        "weaponsexpanded:iron_warhammer",
+        "weaponsexpanded:diamond_warhammer",
+        "weaponsexpanded:netherite_warhammer",
+        "mms_weapons:ruby_warhammer",
+        "mms_weapons:phoenix_warhammer"
+      ]
+    },
+    {
+      "id": "sickle",
+      "icon": "weaponsexpanded:copper_sickle",
+      "items": [
+        {
+          "item": "weaponsexpanded:copper_sickle"
+        },
+        {
+          "item": "expanded_weaponry:copper_shield",
+          "slot": "offhand"
+        },
+        {
+          "item": "minecraft:copper_helmet",
+          "slot": "head"
+        },
+        {
+          "item": "minecraft:copper_chestplate",
+          "slot": "chest"
+        },
+        {
+          "item": "minecraft:copper_leggings",
+          "slot": "legs"
+        },
+        {
+          "item": "minecraft:copper_boots",
+          "slot": "feet"
+        }
+      ],
+      "tiers": [
+        "weaponsexpanded:iron_sickle",
+        "weaponsexpanded:diamond_sickle",
+        "weaponsexpanded:netherite_sickle",
+        "mms_weapons:ruby_sickle",
+        "mms_weapons:phoenix_sickle"
+      ]
+    },
+    {
+      "id": "club",
+      "icon": "basicweapons:copper_club",
+      "items": [
+        {
+          "item": "basicweapons:copper_club"
+        },
+        {
+          "item": "expanded_weaponry:copper_shield",
+          "slot": "offhand"
+        },
+        {
+          "item": "minecraft:copper_helmet",
+          "slot": "head"
+        },
+        {
+          "item": "minecraft:copper_chestplate",
+          "slot": "chest"
+        },
+        {
+          "item": "minecraft:copper_leggings",
+          "slot": "legs"
+        },
+        {
+          "item": "minecraft:copper_boots",
+          "slot": "feet"
+        }
+      ],
+      "tiers": [
+        "basicweapons:iron_club",
+        "basicweapons:diamond_club",
+        "basicweapons:netherite_club",
+        "mms_weapons:ruby_warhammer",
+        "mms_weapons:phoenix_warhammer"
+      ]
+    }
+  ]
+}

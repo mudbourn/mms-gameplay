@@ -1,0 +1,163 @@
+{
+  "order": 4,
+  "icon": "expanded_weaponry:iron_hammer",
+  "main_hand": [
+    "mms_gameplay:combat_gear/paladin_weapons",
+    "mms_gameplay:combat_gear/twin_blades"
+  ],
+  "buffs": [
+    {
+      "attribute": "spell_power:healing",
+      "amount": 2.0,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "minecraft:armor",
+      "amount": 1.0,
+      "operation": "add_value"
+    }
+  ],
+  "options": [
+    {
+      "id": "hammer",
+      "icon": "expanded_weaponry:iron_hammer",
+      "items": [
+        {
+          "item": "expanded_weaponry:iron_hammer"
+        },
+        {
+          "item": "paladins:iron_kite_shield",
+          "slot": "offhand"
+        },
+        {
+          "item": "runes:healing_stone",
+          "count": 64
+        },
+        {
+          "item": "runes:small_rune_pouch"
+        },
+        {
+          "item": "paladins:paladin_armor_head",
+          "slot": "head"
+        },
+        {
+          "item": "paladins:paladin_armor_chest",
+          "slot": "chest"
+        },
+        {
+          "item": "paladins:paladin_armor_legs",
+          "slot": "legs"
+        },
+        {
+          "item": "paladins:paladin_armor_feet",
+          "slot": "feet"
+        }
+      ],
+      "book": {
+        "pool": "paladins:spell_book/paladin",
+        "spells": [
+          "paladins:flash_heal"
+        ]
+      },
+      "tiers": [
+        "expanded_weaponry:netherite_hammer",
+        "mms_weapons:phoenix_hammer",
+        "paladins:netherite_kite_shield",
+        "mms_weapons:phoenix_kite_shield"
+      ]
+    },
+    {
+      "id": "morningstar",
+      "icon": "weaponsexpanded:iron_morningstar",
+      "items": [
+        {
+          "item": "weaponsexpanded:iron_morningstar"
+        },
+        {
+          "item": "paladins:iron_kite_shield",
+          "slot": "offhand"
+        },
+        {
+          "item": "runes:healing_stone",
+          "count": 64
+        },
+        {
+          "item": "runes:small_rune_pouch"
+        },
+        {
+          "item": "paladins:paladin_armor_head",
+          "slot": "head"
+        },
+        {
+          "item": "paladins:paladin_armor_chest",
+          "slot": "chest"
+        },
+        {
+          "item": "paladins:paladin_armor_legs",
+          "slot": "legs"
+        },
+        {
+          "item": "paladins:paladin_armor_feet",
+          "slot": "feet"
+        }
+      ],
+      "book": {
+        "pool": "paladins:spell_book/paladin",
+        "spells": [
+          "paladins:flash_heal"
+        ]
+      },
+      "tiers": [
+        "weaponsexpanded:netherite_morningstar",
+        "mms_weapons:phoenix_morningstar",
+        "paladins:netherite_kite_shield",
+        "mms_weapons:phoenix_kite_shield"
+      ]
+    },
+    {
+      "id": "twin_blade",
+      "icon": "expanded_weaponry:copper_twin_blade_sword",
+      "items": [
+        {
+          "item": "expanded_weaponry:copper_twin_blade_sword"
+        },
+        {
+          "item": "runes:healing_stone",
+          "count": 64
+        },
+        {
+          "item": "runes:small_rune_pouch"
+        },
+        {
+          "item": "paladins:paladin_armor_head",
+          "slot": "head"
+        },
+        {
+          "item": "paladins:paladin_armor_chest",
+          "slot": "chest"
+        },
+        {
+          "item": "paladins:paladin_armor_legs",
+          "slot": "legs"
+        },
+        {
+          "item": "paladins:paladin_armor_feet",
+          "slot": "feet"
+        }
+      ],
+      "book": {
+        "pool": "paladins:spell_book/paladin",
+        "spells": [
+          "paladins:flash_heal"
+        ]
+      },
+      "tiers": [
+        "expanded_weaponry:iron_twin_blade_sword",
+        "expanded_weaponry:diamond_twin_blade_sword",
+        "expanded_weaponry:netherite_twin_blade_sword",
+        "mms_weapons:ruby_twin_blade_sword",
+        "mms_weapons:phoenix_twin_blade_sword"
+      ]
+    }
+  ]
+}

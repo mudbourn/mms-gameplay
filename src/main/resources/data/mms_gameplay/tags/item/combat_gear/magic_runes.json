@@ -1,0 +1,36 @@
+{
+  "values": [
+    {
+      "id": "runes:arcane_stone",
+      "required": false
+    },
+    {
+      "id": "runes:fire_stone",
+      "required": false
+    },
+    {
+      "id": "runes:frost_stone",
+      "required": false
+    },
+    {
+      "id": "runes:lightning_stone",
+      "required": false
+    },
+    {
+      "id": "runes:soul_stone",
+      "required": false
+    },
+    {
+      "id": "mrpg_lib:aqua_stone",
+      "required": false
+    },
+    {
+      "id": "mrpg_lib:storm_stone",
+      "required": false
+    },
+    {
+      "id": "mrpg_lib:terra_stone",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "values": [
+    {
+      "id": "bards_rpg:entertainer_garb_chest",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:entertainer_garb_feet",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:entertainer_garb_head",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:entertainer_garb_legs",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:netherite_troubadour_garb_chest",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:netherite_troubadour_garb_feet",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:netherite_troubadour_garb_head",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:netherite_troubadour_garb_legs",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:storyteller_garb_chest",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:storyteller_garb_feet",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:storyteller_garb_head",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:storyteller_garb_legs",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:troubadour_garb_chest",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:troubadour_garb_feet",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:troubadour_garb_head",
+      "required": false
+    },
+    {
+      "id": "bards_rpg:troubadour_garb_legs",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_troubadour_garb_chest",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_troubadour_garb_feet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_troubadour_garb_head",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_troubadour_garb_legs",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_troubadour_garb_chest",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_troubadour_garb_feet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_troubadour_garb_head",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_troubadour_garb_legs",
+      "required": false
+    }
+  ]
+}

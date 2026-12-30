@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "spell_engine:spell_book",
+      "required": false
+    },
+    {
+      "id": "spell_engine:spell_scroll",
+      "required": false
+    }
+  ]
+}

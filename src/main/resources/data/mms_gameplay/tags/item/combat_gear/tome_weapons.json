@@ -1,0 +1,140 @@
+{
+  "values": [
+    {
+      "id": "alexscaves:desolate_dagger",
+      "required": false
+    },
+    {
+      "id": "basicweapons:bronze_dagger",
+      "required": false
+    },
+    {
+      "id": "basicweapons:copper_dagger",
+      "required": false
+    },
+    {
+      "id": "basicweapons:diamond_dagger",
+      "required": false
+    },
+    {
+      "id": "basicweapons:golden_dagger",
+      "required": false
+    },
+    {
+      "id": "basicweapons:iron_dagger",
+      "required": false
+    },
+    {
+      "id": "basicweapons:netherite_dagger",
+      "required": false
+    },
+    {
+      "id": "basicweapons:stone_dagger",
+      "required": false
+    },
+    {
+      "id": "basicweapons:tin_dagger",
+      "required": false
+    },
+    {
+      "id": "basicweapons:wooden_dagger",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:fang_dagger",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:netherite_dagger",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:azurite_sickle",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:lunatic_sickle",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:magmatic_gel_sickle",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:obsidian_sickle",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_sickle",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_warhammer",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_sickle",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:shadoline_sickle",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:shadow_sickle",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:sky_wood_sickle",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:stellar_stone_sickle",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:volucite_sickle",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:copper_sickle",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:diamond_sickle",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:golden_sickle",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:iron_sickle",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:iron_warhammer",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:netherite_sickle",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:netherite_warhammer",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:ritual_dagger",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:stone_sickle",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:wooden_sickle",
+      "required": false
+    }
+  ]
+}

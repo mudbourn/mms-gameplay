@@ -1,0 +1,113 @@
+{
+  "order": 0,
+  "icon": "basicweapons:iron_glaive",
+  "main_hand": [
+    "mms_gameplay:combat_gear/two_handed_weapons",
+    "mms_gameplay:combat_gear/twin_blades"
+  ],
+  "buffs": [
+    {
+      "attribute": "minecraft:attack_damage",
+      "amount": 0.05,
+      "operation": "add_multiplied_base"
+    }
+  ],
+  "options": [
+    {
+      "id": "glaive",
+      "icon": "basicweapons:copper_glaive",
+      "items": [
+        {
+          "item": "basicweapons:copper_glaive"
+        },
+        {
+          "item": "minecraft:copper_helmet",
+          "slot": "head"
+        },
+        {
+          "item": "minecraft:copper_chestplate",
+          "slot": "chest"
+        },
+        {
+          "item": "minecraft:copper_leggings",
+          "slot": "legs"
+        },
+        {
+          "item": "minecraft:copper_boots",
+          "slot": "feet"
+        }
+      ],
+      "tiers": [
+        "basicweapons:iron_glaive",
+        "basicweapons:diamond_glaive",
+        "basicweapons:netherite_glaive"
+      ]
+    },
+    {
+      "id": "battleaxe",
+      "icon": "weaponsexpanded:copper_battleaxe",
+      "items": [
+        {
+          "item": "weaponsexpanded:copper_battleaxe"
+        },
+        {
+          "item": "minecraft:copper_helmet",
+          "slot": "head"
+        },
+        {
+          "item": "minecraft:copper_chestplate",
+          "slot": "chest"
+        },
+        {
+          "item": "minecraft:copper_leggings",
+          "slot": "legs"
+        },
+        {
+          "item": "minecraft:copper_boots",
+          "slot": "feet"
+        }
+      ],
+      "tiers": [
+        "weaponsexpanded:iron_battleaxe",
+        "weaponsexpanded:diamond_battleaxe",
+        "weaponsexpanded:netherite_battleaxe",
+        "mms_weapons:ruby_battleaxe",
+        "mms_weapons:phoenix_battleaxe",
+        "mms_weapons:heavy_battleaxe"
+      ]
+    },
+    {
+      "id": "halberd",
+      "icon": "weaponsexpanded:copper_halberd",
+      "items": [
+        {
+          "item": "weaponsexpanded:copper_halberd"
+        },
+        {
+          "item": "minecraft:copper_helmet",
+          "slot": "head"
+        },
+        {
+          "item": "minecraft:copper_chestplate",
+          "slot": "chest"
+        },
+        {
+          "item": "minecraft:copper_leggings",
+          "slot": "legs"
+        },
+        {
+          "item": "minecraft:copper_boots",
+          "slot": "feet"
+        }
+      ],
+      "tiers": [
+        "weaponsexpanded:iron_halberd",
+        "weaponsexpanded:diamond_halberd",
+        "weaponsexpanded:netherite_halberd",
+        "mms_weapons:ruby_halberd",
+        "mms_weapons:phoenix_halberd",
+        "mms_weapons:heavy_halberd"
+      ]
+    }
+  ]
+}

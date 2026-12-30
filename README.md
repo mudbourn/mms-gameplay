@@ -72,6 +72,14 @@ features.
   or show a notice unless the `limited_crafting` game rule is on.
 - Advancements: six tabs in place of one or more per mod. Goals the player
   cannot reach yet stay hidden until they open the way.
+- Combat classes: a new player picks offensive warrior, defensive warrior, bard,
+  priest, paladin or wizard, then a weapon or school. Priests and
+  wizards also choose a wand or a staff. The pick gives a starter
+  kit once and a small buff while fighting the way the class fights. It is
+  separate from the Origins profession. `/combatclass` shows the pick and the
+  gear to work towards, and operators clear it with `/combatclass reset`.
+- Class labels: weapons, armor, shields, runes, pouches, spell books and scrolls
+  name the classes that use them in their tooltip.
 - Stonecutters: standing on one hurts, except for villagers. Many more blocks
   can be cut.
 - Recipes: craftable chainmail armor, iron chains from nuggets, and a few

@@ -1,0 +1,740 @@
+{
+  "values": [
+    {
+      "id": "aerialhell:absolute_zero_sword",
+      "required": false
+    },
+    {
+      "id": "aerialhell:antidote_sword",
+      "required": false
+    },
+    {
+      "id": "aerialhell:arsonist_axe",
+      "required": false
+    },
+    {
+      "id": "aerialhell:arsonist_sword",
+      "required": false
+    },
+    {
+      "id": "aerialhell:axe_of_light",
+      "required": false
+    },
+    {
+      "id": "aerialhell:azurite_axe",
+      "required": false
+    },
+    {
+      "id": "aerialhell:azurite_sword",
+      "required": false
+    },
+    {
+      "id": "aerialhell:berserk_axe",
+      "required": false
+    },
+    {
+      "id": "aerialhell:cursed_axe",
+      "required": false
+    },
+    {
+      "id": "aerialhell:cursed_sword",
+      "required": false
+    },
+    {
+      "id": "aerialhell:disloyal_sword",
+      "required": false
+    },
+    {
+      "id": "aerialhell:forgotten_battle_trident",
+      "required": false
+    },
+    {
+      "id": "aerialhell:glass_canon_sword",
+      "required": false
+    },
+    {
+      "id": "aerialhell:glouton_sword",
+      "required": false
+    },
+    {
+      "id": "aerialhell:god_sword",
+      "required": false
+    },
+    {
+      "id": "aerialhell:health_boost_sword",
+      "required": false
+    },
+    {
+      "id": "aerialhell:heavy_axe",
+      "required": false
+    },
+    {
+      "id": "aerialhell:heavy_sword",
+      "required": false
+    },
+    {
+      "id": "aerialhell:lunatic_axe",
+      "required": false
+    },
+    {
+      "id": "aerialhell:lunatic_sword",
+      "required": false
+    },
+    {
+      "id": "aerialhell:magmatic_gel_axe",
+      "required": false
+    },
+    {
+      "id": "aerialhell:magmatic_gel_sword",
+      "required": false
+    },
+    {
+      "id": "aerialhell:netherian_king_sword",
+      "required": false
+    },
+    {
+      "id": "aerialhell:ninja_master_sword",
+      "required": false
+    },
+    {
+      "id": "aerialhell:ninja_sword",
+      "required": false
+    },
+    {
+      "id": "aerialhell:obsidian_axe",
+      "required": false
+    },
+    {
+      "id": "aerialhell:obsidian_sword",
+      "required": false
+    },
+    {
+      "id": "aerialhell:random_sword",
+      "required": false
+    },
+    {
+      "id": "aerialhell:ruby_axe",
+      "required": false
+    },
+    {
+      "id": "aerialhell:ruby_sword",
+      "required": false
+    },
+    {
+      "id": "aerialhell:sky_wood_axe",
+      "required": false
+    },
+    {
+      "id": "aerialhell:sky_wood_sword",
+      "required": false
+    },
+    {
+      "id": "aerialhell:stellar_stone_axe",
+      "required": false
+    },
+    {
+      "id": "aerialhell:stellar_stone_sword",
+      "required": false
+    },
+    {
+      "id": "aerialhell:sword_of_light",
+      "required": false
+    },
+    {
+      "id": "aerialhell:volucite_axe",
+      "required": false
+    },
+    {
+      "id": "aerialhell:volucite_sword",
+      "required": false
+    },
+    {
+      "id": "alexscaves:desolate_dagger",
+      "required": false
+    },
+    {
+      "id": "alexscaves:ortholance",
+      "required": false
+    },
+    {
+      "id": "alexscaves:sharpened_candy_cane",
+      "required": false
+    },
+    {
+      "id": "basicweapons:bronze_club",
+      "required": false
+    },
+    {
+      "id": "basicweapons:bronze_dagger",
+      "required": false
+    },
+    {
+      "id": "basicweapons:copper_club",
+      "required": false
+    },
+    {
+      "id": "basicweapons:copper_dagger",
+      "required": false
+    },
+    {
+      "id": "basicweapons:diamond_club",
+      "required": false
+    },
+    {
+      "id": "basicweapons:diamond_dagger",
+      "required": false
+    },
+    {
+      "id": "basicweapons:golden_club",
+      "required": false
+    },
+    {
+      "id": "basicweapons:golden_dagger",
+      "required": false
+    },
+    {
+      "id": "basicweapons:iron_club",
+      "required": false
+    },
+    {
+      "id": "basicweapons:iron_dagger",
+      "required": false
+    },
+    {
+      "id": "basicweapons:netherite_club",
+      "required": false
+    },
+    {
+      "id": "basicweapons:netherite_dagger",
+      "required": false
+    },
+    {
+      "id": "basicweapons:stone_club",
+      "required": false
+    },
+    {
+      "id": "basicweapons:stone_dagger",
+      "required": false
+    },
+    {
+      "id": "basicweapons:tin_club",
+      "required": false
+    },
+    {
+      "id": "basicweapons:tin_dagger",
+      "required": false
+    },
+    {
+      "id": "basicweapons:wooden_club",
+      "required": false
+    },
+    {
+      "id": "basicweapons:wooden_dagger",
+      "required": false
+    },
+    {
+      "id": "bountiful-fish:driftwood_axe",
+      "required": false
+    },
+    {
+      "id": "bountiful-fish:driftwood_sword",
+      "required": false
+    },
+    {
+      "id": "bountiful-fish:elder_trident",
+      "required": false
+    },
+    {
+      "id": "enderscape:dagger",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:copper_dagger",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:diamond_dagger",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:golden_dagger",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:iron_dagger",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:netherite_dagger",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:stone_dagger",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:wooden_dagger",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:fang_dagger",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:fire_pitchfork",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:hellfire_pitchfork",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:netherite_dagger",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:silver_sword",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:tomahawk",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:copper_knife",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:diamond_knife",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:flint_knife",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:golden_knife",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:iron_knife",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:netherite_knife",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:skillet",
+      "required": false
+    },
+    {
+      "id": "kobolds:kobold_iron_axe",
+      "required": false
+    },
+    {
+      "id": "kobolds:kobold_iron_sword",
+      "required": false
+    },
+    "minecraft:copper_axe",
+    "minecraft:copper_sword",
+    "minecraft:diamond_axe",
+    "minecraft:diamond_sword",
+    "minecraft:golden_axe",
+    "minecraft:golden_sword",
+    "minecraft:iron_axe",
+    "minecraft:iron_sword",
+    "minecraft:mace",
+    "minecraft:netherite_axe",
+    "minecraft:netherite_sword",
+    "minecraft:stone_axe",
+    "minecraft:stone_sword",
+    "minecraft:trident",
+    "minecraft:wooden_axe",
+    "minecraft:wooden_sword",
+    {
+      "id": "mms_arsenal:bloodletter",
+      "required": false
+    },
+    {
+      "id": "mms_arsenal:edge_of_existence",
+      "required": false
+    },
+    {
+      "id": "mms_arsenal:murasama",
+      "required": false
+    },
+    {
+      "id": "mms_arsenal:originium_katana",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:azurite_hatchet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:azurite_longsword",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:azurite_sickle",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:azurite_warhammer",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_longsword",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:lunatic_hatchet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:lunatic_longsword",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:lunatic_sickle",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:lunatic_warhammer",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:magmatic_gel_hatchet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:magmatic_gel_longsword",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:magmatic_gel_sickle",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:magmatic_gel_warhammer",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:obsidian_hatchet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:obsidian_longsword",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:obsidian_sickle",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:obsidian_warhammer",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_hatchet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_longsword",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_sickle",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_warhammer",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_hatchet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_longsword",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_sickle",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_warhammer",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:shadoline_hatchet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:shadoline_longsword",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:shadoline_sickle",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:shadoline_warhammer",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:shadow_axe",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:shadow_hatchet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:shadow_longsword",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:shadow_sickle",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:shadow_sword",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:shadow_warhammer",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:sky_wood_hatchet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:sky_wood_longsword",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:sky_wood_sickle",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:sky_wood_warhammer",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:stellar_stone_hatchet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:stellar_stone_longsword",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:stellar_stone_sickle",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:stellar_stone_warhammer",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:volucite_hatchet",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:volucite_longsword",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:volucite_sickle",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:volucite_warhammer",
+      "required": false
+    },
+    {
+      "id": "moredelight:stone_knife",
+      "required": false
+    },
+    {
+      "id": "moredelight:wooden_knife",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:endersoul_hand",
+      "required": false
+    },
+    {
+      "id": "nekomasfixed:wildfire_trident",
+      "required": false
+    },
+    {
+      "id": "undergroundworlds:axe_of_regrowth",
+      "required": false
+    },
+    {
+      "id": "undergroundworlds:blade_of_the_jungle",
+      "required": false
+    },
+    {
+      "id": "undergroundworlds:freezing_axe",
+      "required": false
+    },
+    {
+      "id": "undergroundworlds:freezing_sword",
+      "required": false
+    },
+    {
+      "id": "undergroundworlds:temple_axe",
+      "required": false
+    },
+    {
+      "id": "undergroundworlds:temple_sword",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:copper_broadsword",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:copper_hatchet",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:copper_longsword",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:copper_sickle",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:copper_warhammer",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:diamond_broadsword",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:diamond_hatchet",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:diamond_longsword",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:diamond_sickle",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:diamond_warhammer",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:golden_broadsword",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:golden_hatchet",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:golden_longsword",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:golden_sickle",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:golden_warhammer",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:iron_broadsword",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:iron_hatchet",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:iron_longsword",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:iron_sickle",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:iron_warhammer",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:netherite_broadsword",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:netherite_hatchet",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:netherite_longsword",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:netherite_sickle",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:netherite_warhammer",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:stone_broadsword",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:stone_hatchet",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:stone_longsword",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:stone_sickle",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:stone_warhammer",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:wooden_broadsword",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:wooden_hatchet",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:wooden_longsword",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:wooden_sickle",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:wooden_warhammer",
+      "required": false
+    }
+  ]
+}

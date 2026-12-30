@@ -1,0 +1,71 @@
+{
+  "order": 3,
+  "icon": "paladins:acolyte_wand",
+  "main_hand": [
+    "mms_gameplay:combat_gear/holy_weapons",
+    "mms_gameplay:combat_gear/twin_blades"
+  ],
+  "buffs": [
+    {
+      "attribute": "spell_power:healing",
+      "amount": 0.05,
+      "operation": "add_multiplied_base"
+    }
+  ],
+  "options": [
+    {
+      "id": "holy",
+      "icon": "paladins:acolyte_wand",
+      "items": [
+        {
+          "item": "paladins:acolyte_wand"
+        },
+        {
+          "item": "runes:healing_stone",
+          "count": 64
+        },
+        {
+          "item": "runes:small_rune_pouch"
+        },
+        {
+          "item": "paladins:priest_robe_head",
+          "slot": "head"
+        },
+        {
+          "item": "paladins:priest_robe_chest",
+          "slot": "chest"
+        },
+        {
+          "item": "paladins:priest_robe_legs",
+          "slot": "legs"
+        },
+        {
+          "item": "paladins:priest_robe_feet",
+          "slot": "feet"
+        }
+      ],
+      "book": {
+        "pool": "paladins:spell_book/priest",
+        "spells": [
+          "paladins:holy_beam"
+        ]
+      },
+      "tiers": [
+        "paladins:holy_wand",
+        "paladins:diamond_holy_wand",
+        "paladins:netherite_holy_wand",
+        "mms_weapons:ruby_holy_wand",
+        "mms_weapons:phoenix_holy_wand"
+      ],
+      "staff": {
+        "item": "paladins:holy_staff",
+        "tiers": [
+          "paladins:diamond_holy_staff",
+          "paladins:netherite_holy_staff",
+          "mms_weapons:ruby_holy_staff",
+          "mms_weapons:phoenix_holy_staff"
+        ]
+      }
+    }
+  ]
+}

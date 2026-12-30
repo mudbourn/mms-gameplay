@@ -1,0 +1,268 @@
+{
+  "values": [
+    {
+      "id": "alexscaves:sea_staff",
+      "required": false
+    },
+    {
+      "id": "alexscaves:sugar_staff",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:staff_aeternium_wind",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:staff_aether",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:staff_aqua",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:staff_crystal_aqua",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:staff_elemental",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:staff_netherite_aqua",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:staff_netherite_terra",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:staff_netherite_wind",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:staff_ruby_terra",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:staff_terra",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:staff_wind",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:unique_staff_1",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:wand_aqua",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:wand_clay",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:wand_feather",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:wand_kelp",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:wand_netherite_aqua",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:wand_netherite_terra",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:wand_netherite_wind",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:wand_terra",
+      "required": false
+    },
+    {
+      "id": "elemental_wizards_rpg:wand_wind",
+      "required": false
+    },
+    {
+      "id": "frostiful:frost_wand",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_aqua_staff",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_aqua_wand",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_arcane_staff",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_arcane_wand",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_fire_staff",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_fire_wand",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_frost_staff",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_frost_wand",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_terra_staff",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_terra_wand",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_wind_staff",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_wind_wand",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_aqua_staff",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_aqua_wand",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_arcane_staff",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_arcane_wand",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_fire_staff",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_fire_wand",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_frost_staff",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_frost_wand",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_terra_staff",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_terra_wand",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_wind_staff",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_wind_wand",
+      "required": false
+    },
+    {
+      "id": "wizards:aether_wizard_staff",
+      "required": false
+    },
+    {
+      "id": "wizards:staff_arcane",
+      "required": false
+    },
+    {
+      "id": "wizards:staff_crystal_arcane",
+      "required": false
+    },
+    {
+      "id": "wizards:staff_fire",
+      "required": false
+    },
+    {
+      "id": "wizards:staff_frost",
+      "required": false
+    },
+    {
+      "id": "wizards:staff_netherite_arcane",
+      "required": false
+    },
+    {
+      "id": "wizards:staff_netherite_fire",
+      "required": false
+    },
+    {
+      "id": "wizards:staff_netherite_frost",
+      "required": false
+    },
+    {
+      "id": "wizards:staff_ruby_fire",
+      "required": false
+    },
+    {
+      "id": "wizards:staff_smaragdant_frost",
+      "required": false
+    },
+    {
+      "id": "wizards:staff_wizard",
+      "required": false
+    },
+    {
+      "id": "wizards:wand_arcane",
+      "required": false
+    },
+    {
+      "id": "wizards:wand_fire",
+      "required": false
+    },
+    {
+      "id": "wizards:wand_frost",
+      "required": false
+    },
+    {
+      "id": "wizards:wand_netherite_arcane",
+      "required": false
+    },
+    {
+      "id": "wizards:wand_netherite_fire",
+      "required": false
+    },
+    {
+      "id": "wizards:wand_netherite_frost",
+      "required": false
+    },
+    {
+      "id": "wizards:wand_novice",
+      "required": false
+    }
+  ]
+}

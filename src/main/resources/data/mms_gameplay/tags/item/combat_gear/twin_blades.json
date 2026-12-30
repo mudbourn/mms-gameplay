@@ -1,0 +1,76 @@
+{
+  "values": [
+    {
+      "id": "expanded_weaponry:copper_twin_blade_sword",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:diamond_twin_blade_sword",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:golden_twin_blade_sword",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:iron_twin_blade_sword",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:netherite_twin_blade_sword",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:stone_twin_blade_sword",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:wooden_twin_blade_sword",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:azurite_twin_blade_sword",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:lunatic_twin_blade_sword",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:magmatic_gel_twin_blade_sword",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:obsidian_twin_blade_sword",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_twin_blade_sword",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_twin_blade_sword",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:shadoline_twin_blade_sword",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:shadow_twin_blade_sword",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:sky_wood_twin_blade_sword",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:stellar_stone_twin_blade_sword",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:volucite_twin_blade_sword",
+      "required": false
+    }
+  ]
+}

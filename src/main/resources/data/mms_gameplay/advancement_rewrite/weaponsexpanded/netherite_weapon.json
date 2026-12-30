@@ -6,20 +6,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "weaponsexpanded:netherite_rapier",
-              "weaponsexpanded:netherite_sickle",
-              "weaponsexpanded:netherite_longsword",
-              "weaponsexpanded:netherite_katana",
-              "weaponsexpanded:netherite_warhammer",
-              "weaponsexpanded:netherite_battleaxe",
-              "weaponsexpanded:netherite_halberd",
-              "weaponsexpanded:netherite_broadsword",
-              "weaponsexpanded:netherite_scythe",
-              "weaponsexpanded:netherite_morningstar",
-              "minecraft:netherite_sword",
-              "minecraft:netherite_axe"
-            ]
+            "items": "#mms_gameplay:netherite_weapons"
           }
         ]
       }

@@ -1,0 +1,304 @@
+{
+  "values": [
+    {
+      "id": "basicweapons:bronze_hammer",
+      "required": false
+    },
+    {
+      "id": "basicweapons:copper_hammer",
+      "required": false
+    },
+    {
+      "id": "basicweapons:diamond_hammer",
+      "required": false
+    },
+    {
+      "id": "basicweapons:golden_hammer",
+      "required": false
+    },
+    {
+      "id": "basicweapons:iron_hammer",
+      "required": false
+    },
+    {
+      "id": "basicweapons:netherite_hammer",
+      "required": false
+    },
+    {
+      "id": "basicweapons:stone_hammer",
+      "required": false
+    },
+    {
+      "id": "basicweapons:tin_hammer",
+      "required": false
+    },
+    {
+      "id": "basicweapons:wooden_hammer",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:copper_hammer",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:diamond_hammer",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:golden_hammer",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:iron_hammer",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:netherite_hammer",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:stone_hammer",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:wooden_hammer",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:azurite_hammer",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:azurite_morningstar",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:copper_morningstar",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_hammer",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:lunatic_hammer",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:lunatic_morningstar",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:magmatic_gel_hammer",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:magmatic_gel_morningstar",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:netherite_morningstar",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:obsidian_hammer",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:obsidian_morningstar",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_hammer",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_morningstar",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_hammer",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_morningstar",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:shadoline_hammer",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:shadoline_morningstar",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:shadow_hammer",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:shadow_morningstar",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:sky_wood_hammer",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:sky_wood_morningstar",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:stellar_stone_hammer",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:stellar_stone_morningstar",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:stone_morningstar",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:volucite_hammer",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:volucite_morningstar",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:wooden_morningstar",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:hulk_hammer",
+      "required": false
+    },
+    {
+      "id": "paladins:aeternium_great_hammer",
+      "required": false
+    },
+    {
+      "id": "paladins:aeternium_mace",
+      "required": false
+    },
+    {
+      "id": "paladins:aether_great_hammer",
+      "required": false
+    },
+    {
+      "id": "paladins:aether_mace",
+      "required": false
+    },
+    {
+      "id": "paladins:diamond_great_hammer",
+      "required": false
+    },
+    {
+      "id": "paladins:diamond_mace",
+      "required": false
+    },
+    {
+      "id": "paladins:golden_great_hammer",
+      "required": false
+    },
+    {
+      "id": "paladins:golden_mace",
+      "required": false
+    },
+    {
+      "id": "paladins:iron_great_hammer",
+      "required": false
+    },
+    {
+      "id": "paladins:iron_mace",
+      "required": false
+    },
+    {
+      "id": "paladins:netherite_great_hammer",
+      "required": false
+    },
+    {
+      "id": "paladins:netherite_mace",
+      "required": false
+    },
+    {
+      "id": "paladins:ruby_great_hammer",
+      "required": false
+    },
+    {
+      "id": "paladins:ruby_mace",
+      "required": false
+    },
+    {
+      "id": "paladins:stone_great_hammer",
+      "required": false
+    },
+    {
+      "id": "paladins:stone_mace",
+      "required": false
+    },
+    {
+      "id": "paladins:wooden_great_hammer",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:copper_hammer",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:copper_morningstar",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:diamond_hammer",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:diamond_morningstar",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:golden_hammer",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:golden_morningstar",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:iron_hammer",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:iron_morningstar",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:netherite_hammer",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:netherite_morningstar",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:stone_hammer",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:stone_morningstar",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:wooden_hammer",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:wooden_morningstar",
+      "required": false
+    }
+  ]
+}

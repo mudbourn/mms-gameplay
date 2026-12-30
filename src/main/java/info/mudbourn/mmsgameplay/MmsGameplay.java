@@ -1,10 +1,11 @@
 package info.mudbourn.mmsgameplay;
 
-import info.mudbourn.mmsgameplay.advancement.DishBook;
 import info.mudbourn.mmsgameplay.advancement.BestiaryMilestones;
+import info.mudbourn.mmsgameplay.advancement.DishBook;
 import info.mudbourn.mmsgameplay.advancement.KindCounts;
 import info.mudbourn.mmsgameplay.bestiary.Bestiary;
 import info.mudbourn.mmsgameplay.bundle.BundleOpening;
+import info.mudbourn.mmsgameplay.combatclass.CombatClasses;
 import info.mudbourn.mmsgameplay.ghast.GhastBoost;
 import info.mudbourn.mmsgameplay.glider.Gliders;
 import info.mudbourn.mmsgameplay.horse.CamelOwners;
@@ -33,19 +34,35 @@ public class MmsGameplay implements ModInitializer {
     @Override
     public void onInitialize() {
         GhastBoost.register();
+
         Gliders.register();
+
         WhistleContent.register();
+
         TameFood.register();
+
         CamelOwners.register();
+
         StriderBond.register();
+
         ElephantCharge.register();
+
         MountStorage.register();
+
         ElephantMenu.register();
+
         BundleOpening.register();
+
         DishBook.register();
+
         Bestiary.register();
+
         BestiaryMilestones.register();
+
         KindCounts.register();
+
+        CombatClasses.register();
+
         if (FabricLoader.getInstance().isModLoaded("thermoo")) {
             ThermalProfiles.register();
         }

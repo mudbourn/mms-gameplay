@@ -4,6 +4,7 @@ import info.mudbourn.mmsgameplay.client.bestiary.BestiaryDock;
 import info.mudbourn.mmsgameplay.client.bestiary.ClientBestiary;
 import info.mudbourn.mmsgameplay.client.caption.CaptionPack;
 import info.mudbourn.mmsgameplay.client.caption.CaptionRemap;
+import info.mudbourn.mmsgameplay.client.combatclass.ClassClient;
 import info.mudbourn.mmsgameplay.client.glider.GliderClient;
 import info.mudbourn.mmsgameplay.client.storage.ElephantScreen;
 import info.mudbourn.mmsgameplay.client.whistle.WhistleClient;
@@ -16,6 +17,7 @@ public class MmsGameplayClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         WaterDebug.register();
+
         GliderClient.register();
 
         CaptionPack.register();
@@ -27,6 +29,8 @@ public class MmsGameplayClient implements ClientModInitializer {
         BestiaryDock.register();
 
         WhistleClient.register();
+
+        ClassClient.register();
 
         MenuScreens.register(
             ElephantMenu.TYPE,

@@ -1,0 +1,52 @@
+{
+  "values": [
+    {
+      "id": "#wizards:spell_book/arcane",
+      "required": false
+    },
+    {
+      "id": "#wizards:spell_book/fire",
+      "required": false
+    },
+    {
+      "id": "#wizards:spell_book/frost",
+      "required": false
+    },
+    {
+      "id": "#elemental_wizards_rpg:spell_book/aqua",
+      "required": false
+    },
+    {
+      "id": "#elemental_wizards_rpg:spell_book/terra",
+      "required": false
+    },
+    {
+      "id": "#elemental_wizards_rpg:spell_book/wind",
+      "required": false
+    },
+    {
+      "id": "#wizards:spell_scroll/arcane",
+      "required": false
+    },
+    {
+      "id": "#wizards:spell_scroll/fire",
+      "required": false
+    },
+    {
+      "id": "#wizards:spell_scroll/frost",
+      "required": false
+    },
+    {
+      "id": "#elemental_wizards_rpg:spell_scroll/aqua",
+      "required": false
+    },
+    {
+      "id": "#elemental_wizards_rpg:spell_scroll/terra",
+      "required": false
+    },
+    {
+      "id": "#elemental_wizards_rpg:spell_scroll/wind",
+      "required": false
+    }
+  ]
+}

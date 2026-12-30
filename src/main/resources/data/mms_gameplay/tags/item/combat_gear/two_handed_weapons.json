@@ -1,0 +1,615 @@
+{
+  "values": [
+    {
+      "id": "aerialhell:arsonist_spear",
+      "required": false
+    },
+    {
+      "id": "aerialhell:azurite_spear",
+      "required": false
+    },
+    {
+      "id": "aerialhell:health_boost_spear",
+      "required": false
+    },
+    {
+      "id": "aerialhell:lunatic_spear",
+      "required": false
+    },
+    {
+      "id": "aerialhell:magmatic_gel_spear",
+      "required": false
+    },
+    {
+      "id": "aerialhell:obsidian_spear",
+      "required": false
+    },
+    {
+      "id": "aerialhell:reaper_scythe",
+      "required": false
+    },
+    {
+      "id": "aerialhell:ruby_spear",
+      "required": false
+    },
+    {
+      "id": "aerialhell:sky_wood_spear",
+      "required": false
+    },
+    {
+      "id": "aerialhell:stellar_stone_spear",
+      "required": false
+    },
+    {
+      "id": "aerialhell:volucite_spear",
+      "required": false
+    },
+    {
+      "id": "alexscaves:extinction_spear",
+      "required": false
+    },
+    {
+      "id": "alexscaves:frostmint_spear",
+      "required": false
+    },
+    {
+      "id": "alexscaves:limestone_spear",
+      "required": false
+    },
+    {
+      "id": "alexscaves:primitive_club",
+      "required": false
+    },
+    {
+      "id": "basicweapons:bronze_glaive",
+      "required": false
+    },
+    {
+      "id": "basicweapons:bronze_pike",
+      "required": false
+    },
+    {
+      "id": "basicweapons:bronze_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "basicweapons:bronze_spear",
+      "required": false
+    },
+    {
+      "id": "basicweapons:copper_glaive",
+      "required": false
+    },
+    {
+      "id": "basicweapons:copper_pike",
+      "required": false
+    },
+    {
+      "id": "basicweapons:copper_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "basicweapons:copper_spear",
+      "required": false
+    },
+    {
+      "id": "basicweapons:diamond_glaive",
+      "required": false
+    },
+    {
+      "id": "basicweapons:diamond_pike",
+      "required": false
+    },
+    {
+      "id": "basicweapons:diamond_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "basicweapons:diamond_spear",
+      "required": false
+    },
+    {
+      "id": "basicweapons:golden_glaive",
+      "required": false
+    },
+    {
+      "id": "basicweapons:golden_pike",
+      "required": false
+    },
+    {
+      "id": "basicweapons:golden_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "basicweapons:golden_spear",
+      "required": false
+    },
+    {
+      "id": "basicweapons:iron_glaive",
+      "required": false
+    },
+    {
+      "id": "basicweapons:iron_pike",
+      "required": false
+    },
+    {
+      "id": "basicweapons:iron_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "basicweapons:iron_spear",
+      "required": false
+    },
+    {
+      "id": "basicweapons:netherite_glaive",
+      "required": false
+    },
+    {
+      "id": "basicweapons:netherite_pike",
+      "required": false
+    },
+    {
+      "id": "basicweapons:netherite_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "basicweapons:netherite_spear",
+      "required": false
+    },
+    {
+      "id": "basicweapons:stone_glaive",
+      "required": false
+    },
+    {
+      "id": "basicweapons:stone_pike",
+      "required": false
+    },
+    {
+      "id": "basicweapons:stone_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "basicweapons:stone_spear",
+      "required": false
+    },
+    {
+      "id": "basicweapons:tin_glaive",
+      "required": false
+    },
+    {
+      "id": "basicweapons:tin_pike",
+      "required": false
+    },
+    {
+      "id": "basicweapons:tin_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "basicweapons:tin_spear",
+      "required": false
+    },
+    {
+      "id": "basicweapons:wooden_glaive",
+      "required": false
+    },
+    {
+      "id": "basicweapons:wooden_pike",
+      "required": false
+    },
+    {
+      "id": "basicweapons:wooden_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "basicweapons:wooden_spear",
+      "required": false
+    },
+    {
+      "id": "bountiful-fish:anchor",
+      "required": false
+    },
+    {
+      "id": "bountiful-fish:driftwood_spear",
+      "required": false
+    },
+    {
+      "id": "bountiful-fish:large_tuna",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:copper_greatsword",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:diamond_greatsword",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:golden_greatsword",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:iron_greatsword",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:netherite_greatsword",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:stone_greatsword",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:wooden_greatsword",
+      "required": false
+    },
+    "minecraft:copper_spear",
+    "minecraft:diamond_spear",
+    "minecraft:golden_spear",
+    "minecraft:iron_spear",
+    "minecraft:netherite_spear",
+    "minecraft:stone_spear",
+    "minecraft:wooden_spear",
+    {
+      "id": "mms_arsenal:crucible",
+      "required": false
+    },
+    {
+      "id": "mms_arsenal:dragon_slayer",
+      "required": false
+    },
+    {
+      "id": "mms_arsenal:odachi",
+      "required": false
+    },
+    {
+      "id": "mms_arsenal:punisher",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:azurite_battleaxe",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:azurite_halberd",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:azurite_katana",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_battleaxe",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_greatsword",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:heavy_halberd",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:lunatic_battleaxe",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:lunatic_halberd",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:lunatic_katana",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:magmatic_gel_battleaxe",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:magmatic_gel_halberd",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:magmatic_gel_katana",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:obsidian_battleaxe",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:obsidian_halberd",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:obsidian_katana",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_battleaxe",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_halberd",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_katana",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_battleaxe",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_halberd",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_katana",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:shadoline_battleaxe",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:shadoline_halberd",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:shadoline_katana",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:shadow_battleaxe",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:shadow_halberd",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:shadow_katana",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:sky_wood_battleaxe",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:sky_wood_halberd",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:sky_wood_katana",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:stellar_stone_battleaxe",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:stellar_stone_halberd",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:stellar_stone_katana",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:volucite_battleaxe",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:volucite_halberd",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:volucite_katana",
+      "required": false
+    },
+    {
+      "id": "paladins:aeternium_claymore",
+      "required": false
+    },
+    {
+      "id": "paladins:aether_claymore",
+      "required": false
+    },
+    {
+      "id": "paladins:diamond_claymore",
+      "required": false
+    },
+    {
+      "id": "paladins:golden_claymore",
+      "required": false
+    },
+    {
+      "id": "paladins:iron_claymore",
+      "required": false
+    },
+    {
+      "id": "paladins:netherite_claymore",
+      "required": false
+    },
+    {
+      "id": "paladins:ruby_claymore",
+      "required": false
+    },
+    {
+      "id": "paladins:stone_claymore",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:copper_battleaxe",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:copper_glaive",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:copper_greatsword",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:copper_halberd",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:copper_katana",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:copper_scythe",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:diamond_battleaxe",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:diamond_glaive",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:diamond_greatsword",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:diamond_halberd",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:diamond_katana",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:diamond_scythe",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:golden_battleaxe",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:golden_glaive",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:golden_greatsword",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:golden_halberd",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:golden_katana",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:golden_scythe",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:iron_battleaxe",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:iron_glaive",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:iron_greatsword",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:iron_halberd",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:iron_katana",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:iron_scythe",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:netherite_battleaxe",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:netherite_glaive",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:netherite_greatsword",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:netherite_halberd",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:netherite_katana",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:netherite_scythe",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:stone_battleaxe",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:stone_glaive",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:stone_greatsword",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:stone_halberd",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:stone_katana",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:stone_scythe",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:wooden_battleaxe",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:wooden_glaive",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:wooden_greatsword",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:wooden_halberd",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:wooden_katana",
+      "required": false
+    },
+    {
+      "id": "weaponsexpanded:wooden_scythe",
+      "required": false
+    }
+  ]
+}

@@ -34,7 +34,10 @@
     "fabric-api": "*"
   },
   "suggests": {
-    "thermoo": ">=10.1"
+    "thermoo": ">=10.1",
+    "origins": "*",
+    "spell_engine": "*",
+    "trinkets": "*"
   },
   "breaks": {
     "mms_tweaks": "<0.2.6"

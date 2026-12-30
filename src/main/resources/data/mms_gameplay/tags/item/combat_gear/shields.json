@@ -1,0 +1,89 @@
+{
+  "values": [
+    {
+      "id": "alexscaves:resistor_shield",
+      "required": false
+    },
+    {
+      "id": "enderscape:rubble_shield",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:copper_shield",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:diamond_shield",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:golden_shield",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:iron_shield",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:netherite_shield",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:stone_shield",
+      "required": false
+    },
+    {
+      "id": "expanded_weaponry:wooden_shield",
+      "required": false
+    },
+    "minecraft:shield",
+    {
+      "id": "mms_weapons:azurite_shield",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:lunatic_shield",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:magmatic_gel_shield",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:obsidian_shield",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:phoenix_shield",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:ruby_shield",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:shadoline_shield",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:shadow_shield",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:sky_wood_shield",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:stellar_stone_shield",
+      "required": false
+    },
+    {
+      "id": "mms_weapons:volucite_shield",
+      "required": false
+    },
+    {
+      "id": "nekomasfixed:wildfire_shield",
+      "required": false
+    }
+  ]
+}
